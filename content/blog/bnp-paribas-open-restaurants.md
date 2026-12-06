@@ -3,9 +3,10 @@ title: "BNP Paribas Open: Best Restaurants Near Indian Wells"
 date: 2026-03-25
 dateModified: 2026-05-01
 metaDescription: "Where to eat during the BNP Paribas Open: Nobu inside the stadium, best spots in Indian Wells and Palm Desert, and quick options between matches."
-ogImage: /blog/images/tennis-stadium-crowd.webp
-heroImage: /blog/images/tennis-stadium-crowd.webp
-heroAlt: "Packed outdoor tennis stadium during a professional tournament match"
+ogImage: /blog/images/bnp-paribas-stadium-packed.webp
+heroImage: /blog/images/bnp-paribas-stadium-packed.webp
+heroAlt: "Packed stadium crowd watching a match on the blue hard court at the BNP Paribas Open in Indian Wells"
+heroPosition: "center 60%"
 keywords:
   - BNP Paribas Open restaurants
   - where to eat Indian Wells tennis

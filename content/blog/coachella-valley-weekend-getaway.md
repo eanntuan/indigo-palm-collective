@@ -3,9 +3,10 @@ title: "Coachella Valley Weekend Getaway: When to Go, Where to Base"
 date: 2026-05-03
 dateModified: 2026-07-30
 metaDescription: "Best October through April, brutal in summer. The honest weekend breakdown: timing, which side of the valley to base yourself, and how to handle the heat."
-ogImage: /blog/images/coachella-valley-map.webp
-heroImage: /blog/images/coachella-valley-map.webp
-heroAlt: "Coachella Valley map showing Palm Springs, Indio, and the surrounding desert for a weekend getaway in Southern California"
+ogImage: /blog/images/palm-springs-mcm-neighborhood.webp
+heroImage: /blog/images/palm-springs-mcm-neighborhood.webp
+heroPosition: center
+heroAlt: "Mid-century modern home on a palm-lined Palm Springs street with desert mountains behind it"
 keywords:
   - Coachella Valley weekend getaway
   - weekend trip Coachella Valley

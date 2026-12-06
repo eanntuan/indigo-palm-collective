@@ -106,7 +106,7 @@ faqItems:
   <p><a href="/the-sundune/">The Sundune</a> is our 2BR/2BA Palm Springs condo with a shared HOA pool, a good base if the museum is on your list. Headed to Coachella or Stagecoach instead? <a href="/terra-luz/">Terra Luz</a> and <a href="/cozy-cactus/">The Cozy Cactus</a> in Indio are both walking distance to the Empire Polo Club. <a href="/the-sundune/">Check availability →</a></p>
 </div>
 
-<img src="/blog/images/sundune-palm-springs-condo.webp" alt="The Sundune Palm Springs condo exterior with an orange door and desert landscaping" width="1400" height="933" loading="lazy">
+<img src="/blog/images/sundune-living-room-wide.webp" alt="Living room at The Sundune in Palm Springs with an orange door, sofa and patio slider" width="1800" height="1142" loading="lazy">
 <p class="image-caption">The Sundune, our Palm Springs base.</p>
 
 <p>Pairing it with other stops is easy. The <a href="/blog/palm-springs-aerial-tram/">Palm Springs Aerial Tram</a> makes a good second stop on a day when you want to go from a cool hangar to a cooler mountaintop, and the <a href="/blog/palm-springs-3-day-itinerary/">3-day Palm Springs itinerary</a> shows how to build a full trip around it. Staying in Indio? Our <a href="/blog/palm-springs-vs-indio/">Palm Springs vs Indio comparison</a> explains how far the two sit apart, and the museum is a half-day trip from there. For more on visiting, see the <a href="https://www.visitgreaterpalmsprings.com/things-to-do/attractions-and-activities/palm-springs-air-museum/" target="_blank" rel="noopener">Visit Greater Palm Springs listing</a>.</p>
