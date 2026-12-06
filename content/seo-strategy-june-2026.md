@@ -2107,7 +2107,7 @@ Source: lock-the-front-door-before-ai-touches
 
 **Action items:**
 1. Eann: re-auth Google (command above), unblocks GSC, GA4 and alert emails.
-2. Terra Luz email consent is 25%, under the 50% floor: check the splash-page consent checkbox wording. Eann decision.
+2. CORRECTION 2026-12-06: the 25% Terra Luz figure was November WiFi sign-ins only (2 of 8 guests). Across all StayFi guest profiles, Terra Luz is 70% consented (52 of 74), Cozy Cactus 69% (34 of 49), 61% overall (89 of 145). No consent problem, action dropped.
 3. Add `loading="lazy"` to the 3 LOW images and one inbound link each to the 4 weakly linked pages.
 
 ### Hero Image Audit and PSL feed — 2026-12-06
