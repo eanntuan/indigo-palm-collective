@@ -2110,6 +2110,12 @@ Source: lock-the-front-door-before-ai-touches
 2. Terra Luz email consent is 25%, under the 50% floor: check the splash-page consent checkbox wording. Eann decision.
 3. Add `loading="lazy"` to the 3 LOW images and one inbound link each to the 4 weakly linked pages.
 
+### Hero Image Audit and PSL feed — 2026-12-06
+
+**Hero Image Audit (full inventory, 111 post heroes, 4 property pages use video heroes):** no heroPosition change was high-confidence, so nothing was changed. Needs Eann's yes/no: (1) `bnp-paribas-open-restaurants` hero shows a Rolex Monte-Carlo tent, wrong tournament; (2) `best-italian-restaurants-palm-springs` shares a no-food patio hero with `best-restaurants-palm-desert`; (3) `coachella-valley-with-kids` hero is a baby-gear flat-lay. Still open from 2026-11-03: `pet-friendly-palm-springs` (Cozy Cactus photo, no pets there), `sundune-palm-springs-review` and `palm-springs-morning-vs-evening` (Heyday hotel pool, not the Sundune), `classpass-palm-springs` and `desert-dog-summer` (Unsplash+ watermarks, licensing), `terra-luz-kitchen-dining` (patio, not kitchen), `palm-springs-art-galleries-guide` (a restaurant), `where-to-stay-coachella-2026` (near-black), `coachella-valley-weekend-getaway` (pixelated map), four posts sharing one cocktail-pour photo, `halloween-2026-coachella-valley`, optional `terra-luz-cali-room-bedroom` position 70%.
+
+**PSL feed:** 25 items, newest Dec 6, not silent. Updated `desert-hot-springs-day-trip` (Hope Springs, We Care Spa). No new post. Cabazon is the only new-post candidate, queued.
+
 ### What changed on 2026-07-27 — GSC Check-in
 
 **Period:** 2026-04-28 to 2026-07-27 (90 days) vs. 2026-01-27 to 2026-04-27
