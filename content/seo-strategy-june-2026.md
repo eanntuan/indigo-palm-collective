@@ -2083,6 +2083,33 @@ Source: steal-my-notes-on-russell-brunson
 
 Skipped: Jamie Lane (AirDNA) "find where people are moving, then where they vacation" (market-entry advice, no acquisition in flight); Natalie Walthour market picks (same).
 
+### New from Rachel — 2026-12-06
+
+Five posts since 11-17. Two spawn tasks. Skipped: `steal-my-prompt-and-hire-your-first` (12-04, "hire one AI teammate" prompts, already covered by the cron/skill library), `inside-my-micro-family-office` (12-02, her personal tax-records setup, no Indigo Palm deliverable), `own-what-gets-better-as-ai-gets-smarter` (12-02, moat essay), `tonight-at-1159-both-claude-workshops` (11-30, event promo).
+
+**TASK RG-30: Guest-facing payment-scam warning (WhatsApp "host" impersonation)**
+`lock-the-front-door-before-ai-touches` (12-03) cites scammers messaging Airbnb guests on WhatsApp as the host, quoting real booking details, then sending a pay link. Airbnb's new contact rules took effect Nov 20 (temporary guest phone numbers, no WhatsApp). Cheap fix: add one plain line to the pre-arrival message templates and the direct-booking confirmation email ("we only take payment through Airbnb or the Square link on indigopalm.co, and we never ask for payment on WhatsApp or text"). Not auto-applied: guest-facing copy goes to Eann for approval, and pre-arrival-drafter only drafts.
+Source: lock-the-front-door-before-ai-touches
+
+**TASK RG-31: Two-step login audit on the accounts that touch money or guests**
+Same post: her own ChatGPT two-step login was off the night before a security talk. Checklist for Eann (manual, her own logins): Airbnb, Hostaway, Square, Resend, PriceLabs, Cloudflare, GitHub, eann.tuan@gmail.com, indigopalmco@gmail.com, Monarch, QuickBooks. Not actionable by Claude.
+Source: lock-the-front-door-before-ai-touches
+
+### Sprint check-in — 2026-12-06
+
+**GSC and GA4: blocked.** Both failed with `invalid_grant` (shared Google token expired or revoked). The GSC alert-email review (Gmail) uses the same token, so it was skipped too. Fix: Eann runs `! /Users/etuan/.claude/google-workspace-venv/bin/python3 ~/.claude/skills/babysit-seo/scripts/reauth_google.py` and signs in as eann.tuan@gmail.com. Re-run GSC, GA4 and the alert-email review once done.
+
+**Pinterest (API, 30 days to 12-06):** 1,017 impressions, 7 saves, 54 pin clicks, 4 outbound clicks. Far below the 25K link-switch threshold (API figure is a ceiling), links stay on Airbnb. Posting cadence is the cause, not ads: pins are Eann's manual job and PIN-5 restart is still pending.
+
+**Technical SEO (local checks):** alt text clean (0 HIGH/MEDIUM, 3 LOW missing `loading="lazy"`: casa-moto-pet-friendly-desert, best-vacation-rentals-pool-coachella-valley, coachella-valley-weekend-getaway). Broken links and orphan HIGHs are 2 false positives: the Coachella and Stagecoach 2027 stay-planner posts are unpublished drafts, and an uncommitted `sitemap.xml` edit in the working tree re-adds them after commit `edfa8dff` deliberately reverted that. Not committed. 4 weakly linked pages queued: best-italian-restaurants-palm-springs, bnp-paribas-open-vacation-rental-guide, palms-to-pines-scenic-byway-drive, things-to-do-palm-springs.
+
+**StayFi:** all access points online (Cozy Cactus, Terra Luz). Sundune (Waverly in StayFi) has no access point on file. November sign-ins: Terra Luz 8 guests (2 email-consented, 25%), Cozy Cactus 7 (7 consented, 100%), 62% overall. Repeat share, OTA-to-direct movers and win-back segment: no stay data returned (0 stays, PMS not feeding StayFi), so unmeasurable.
+
+**Action items:**
+1. Eann: re-auth Google (command above), unblocks GSC, GA4 and alert emails.
+2. Terra Luz email consent is 25%, under the 50% floor: check the splash-page consent checkbox wording. Eann decision.
+3. Add `loading="lazy"` to the 3 LOW images and one inbound link each to the 4 weakly linked pages.
+
 ### What changed on 2026-07-27 — GSC Check-in
 
 **Period:** 2026-04-28 to 2026-07-27 (90 days) vs. 2026-01-27 to 2026-04-27
