@@ -2110,6 +2110,25 @@ Source: lock-the-front-door-before-ai-touches
 2. CORRECTION 2026-12-06: the 25% Terra Luz figure was November WiFi sign-ins only (2 of 8 guests). Across all StayFi guest profiles, Terra Luz is 70% consented (52 of 74), Cozy Cactus 69% (34 of 49), 61% overall (89 of 145). No consent problem, action dropped.
 3. Add `loading="lazy"` to the 3 LOW images and one inbound link each to the 4 weakly linked pages.
 
+### GSC / GA4 / alert emails / sitemap, rerun after reauth — 2026-12-06
+
+**GSC (2026-09-06 to 2026-12-04, 90 days):** 1,173 clicks, 119,065 impressions, 1.0% CTR, avg position 9.5. Prior period 465 clicks, 61,885 impressions (+708 clicks, +57,180 impressions). Mobile 775 clicks at 1.1% CTR vs desktop 363 at 0.8%, so mobile is working.
+
+**What's working:** `palm-springs-vs-scottsdale` (102 clicks, pos 5.3, query CTR 8%), `halloween-2026-coachella-valley` (66 clicks, 2.6% CTR), `palm-springs-birthday-freebies` (6.9% CTR), `best-golf-courses-palm-springs-indio` (105 clicks).
+
+**CTR opportunities:** the three biggest impression leaks are `where-to-stay-coachella` (12,459 imps, 0.5%), `palm-springs-vs-indio` (11,346 imps, 0.4%, pos 5.3, query "how far is indio from palm springs" 980 imps at 0.8%) and `palm-springs-bars` (7,496 imps, 0.5%). New titles and meta for all three already sit uncommitted in the working tree (Eann's edits, not yet published). Also queued: `best-golf-courses-palm-springs-indio` and `coachella-valley-weekend-getaway` (2,785 imps, 0.2%).
+
+**GA4 (11-29 to 12-06, 7 days):** 332 active users (+7), 409 sessions, 89s avg. Organic Search 233 sessions, Direct 156, Pinterest/social 4. Only high-bounce page over 50 views is `/` (62 views, 65.1% bounce, 40s). Property pages: Terra Luz 11 views, Sundune 9, Cozy Cactus 5. `/booking-flow/terra-luz/` and `/booking-flow/cozy-cactus/` show 0% bounce but only 6 to 7 views each.
+
+**GSC alert emails (Gmail, last 90 days):** no GSC emails found. No open deficiencies. **Sitemap:** Google last downloaded `sitemap.xml` 2026-12-04, 0 errors, 0 warnings, not stale.
+
+**Newsletter subscribers (counts only):** 2 "New newsletter subscriber" notification emails found, 2026-10-06 and 2026-11-25.
+
+**Action items:**
+1. Eann: review and commit the three uncommitted title/meta rewrites (`where-to-stay-coachella`, `palm-springs-vs-indio`, `palm-springs-bars`), they target the three largest CTR leaks.
+2. Rewrite title/meta for `coachella-valley-weekend-getaway` and the golf post once the first three are live and have 2 weeks of data.
+3. Homepage 65% bounce: tighten above-the-fold copy and CTA (carry-over, RG-21).
+
 ### Hero Image Audit and PSL feed — 2026-12-06
 
 **Hero Image Audit (full inventory, 111 post heroes, 4 property pages use video heroes):** no heroPosition change was high-confidence, so nothing was changed. Needs Eann's yes/no: (1) `bnp-paribas-open-restaurants` hero shows a Rolex Monte-Carlo tent, wrong tournament; (2) `best-italian-restaurants-palm-springs` shares a no-food patio hero with `best-restaurants-palm-desert`; (3) `coachella-valley-with-kids` hero is a baby-gear flat-lay. Still open from 2026-11-03: `pet-friendly-palm-springs` (Cozy Cactus photo, no pets there), `sundune-palm-springs-review` and `palm-springs-morning-vs-evening` (Heyday hotel pool, not the Sundune), `classpass-palm-springs` and `desert-dog-summer` (Unsplash+ watermarks, licensing), `terra-luz-kitchen-dining` (patio, not kitchen), `palm-springs-art-galleries-guide` (a restaurant), `where-to-stay-coachella-2026` (near-black), `coachella-valley-weekend-getaway` (pixelated map), four posts sharing one cocktail-pour photo, `halloween-2026-coachella-valley`, optional `terra-luz-cali-room-bedroom` position 70%.
