@@ -1,6 +1,6 @@
 ---
 title: "Coachella 2027 Weekend Stay Planner for Indio"
-date: 2026-12-01
+date: 2026-12-06
 metaDescription: "Plan a Coachella 2027 weekend in Indio: when to arrive, how to pace three festival days, how to get in and out, and how to compare totals before you book."
 ogImage: /blog/images/indian-palms-aerial-pool-courts-hero.webp
 heroImage: /blog/images/indian-palms-aerial-pool-courts-hero.webp
