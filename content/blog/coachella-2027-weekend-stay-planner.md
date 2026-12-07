@@ -23,8 +23,8 @@ layout: blog-post.njk
 relatedPosts:
   - title: "Coachella 2027: Private Home, Walk to the Polo Grounds"
     url: /blog/coachella-2027-where-to-stay/
-  - title: "Stagecoach 2027 Weekend Stay Planner for Indio"
-    url: /blog/stagecoach-2027-weekend-stay-planner/
+  - title: "Stagecoach 2027: Location, Lodging, and What to Book"
+    url: /blog/stagecoach-2027-where-to-stay/
   - title: "Grocery Stores in the Coachella Valley"
     url: /blog/grocery-stores-coachella-valley/
 faqItems:
