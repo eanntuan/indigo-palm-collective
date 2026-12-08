@@ -3763,3 +3763,25 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run, MCP call denied permission in this headless session.
 
 **Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entries, merge of `seo-lazy-attrs-2026-11-08`.
+
+### babysit-seo run 2026-12-08 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-08 to 2026-12-06):** 1,168 clicks (+675 vs prior), 119,729 impressions (+56,292), CTR 1.0%, avg position 9.6. Mobile 772 clicks at 1.1%, desktop 361 at 0.8%. Working: `palm-springs-vs-scottsdale` (102 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (108), `halloween-2026-coachella-valley` (2.6%), `palm-springs-birthday-freebies` (6.7%, pos 4.1). Leaks unchanged: `where-to-stay-coachella` 12,329 imps at 0.5%, `palm-springs-vs-indio` 11,395 at 0.4%, `palm-springs-bars` 7,489 at 0.5% (the uncommitted title edit on that post is not mine and not shipped).
+
+**GSC alert emails:** 0 in the last 21 days. No open deficiencies.
+
+**GA4 (7d, 12-01 to 12-08):** 338 active users (+33), 406 sessions, 90s avg session (+7s). Organic Search 212, Direct 143, AI Assistant 5, Organic Social 5. Only high-bounce page at 50+ views is the homepage (59 views, 63.3%). Property pages: Terra Luz 12 / Cozy Cactus 10 / Sundune 11; booking-flow pages saw 21 views at 0% bounce.
+
+**Pinterest (30d API):** 1,021 impressions, 7 saves, 54 pin clicks, 4 outbound. Down from about 1,270 in November with no new pins, so cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's. The boards-summary call timed out.
+
+**Rachel:** 20 feed items, all already processed. **PSL feed:** live (newest 12-07). Nothing new since the 12-06 pass (Modern Committee awards and a charity tea have no travel angle).
+
+**Hero:** not rerun, the 12-06 pass fixed 17 heroes. **Technical:** 0 HIGH/MEDIUM alt text (3 LOW lazy-load), 0 broken internal links except `stagecoach-2027-weekend-stay-planner`, which is the premature uncommitted sitemap entry (post is dated 2026-12-15, publish then). 7 weakly linked pages, 2 are redirect stubs.
+
+**audit-website:** 0 em dashes in content/blog (only `admin-approve.html`, internal noindex), 0 banned words.
+
+**Cron health:** Cron Log has no Daily SEO Sprint row between 11-18 and today, and no Daily Briefing between 11-19 and 12-07. Rows resumed 12-07.
+
+**StayFi:** not run, MCP call denied permission in this headless session.
+
+**Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entry (12-15).
