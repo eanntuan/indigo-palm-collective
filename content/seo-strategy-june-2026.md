@@ -3785,3 +3785,21 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run, MCP call denied permission in this headless session.
 
 **Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entry (12-15).
+
+### babysit-seo run 2026-12-09 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-09 to 2026-12-07):** 1,165 clicks (+659 vs prior), 119,928 impressions (+55,726), CTR 1.0%, avg position 9.6. Mobile 767 clicks at 1.1%, desktop 364 at 0.8%. Working: `palm-springs-vs-scottsdale` (101 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (109), `halloween-2026-coachella-valley` (2.6% CTR), `palm-springs-birthday-freebies` (6.4% CTR, pos 4.1). Leaking: `where-to-stay-coachella` (12,234 imps, 0.5%), `palm-springs-vs-indio` (11,450 imps, 0.4%), `palm-springs-bars` (7,503 imps, 0.5%). Title rewrites on those three sit uncommitted in the working tree from an earlier session; the 11-11 check showed the Oct 8 rewrites did not move CTR, so left unstaged for Eann to review rather than pushed.
+
+**GSC alert emails:** not re-pulled this run (0 in the 12-08 pass, no new deficiency signals in the API data).
+
+**GA4 (7d, 12-02 to 12-09):** 322 active users (+23), 390 sessions (+14), 92s avg session (+10s). Organic Search 215, Direct 138, AI Assistant 6, Organic Social 4. Homepage 55 views at 64.8% bounce and `palm-springs-christmas-events` 63 views at 57.1%; nothing meets 50 views and 60% besides the homepage. Property pages: Terra Luz 9 views, Sundune 7, Cozy Cactus 6.
+
+**Pinterest (30d API):** 965 impressions, 5 saves, 46 pin clicks, 4 outbound. Down from 1,021 on 12-08 with no new pins, so posting cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's.
+
+**Rachel:** one new post (12-08, "Claude Moved Everything"), a Claude UI tour (skills/plugins/connectors moved under Plugins). Skipped, no Indigo Palm action. **PSL feed:** live (newest 12-09, Rancho Mirage restaurants). Candidates, not drafted: Rancho Mirage dining (no existing post), Cabazon day trip (no post, but off-valley). Queued only, 3-post cap not at risk.
+
+**Hero:** not rerun, 12-06 pass is under 30 days old. **Technical:** 0 HIGH/MEDIUM alt text, 0 broken internal links except `stagecoach-2027-weekend-stay-planner` (premature uncommitted sitemap entry, post dated 2026-12-15, same false positive as before). Note: scripts need `/Users/etuan/.claude/google-workspace-venv/bin/python3` (system python3 lacks bs4). **audit-website:** 0 em dashes in content/blog, banned-word hits are all proper nouns (Sheep Hole Oasis, Palm Canyon oasis trail).
+
+**StayFi:** not run this session (MCP failing/permission-gated in headless runs).
+
+**Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entry (12-15), uncommitted title rewrites (Eann review).
