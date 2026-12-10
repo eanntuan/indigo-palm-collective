@@ -3803,3 +3803,23 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run this session (MCP failing/permission-gated in headless runs).
 
 **Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entry (12-15), uncommitted title rewrites (Eann review).
+
+### babysit-seo run 2026-12-10 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-10 to 2026-12-08):** 1,173 clicks (+661 vs prior), 120,206 impressions (+55,387), CTR 1.0%, avg position 9.7. Mobile 768 clicks at 1.1%, desktop 371 at 0.8%. Working: `palm-springs-vs-scottsdale` (100 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (110), `halloween-2026-coachella-valley` (2.6% CTR), `palm-springs-birthday-freebies` (6.2% CTR, pos 4.2). Leaking: `where-to-stay-coachella` (12,227 imps, 0.5%), `palm-springs-vs-indio` (11,492, 0.4%), `palm-springs-bars` (7,508, 0.5%). Rewrites for all three still sit uncommitted in the working tree.
+
+**GSC alert emails:** not re-pulled (0 on 12-08, no new deficiency signals in API data).
+
+**GA4 (7d, 12-03 to 12-10):** 328 active users (+45), 400 sessions (+46), 84s avg session. Organic Search 194, Direct 140, AI Assistant 4, Organic Social 4. Only high-bounce page at 50+ views: homepage (53 views, 66.0%, 20s). Property pages: Terra Luz 8 views, Sundune 7, Cozy Cactus 6.
+
+**Pinterest (30d API):** 967 impressions, 5 saves, 46 pin clicks, 4 outbound. No new pins, so posting cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's.
+
+**Rachel:** newest feed item still `claude-moved-everything-heres-why`, already processed. **PSL feed:** live (newest 12-10: Palm Desert hotels, a Palm Springs home profile). No new drafts, Rancho Mirage dining stays queued.
+
+**Hero:** not rerun (12-06 pass under 30 days old). **Technical:** alt text 0 HIGH/MEDIUM (3 LOW lazy-load), 1 broken-internal/orphan HIGH, `stagecoach-2027-weekend-stay-planner`, the unpublished 12-15 post (false positive). **audit-website:** 0 em dashes in content/blog; banned-word hits are all proper nouns or place names (Sheep Hole Oasis, Oasis Insider, palm oasis trail).
+
+**Git:** `git pull --rebase origin main` conflicts on `sitemap.xml` (branch is 9 ahead, 1 behind main); aborted cleanly, working tree restored. Rebase needs Eann or a manual pass.
+
+**StayFi:** not run (MCP permission-gated in headless runs).
+
+**Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 Stagecoach sitemap entry (12-15), uncommitted title rewrites (Eann review).
