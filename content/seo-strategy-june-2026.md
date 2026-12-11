@@ -3841,3 +3841,25 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **Git:** branch `seo-sprint-2026-11-09` is 10 ahead, 1 behind main (`364a6c35`, touches `sitemap.xml`); rebase conflicts with the stash-era sitemap work, left for Eann. **StayFi:** not run.
 
 **Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), Stagecoach planner sitemap entry (12-15), stashed title rewrites (Eann review).
+
+### babysit-seo run 2026-12-11 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-11 to 2026-12-09):** 1,173 clicks (+656 vs prior), 120,652 impressions (+55,307), CTR 1.0%, avg position 9.7. Mobile 767 clicks at 1.1%, desktop 373 at 0.8%. Working: `best-golf-courses-palm-springs-indio` (111 clicks), `palm-springs-vs-scottsdale` (100, pos 5.3), `halloween-2026-coachella-valley` (2.6%), `palm-springs-birthday-freebies` (5.9%, pos 4.2). Leaking, unchanged: `where-to-stay-coachella` (12,122 imps, 0.5%), `palm-springs-vs-indio` (11,526, 0.4%), `palm-springs-bars` (7,523, 0.5%). "how far is indio from palm springs" is now pos 3.5 at 0.9% (973 imps), up from 0.3-0.4%. No weak pages flagged.
+
+**GSC alert emails:** 0 in the last 22 days. No open deficiencies.
+
+**GA4 (7d, 12-04 to 12-11):** 331 active users (+59), 406 sessions (+66), 87s avg session (+11s). Organic Search 187, Direct 130, AI Assistant 5, Organic Social 5. High bounce at 50+ views: homepage (50 views, 68.0%, 19s) and `palm-springs-christmas-events` (53 views, 61.1%, 63s, seasonal peak). Property pages: Terra Luz 9 / Cozy Cactus 9 / Sundune 6.
+
+**Pinterest (30d API):** 946 impressions, 5 saves, 44 pin clicks, 4 outbound. Boards: Cozy cactus instagram 374, Interior Design 355, everything else under 60. Still no new pins, so cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. Social board per-pin analytics failed 4/4 again.
+
+**Rachel:** newest still `claude-moved-everything-heres-why` (12-08), already processed. **PSL feed:** live (newest 12-11). New: Cathedral City getaway guide (no Cathedral City post, queued as a candidate), 123 Farm Christmas Nights and Jingle Paws 5K (Dec 12, too late to rank), Venus sky watch, a dental profile, food banks, Living Desert kit fox. No drafts.
+
+**Fixed:** `coachella-2027-where-to-stay` told readers to book "October or November 2026", which has passed. Rewrote the booking-window paragraph and the matching FAQ (HTML and JSON-LD) for December readers; dateModified 2026-12-11. HTML regenerates on the Actions build (no Node on this machine).
+
+**Hero:** not rerun (12-06 pass under 30 days old). **Technical:** 127 pages, 0 broken internal links, 0 HIGH/MEDIUM alt text (3 LOW lazy-load), 0 orphans, 4 weakly linked. **audit-website:** 0 em dashes in content/blog (only `admin-approve.html`, internal), 0 banned words, fee/Polo/pool claims clean.
+
+**Git:** the stray uncommitted title rewrites plus sitemap adds (from 12-10 16:00) are now in `git stash` as `stray-uncommitted-2026-12-10-1600`, not dropped. Still for Eann to review.
+
+**StayFi:** not run, MCP call denied permission in this headless session.
+
+**Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 Stagecoach sitemap entry (12-15), stashed title rewrites (Eann review), merge of PR #32.
