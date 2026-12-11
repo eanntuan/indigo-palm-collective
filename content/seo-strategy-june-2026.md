@@ -3863,3 +3863,13 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run, MCP call denied permission in this headless session.
 
 **Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 Stagecoach sitemap entry (12-15), stashed title rewrites (Eann review), merge of PR #32.
+
+### GSC Alert Email Review — 2026-12-11
+
+**Emails reviewed:** 18 from `sc-noreply@google.com` (both inboxes), 2026-10-15 to 2026-12-08. The old skill query used the wrong sender (`search-console-noreply`) and returned 0; now fixed.
+
+**Deficiencies found:**
+1. Video indexing, "Video isn't on a watch page" (validation failed 2026-10-15). Status: still live by design. Root cause: muted looping hero `<video>` tags on `/`, `/terra-luz/`, `/the-sundune/`, `/cozy-cactus/`, `/booking-flow/` and `cozy-cactus-review`; they are decorative, not watch pages. Fix: none needed, optionally mark the issue "won't fix" in Search Console. Monitor: Video indexing report, no ranking impact expected.
+2. Videos structured data issues (detected 2026-10-15, fixed 2026-10-16). Status: already fixed, no `VideoObject` remains in the repo.
+
+**Positive signals:** 400 clicks in 28 days (11-17), November report 507 web clicks, 52.7K impressions (12-08).
