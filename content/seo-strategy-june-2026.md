@@ -2083,6 +2083,60 @@ Source: steal-my-notes-on-russell-brunson
 
 Skipped: Jamie Lane (AirDNA) "find where people are moving, then where they vacation" (market-entry advice, no acquisition in flight); Natalie Walthour market picks (same).
 
+### New from Rachel — 2026-12-06
+
+Five posts since 11-17. Two spawn tasks. Skipped: `steal-my-prompt-and-hire-your-first` (12-04, "hire one AI teammate" prompts, already covered by the cron/skill library), `inside-my-micro-family-office` (12-02, her personal tax-records setup, no Indigo Palm deliverable), `own-what-gets-better-as-ai-gets-smarter` (12-02, moat essay), `tonight-at-1159-both-claude-workshops` (11-30, event promo).
+
+**TASK RG-30: Guest-facing payment-scam warning (WhatsApp "host" impersonation)**
+`lock-the-front-door-before-ai-touches` (12-03) cites scammers messaging Airbnb guests on WhatsApp as the host, quoting real booking details, then sending a pay link. Airbnb's new contact rules took effect Nov 20 (temporary guest phone numbers, no WhatsApp). Cheap fix: add one plain line to the pre-arrival message templates and the direct-booking confirmation email ("we only take payment through Airbnb or the Square link on indigopalm.co, and we never ask for payment on WhatsApp or text"). Not auto-applied: guest-facing copy goes to Eann for approval, and pre-arrival-drafter only drafts.
+Source: lock-the-front-door-before-ai-touches
+
+**TASK RG-31: Two-step login audit on the accounts that touch money or guests**
+Same post: her own ChatGPT two-step login was off the night before a security talk. Checklist for Eann (manual, her own logins): Airbnb, Hostaway, Square, Resend, PriceLabs, Cloudflare, GitHub, eann.tuan@gmail.com, indigopalmco@gmail.com, Monarch, QuickBooks. Not actionable by Claude.
+Source: lock-the-front-door-before-ai-touches
+
+### Sprint check-in — 2026-12-06
+
+**GSC and GA4: blocked.** Both failed with `invalid_grant` (shared Google token expired or revoked). The GSC alert-email review (Gmail) uses the same token, so it was skipped too. Fix: Eann runs `! /Users/etuan/.claude/google-workspace-venv/bin/python3 ~/.claude/skills/babysit-seo/scripts/reauth_google.py` and signs in as eann.tuan@gmail.com. Re-run GSC, GA4 and the alert-email review once done.
+
+**Pinterest (API, 30 days to 12-06):** 1,017 impressions, 7 saves, 54 pin clicks, 4 outbound clicks. Far below the 25K link-switch threshold (API figure is a ceiling), links stay on Airbnb. Posting cadence is the cause, not ads: pins are Eann's manual job and PIN-5 restart is still pending.
+
+**Technical SEO (local checks):** alt text clean (0 HIGH/MEDIUM, 3 LOW missing `loading="lazy"`: casa-moto-pet-friendly-desert, best-vacation-rentals-pool-coachella-valley, coachella-valley-weekend-getaway). Broken links and orphan HIGHs are 2 false positives: the Coachella and Stagecoach 2027 stay-planner posts are unpublished drafts, and an uncommitted `sitemap.xml` edit in the working tree re-adds them after commit `edfa8dff` deliberately reverted that. Not committed. 4 weakly linked pages queued: best-italian-restaurants-palm-springs, bnp-paribas-open-vacation-rental-guide, palms-to-pines-scenic-byway-drive, things-to-do-palm-springs.
+
+**StayFi:** all access points online (Cozy Cactus, Terra Luz). Sundune (Waverly in StayFi) has no access point on file. November sign-ins: Terra Luz 8 guests (2 email-consented, 25%), Cozy Cactus 7 (7 consented, 100%), 62% overall. Repeat share, OTA-to-direct movers and win-back segment: no stay data returned (0 stays, PMS not feeding StayFi), so unmeasurable.
+
+**Action items:**
+1. Eann: re-auth Google (command above), unblocks GSC, GA4 and alert emails.
+2. CORRECTION 2026-12-06: the 25% Terra Luz figure was November WiFi sign-ins only (2 of 8 guests). Across all StayFi guest profiles, Terra Luz is 70% consented (52 of 74), Cozy Cactus 69% (34 of 49), 61% overall (89 of 145). No consent problem, action dropped.
+3. Add `loading="lazy"` to the 3 LOW images and one inbound link each to the 4 weakly linked pages.
+
+### GSC / GA4 / alert emails / sitemap, rerun after reauth — 2026-12-06
+
+**GSC (2026-09-06 to 2026-12-04, 90 days):** 1,173 clicks, 119,065 impressions, 1.0% CTR, avg position 9.5. Prior period 465 clicks, 61,885 impressions (+708 clicks, +57,180 impressions). Mobile 775 clicks at 1.1% CTR vs desktop 363 at 0.8%, so mobile is working.
+
+**What's working:** `palm-springs-vs-scottsdale` (102 clicks, pos 5.3, query CTR 8%), `halloween-2026-coachella-valley` (66 clicks, 2.6% CTR), `palm-springs-birthday-freebies` (6.9% CTR), `best-golf-courses-palm-springs-indio` (105 clicks).
+
+**CTR opportunities:** the three biggest impression leaks are `where-to-stay-coachella` (12,459 imps, 0.5%), `palm-springs-vs-indio` (11,346 imps, 0.4%, pos 5.3, query "how far is indio from palm springs" 980 imps at 0.8%) and `palm-springs-bars` (7,496 imps, 0.5%). New titles and meta for all three already sit uncommitted in the working tree (Eann's edits, not yet published). Also queued: `best-golf-courses-palm-springs-indio` and `coachella-valley-weekend-getaway` (2,785 imps, 0.2%).
+
+**GA4 (11-29 to 12-06, 7 days):** 332 active users (+7), 409 sessions, 89s avg. Organic Search 233 sessions, Direct 156, Pinterest/social 4. Only high-bounce page over 50 views is `/` (62 views, 65.1% bounce, 40s). Property pages: Terra Luz 11 views, Sundune 9, Cozy Cactus 5. `/booking-flow/terra-luz/` and `/booking-flow/cozy-cactus/` show 0% bounce but only 6 to 7 views each.
+
+**GSC alert emails (Gmail, last 90 days):** no GSC emails found. No open deficiencies. **Sitemap:** Google last downloaded `sitemap.xml` 2026-12-04, 0 errors, 0 warnings, not stale.
+
+**Newsletter subscribers (counts only):** 2 "New newsletter subscriber" notification emails found, 2026-10-06 and 2026-11-25.
+
+**Action items:**
+1. Eann: review and commit the three uncommitted title/meta rewrites (`where-to-stay-coachella`, `palm-springs-vs-indio`, `palm-springs-bars`), they target the three largest CTR leaks.
+2. Rewrite title/meta for `coachella-valley-weekend-getaway` and the golf post once the first three are live and have 2 weeks of data.
+3. Homepage 65% bounce: tighten above-the-fold copy and CTA (carry-over, RG-21).
+
+**Task loop, 2026-12-06:** published `coachella-2027-weekend-stay-planner` (its 2026-12-01 slot had passed): removed from `.eleventyignore`, date set to 12-06, card added to `blog/index.html`, sitemap entry added. Coachella 2027 dates in the post (April 9-11 and April 16-18) match EDMTunes and Consequence. `stagecoach-2027-weekend-stay-planner` stays held until its 12-15 date. Branch was rebased onto origin/main (5 commits ahead, 0 behind).
+
+### Hero Image Audit and PSL feed — 2026-12-06
+
+**Hero Image Audit (full inventory, 111 post heroes, 4 property pages use video heroes):** no heroPosition change was high-confidence, so nothing was changed. Needs Eann's yes/no: (1) `bnp-paribas-open-restaurants` hero shows a Rolex Monte-Carlo tent, wrong tournament; (2) `best-italian-restaurants-palm-springs` shares a no-food patio hero with `best-restaurants-palm-desert`; (3) `coachella-valley-with-kids` hero is a baby-gear flat-lay. Still open from 2026-11-03: `pet-friendly-palm-springs` (Cozy Cactus photo, no pets there), `sundune-palm-springs-review` and `palm-springs-morning-vs-evening` (Heyday hotel pool, not the Sundune), `classpass-palm-springs` and `desert-dog-summer` (Unsplash+ watermarks, licensing), `terra-luz-kitchen-dining` (patio, not kitchen), `palm-springs-art-galleries-guide` (a restaurant), `where-to-stay-coachella-2026` (near-black), `coachella-valley-weekend-getaway` (pixelated map), four posts sharing one cocktail-pour photo, `halloween-2026-coachella-valley`, optional `terra-luz-cali-room-bedroom` position 70%.
+
+**PSL feed:** 25 items, newest Dec 6, not silent. Updated `desert-hot-springs-day-trip` (Hope Springs, We Care Spa). No new post. Cabazon is the only new-post candidate, queued.
+
 ### What changed on 2026-07-27 — GSC Check-in
 
 **Period:** 2026-04-28 to 2026-07-27 (90 days) vs. 2026-01-27 to 2026-04-27
@@ -3709,3 +3763,113 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run, MCP call denied permission in this headless session.
 
 **Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entries, merge of `seo-lazy-attrs-2026-11-08`.
+
+### babysit-seo run 2026-12-08 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-08 to 2026-12-06):** 1,168 clicks (+675 vs prior), 119,729 impressions (+56,292), CTR 1.0%, avg position 9.6. Mobile 772 clicks at 1.1%, desktop 361 at 0.8%. Working: `palm-springs-vs-scottsdale` (102 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (108), `halloween-2026-coachella-valley` (2.6%), `palm-springs-birthday-freebies` (6.7%, pos 4.1). Leaks unchanged: `where-to-stay-coachella` 12,329 imps at 0.5%, `palm-springs-vs-indio` 11,395 at 0.4%, `palm-springs-bars` 7,489 at 0.5% (the uncommitted title edit on that post is not mine and not shipped).
+
+**GSC alert emails:** 0 in the last 21 days. No open deficiencies.
+
+**GA4 (7d, 12-01 to 12-08):** 338 active users (+33), 406 sessions, 90s avg session (+7s). Organic Search 212, Direct 143, AI Assistant 5, Organic Social 5. Only high-bounce page at 50+ views is the homepage (59 views, 63.3%). Property pages: Terra Luz 12 / Cozy Cactus 10 / Sundune 11; booking-flow pages saw 21 views at 0% bounce.
+
+**Pinterest (30d API):** 1,021 impressions, 7 saves, 54 pin clicks, 4 outbound. Down from about 1,270 in November with no new pins, so cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's. The boards-summary call timed out.
+
+**Rachel:** 20 feed items, all already processed. **PSL feed:** live (newest 12-07). Nothing new since the 12-06 pass (Modern Committee awards and a charity tea have no travel angle).
+
+**Hero:** not rerun, the 12-06 pass fixed 17 heroes. **Technical:** 0 HIGH/MEDIUM alt text (3 LOW lazy-load), 0 broken internal links except `stagecoach-2027-weekend-stay-planner`, which is the premature uncommitted sitemap entry (post is dated 2026-12-15, publish then). 7 weakly linked pages, 2 are redirect stubs.
+
+**audit-website:** 0 em dashes in content/blog (only `admin-approve.html`, internal noindex), 0 banned words.
+
+**Cron health:** Cron Log has no Daily SEO Sprint row between 11-18 and today, and no Daily Briefing between 11-19 and 12-07. Rows resumed 12-07.
+
+**StayFi:** not run, MCP call denied permission in this headless session.
+
+**Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entry (12-15).
+
+### babysit-seo run 2026-12-09 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-09 to 2026-12-07):** 1,165 clicks (+659 vs prior), 119,928 impressions (+55,726), CTR 1.0%, avg position 9.6. Mobile 767 clicks at 1.1%, desktop 364 at 0.8%. Working: `palm-springs-vs-scottsdale` (101 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (109), `halloween-2026-coachella-valley` (2.6% CTR), `palm-springs-birthday-freebies` (6.4% CTR, pos 4.1). Leaking: `where-to-stay-coachella` (12,234 imps, 0.5%), `palm-springs-vs-indio` (11,450 imps, 0.4%), `palm-springs-bars` (7,503 imps, 0.5%). Title rewrites on those three sit uncommitted in the working tree from an earlier session; the 11-11 check showed the Oct 8 rewrites did not move CTR, so left unstaged for Eann to review rather than pushed.
+
+**GSC alert emails:** not re-pulled this run (0 in the 12-08 pass, no new deficiency signals in the API data).
+
+**GA4 (7d, 12-02 to 12-09):** 322 active users (+23), 390 sessions (+14), 92s avg session (+10s). Organic Search 215, Direct 138, AI Assistant 6, Organic Social 4. Homepage 55 views at 64.8% bounce and `palm-springs-christmas-events` 63 views at 57.1%; nothing meets 50 views and 60% besides the homepage. Property pages: Terra Luz 9 views, Sundune 7, Cozy Cactus 6.
+
+**Pinterest (30d API):** 965 impressions, 5 saves, 46 pin clicks, 4 outbound. Down from 1,021 on 12-08 with no new pins, so posting cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's.
+
+**Rachel:** one new post (12-08, "Claude Moved Everything"), a Claude UI tour (skills/plugins/connectors moved under Plugins). Skipped, no Indigo Palm action. **PSL feed:** live (newest 12-09, Rancho Mirage restaurants). Candidates, not drafted: Rancho Mirage dining (no existing post), Cabazon day trip (no post, but off-valley). Queued only, 3-post cap not at risk.
+
+**Hero:** not rerun, 12-06 pass is under 30 days old. **Technical:** 0 HIGH/MEDIUM alt text, 0 broken internal links except `stagecoach-2027-weekend-stay-planner` (premature uncommitted sitemap entry, post dated 2026-12-15, same false positive as before). Note: scripts need `/Users/etuan/.claude/google-workspace-venv/bin/python3` (system python3 lacks bs4). **audit-website:** 0 em dashes in content/blog, banned-word hits are all proper nouns (Sheep Hole Oasis, Palm Canyon oasis trail).
+
+**StayFi:** not run this session (MCP failing/permission-gated in headless runs).
+
+**Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entry (12-15), uncommitted title rewrites (Eann review).
+
+### babysit-seo run 2026-12-10 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-10 to 2026-12-08):** 1,173 clicks (+661 vs prior), 120,206 impressions (+55,387), CTR 1.0%, avg position 9.7. Mobile 768 clicks at 1.1%, desktop 371 at 0.8%. Working: `palm-springs-vs-scottsdale` (100 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (110), `halloween-2026-coachella-valley` (2.6% CTR), `palm-springs-birthday-freebies` (6.2% CTR, pos 4.2). Leaking: `where-to-stay-coachella` (12,227 imps, 0.5%), `palm-springs-vs-indio` (11,492, 0.4%), `palm-springs-bars` (7,508, 0.5%). Rewrites for all three still sit uncommitted in the working tree.
+
+**GSC alert emails:** not re-pulled (0 on 12-08, no new deficiency signals in API data).
+
+**GA4 (7d, 12-03 to 12-10):** 328 active users (+45), 400 sessions (+46), 84s avg session. Organic Search 194, Direct 140, AI Assistant 4, Organic Social 4. Only high-bounce page at 50+ views: homepage (53 views, 66.0%, 20s). Property pages: Terra Luz 8 views, Sundune 7, Cozy Cactus 6.
+
+**Pinterest (30d API):** 967 impressions, 5 saves, 46 pin clicks, 4 outbound. No new pins, so posting cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's.
+
+**Rachel:** newest feed item still `claude-moved-everything-heres-why`, already processed. **PSL feed:** live (newest 12-10: Palm Desert hotels, a Palm Springs home profile). No new drafts, Rancho Mirage dining stays queued.
+
+**Hero:** not rerun (12-06 pass under 30 days old). **Technical:** alt text 0 HIGH/MEDIUM (3 LOW lazy-load), 1 broken-internal/orphan HIGH, `stagecoach-2027-weekend-stay-planner`, the unpublished 12-15 post (false positive). **audit-website:** 0 em dashes in content/blog; banned-word hits are all proper nouns or place names (Sheep Hole Oasis, Oasis Insider, palm oasis trail).
+
+**Git:** `git pull --rebase origin main` conflicts on `sitemap.xml` (branch is 9 ahead, 1 behind main); aborted cleanly, working tree restored. Rebase needs Eann or a manual pass.
+
+**StayFi:** not run (MCP permission-gated in headless runs).
+
+**Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 Stagecoach sitemap entry (12-15), uncommitted title rewrites (Eann review).
+
+### babysit-seo run 2026-12-11 (manual)
+
+**GSC (90d, 2026-09-11 to 2026-12-09):** 1,173 clicks (+656 vs prior), 120,652 impressions (+55,307), CTR 1.0%, avg position 9.7. Mobile 767 clicks at 1.1%, desktop 373 at 0.8%. Working: `palm-springs-vs-scottsdale` (100 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (111), `halloween-2026-coachella-valley` (2.6% CTR). Leaking: `where-to-stay-coachella` (12,122 imps, 0.5%), `grocery-stores-coachella-valley` (1,908 imps, 0.2%), `coachella-valley-weekend-getaway` (2,805 imps, 0.2%); title rewrites for the first are in the stash awaiting Eann's review.
+
+**GSC alert emails:** not re-pulled (Gmail script is `search_emails.py`, not `search_messages.py`; SKILL.md path is stale). No deficiency signals in API data.
+
+**GA4 (7d, 12-04 to 12-11):** 331 active users (+59), 406 sessions (+66), 87s avg session. Organic Search 187, Direct 130. High bounce at 50+ views: `palm-springs-christmas-events` (53, 61.1%) and the homepage (50, 68.0%). Property pages: Terra Luz 9 views, Sundune and Cozy Cactus lower; booking-flow pages 0% bounce.
+
+**Pinterest (30d API):** 946 impressions, 5 saves, 44 pin clicks, 4 outbound. No new pins, so cadence is the cause. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's.
+
+**Rachel:** newest item still `claude-moved-everything-heres-why`, already processed. **PSL feed:** live (newest 12-11, Cathedral City guide, 123 Farm Christmas Nights). Candidates queued, none drafted.
+
+**Technical:** alt text 0 HIGH, 0 orphans (4 weakly linked: best-italian-restaurants, coachella-2027-weekend-stay-planner, old-hollywood-history, pickleball-courts). New skill `site-improvement-scout` first probe: no HSTS/CSP/nosniff headers (GitHub Pages, needs Cloudflare rules), public `/package.json`, Worker CORS `*` on `/api/*`. Recommend only.
+
+**Git:** branch `seo-sprint-2026-11-09` is 10 ahead, 1 behind main (`364a6c35`, touches `sitemap.xml`); rebase conflicts with the stash-era sitemap work, left for Eann. **StayFi:** not run.
+
+**Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), Stagecoach planner sitemap entry (12-15), stashed title rewrites (Eann review).
+
+### babysit-seo run 2026-12-11 (Daily SEO Sprint)
+
+**GSC (90d, 2026-09-11 to 2026-12-09):** 1,173 clicks (+656 vs prior), 120,652 impressions (+55,307), CTR 1.0%, avg position 9.7. Mobile 767 clicks at 1.1%, desktop 373 at 0.8%. Working: `best-golf-courses-palm-springs-indio` (111 clicks), `palm-springs-vs-scottsdale` (100, pos 5.3), `halloween-2026-coachella-valley` (2.6%), `palm-springs-birthday-freebies` (5.9%, pos 4.2). Leaking, unchanged: `where-to-stay-coachella` (12,122 imps, 0.5%), `palm-springs-vs-indio` (11,526, 0.4%), `palm-springs-bars` (7,523, 0.5%). "how far is indio from palm springs" is now pos 3.5 at 0.9% (973 imps), up from 0.3-0.4%. No weak pages flagged.
+
+**GSC alert emails:** 0 in the last 22 days. No open deficiencies.
+
+**GA4 (7d, 12-04 to 12-11):** 331 active users (+59), 406 sessions (+66), 87s avg session (+11s). Organic Search 187, Direct 130, AI Assistant 5, Organic Social 5. High bounce at 50+ views: homepage (50 views, 68.0%, 19s) and `palm-springs-christmas-events` (53 views, 61.1%, 63s, seasonal peak). Property pages: Terra Luz 9 / Cozy Cactus 9 / Sundune 6.
+
+**Pinterest (30d API):** 946 impressions, 5 saves, 44 pin clicks, 4 outbound. Boards: Cozy cactus instagram 374, Interior Design 355, everything else under 60. Still no new pins, so cadence is the cause, not ads. About 4% of the 25K ceiling, links stay on Airbnb. Social board per-pin analytics failed 4/4 again.
+
+**Rachel:** newest still `claude-moved-everything-heres-why` (12-08), already processed. **PSL feed:** live (newest 12-11). New: Cathedral City getaway guide (no Cathedral City post, queued as a candidate), 123 Farm Christmas Nights and Jingle Paws 5K (Dec 12, too late to rank), Venus sky watch, a dental profile, food banks, Living Desert kit fox. No drafts.
+
+**Fixed:** `coachella-2027-where-to-stay` told readers to book "October or November 2026", which has passed. Rewrote the booking-window paragraph and the matching FAQ (HTML and JSON-LD) for December readers; dateModified 2026-12-11. HTML regenerates on the Actions build (no Node on this machine).
+
+**Hero:** not rerun (12-06 pass under 30 days old). **Technical:** 127 pages, 0 broken internal links, 0 HIGH/MEDIUM alt text (3 LOW lazy-load), 0 orphans, 4 weakly linked. **audit-website:** 0 em dashes in content/blog (only `admin-approve.html`, internal), 0 banned words, fee/Polo/pool claims clean.
+
+**Git:** the stray uncommitted title rewrites plus sitemap adds (from 12-10 16:00) are now in `git stash` as `stray-uncommitted-2026-12-10-1600`, not dropped. Still for Eann to review.
+
+**StayFi:** not run, MCP call denied permission in this headless session.
+
+**Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 Stagecoach sitemap entry (12-15), stashed title rewrites (Eann review), merge of PR #32.
+
+### GSC Alert Email Review — 2026-12-11
+
+**Emails reviewed:** 18 from `sc-noreply@google.com` (both inboxes), 2026-10-15 to 2026-12-08. The old skill query used the wrong sender (`search-console-noreply`) and returned 0; now fixed.
+
+**Deficiencies found:**
+1. Video indexing, "Video isn't on a watch page" (validation failed 2026-10-15). Status: still live by design. Root cause: muted looping hero `<video>` tags on `/`, `/terra-luz/`, `/the-sundune/`, `/cozy-cactus/`, `/booking-flow/` and `cozy-cactus-review`; they are decorative, not watch pages. Fix: none needed, optionally mark the issue "won't fix" in Search Console. Monitor: Video indexing report, no ranking impact expected.
+2. Videos structured data issues (detected 2026-10-15, fixed 2026-10-16). Status: already fixed, no `VideoObject` remains in the repo.
+
+**Positive signals:** 400 clicks in 28 days (11-17), November report 507 web clicks, 52.7K impressions (12-08).

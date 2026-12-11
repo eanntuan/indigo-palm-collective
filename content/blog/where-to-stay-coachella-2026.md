@@ -4,9 +4,10 @@ date: 2025-11-28
 dateModified: 2026-07-30
 redirectTo: /blog/where-to-stay-coachella/
 metaDescription: "Vacation rental, hotel, or camping for Coachella? The polo grounds are in Indio. Here's what's close, what it costs, and what to book first."
-ogImage: /blog/images/festival-concert-night.webp
-heroImage: /blog/images/festival-concert-night.webp
-heroAlt: "Festival concert stage at night with crowd at Coachella Valley Music and Arts Festival"
+ogImage: /blog/images/terra-luz-pool-pergola-wide.webp
+heroImage: /blog/images/terra-luz-pool-pergola-wide.webp
+heroPosition: 25%
+heroAlt: "Backyard pool under a string-lit pergola with a striped umbrella at a Coachella Valley vacation rental in daylight"
 keywords:
   - Coachella
   - where to stay Coachella
