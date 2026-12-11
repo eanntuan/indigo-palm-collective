@@ -1,8 +1,8 @@
 ---
-title: "Where to Stay for Coachella: Hotels vs. Walkable Rentals"
+title: "Where to Stay for Coachella: Walk to the Gates or Drive?"
 date: 2025-11-10
 dateModified: 2026-07-30
-metaDescription: "Hotels, camping, glamping, and rentals near the Coachella grounds compared, plus why walkable Indian Palms rentals win for groups of 4 or more."
+metaDescription: "Hotels, camping, glamping or a rental near Empire Polo Club: how far each sits from the gates, and why groups of 4 or more end up in Indian Palms."
 ogImage: /blog/images/coachella-festival-crowd.webp
 heroImage: /blog/images/coachella-festival-crowd.webp
 heroAlt: "Crowd at Coachella Valley Music and Arts Festival at Empire Polo Club in Indio California"
