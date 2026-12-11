@@ -3823,3 +3823,21 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run (MCP permission-gated in headless runs).
 
 **Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 Stagecoach sitemap entry (12-15), uncommitted title rewrites (Eann review).
+
+### babysit-seo run 2026-12-11 (manual)
+
+**GSC (90d, 2026-09-11 to 2026-12-09):** 1,173 clicks (+656 vs prior), 120,652 impressions (+55,307), CTR 1.0%, avg position 9.7. Mobile 767 clicks at 1.1%, desktop 373 at 0.8%. Working: `palm-springs-vs-scottsdale` (100 clicks, pos 5.3), `best-golf-courses-palm-springs-indio` (111), `halloween-2026-coachella-valley` (2.6% CTR). Leaking: `where-to-stay-coachella` (12,122 imps, 0.5%), `grocery-stores-coachella-valley` (1,908 imps, 0.2%), `coachella-valley-weekend-getaway` (2,805 imps, 0.2%); title rewrites for the first are in the stash awaiting Eann's review.
+
+**GSC alert emails:** not re-pulled (Gmail script is `search_emails.py`, not `search_messages.py`; SKILL.md path is stale). No deficiency signals in API data.
+
+**GA4 (7d, 12-04 to 12-11):** 331 active users (+59), 406 sessions (+66), 87s avg session. Organic Search 187, Direct 130. High bounce at 50+ views: `palm-springs-christmas-events` (53, 61.1%) and the homepage (50, 68.0%). Property pages: Terra Luz 9 views, Sundune and Cozy Cactus lower; booking-flow pages 0% bounce.
+
+**Pinterest (30d API):** 946 impressions, 5 saves, 44 pin clicks, 4 outbound. No new pins, so cadence is the cause. About 4% of the 25K ceiling, links stay on Airbnb. PIN-1/PIN-5 remain Eann's.
+
+**Rachel:** newest item still `claude-moved-everything-heres-why`, already processed. **PSL feed:** live (newest 12-11, Cathedral City guide, 123 Farm Christmas Nights). Candidates queued, none drafted.
+
+**Technical:** alt text 0 HIGH, 0 orphans (4 weakly linked: best-italian-restaurants, coachella-2027-weekend-stay-planner, old-hollywood-history, pickleball-courts). New skill `site-improvement-scout` first probe: no HSTS/CSP/nosniff headers (GitHub Pages, needs Cloudflare rules), public `/package.json`, Worker CORS `*` on `/api/*`. Recommend only.
+
+**Git:** branch `seo-sprint-2026-11-09` is 10 ahead, 1 behind main (`364a6c35`, touches `sitemap.xml`); rebase conflicts with the stash-era sitemap work, left for Eann. **StayFi:** not run.
+
+**Not actionable:** PIN-1/PIN-5, GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), Stagecoach planner sitemap entry (12-15), stashed title rewrites (Eann review).
