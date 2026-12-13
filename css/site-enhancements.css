@@ -5,8 +5,8 @@
 :where(a,button,summary,[role=button]):focus-visible{outline:2px solid var(--ip-accent);outline-offset:3px}
 /* hover states */
 :where(a):hover{text-decoration-color:var(--ip-accent)}
-:where(button,.cta-button,.btn,[class*=btn-]):not(:disabled){transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease}
-:where(button,.cta-button,.btn,[class*=btn-]):not(:disabled):hover{transform:translateY(-1px)}
+:where(button:not(:disabled),.cta-button:not(:disabled),.btn:not(:disabled),[class*=btn-]:not(:disabled)){transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease}
+:where(button:not(:disabled),.cta-button:not(:disabled),.btn:not(:disabled),[class*=btn-]:not(:disabled)):hover{transform:translateY(-1px)}
 :where(.card,[class*=-card]):hover{box-shadow:0 8px 24px rgba(0,0,0,.08)}
 :where(.card,[class*=-card]){transition:box-shadow .2s ease,transform .2s ease}
 /* progress bar */
@@ -16,7 +16,7 @@
 .ip-contact{right:16px;bottom:16px;background:var(--ip-accent);color:#fff;padding:14px 20px;border-radius:999px;min-height:44px}
 .ip-top{left:16px;bottom:16px;width:44px;height:44px;justify-content:center;border-radius:50%;background:#fff;color:var(--ip-ink);opacity:0;pointer-events:none;transform:translateY(8px)}
 .ip-top.show{opacity:1;pointer-events:auto;transform:none}
-.ip-has-sticky .ip-contact,.ip-has-sticky .ip-top{bottom:88px}
+@media(max-width:900px){.ip-has-sticky .ip-contact,.ip-has-sticky .ip-top{bottom:88px}.ip-has-sticky .ip-cookie{bottom:88px}.ip-has-sticky.ip-has-cookie .ip-contact,.ip-has-sticky.ip-has-cookie .ip-top{bottom:164px}}
 .ip-has-cookie .ip-contact,.ip-has-cookie .ip-top{bottom:92px}
 /* nav tools */
 .ip-tools{display:flex;align-items:center;gap:6px;list-style:none}
@@ -56,9 +56,10 @@ img[loading=lazy].ip-fade.ip-in{opacity:1}
 /* dark mode: invert the page, then re-invert media so photos keep true color */
 html.ip-dark{filter:invert(1) hue-rotate(180deg);background:#111}
 html.ip-dark :is(img,video,picture,iframe,canvas,[style*="background-image"],.ip-keep,.ip-fab,.ip-overlay,.ip-cookie,.ip-progress){filter:invert(1) hue-rotate(180deg)}
+html.ip-dark :is(img,picture,video,iframe,canvas,.ip-keep,[style*="background-image"]) :is(img,picture,video,iframe,canvas,.ip-keep,[style*="background-image"]){filter:none}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.ip-progress,.ip-fab,img[loading=lazy].ip-fade{transition:none!important}.ip-spin{animation-duration:2s}}
 /* print */
-@media print{.ip-skip,.ip-progress,.ip-fab,.ip-overlay,.ip-cookie,.ip-tools,nav,.mobile-cta,.mobile-cta-bar,[class*=sticky]{display:none!important}
+@media print{.ip-skip,.ip-progress,.ip-fab,.ip-overlay,.ip-cookie,.ip-tools,nav,.mobile-cta,.mobile-cta-bar,{display:none!important}
 html.ip-dark{filter:none}body{background:#fff!important;color:#000!important}
 a[href^=http]:after{content:" (" attr(href) ")";font-size:.85em;word-break:break-all}a[href^="#"]:after,a[href^="javascript"]:after{content:""}
 img{max-width:100%!important;break-inside:avoid}h1,h2,h3{break-after:avoid}details>*{display:block!important}}

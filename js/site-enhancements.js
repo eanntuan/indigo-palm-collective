@@ -78,12 +78,12 @@
     var ov = el('div', { class: 'ip-overlay', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Search' });
     ov.innerHTML = '<div class="ip-panel"><input type="search" placeholder="Search stays, guides, restaurants..." aria-label="Search"><ul class="ip-results"></ul></div>';
     d.body.appendChild(ov);
-    var input = ov.querySelector('input'), list = ov.querySelector('.ip-results'), idx = null;
+    var input = ov.querySelector('input'), list = ov.querySelector('.ip-results'), idx = null, lastFocus = null, searchTimer = null;
     function openSearch() {
-      ov.classList.add('open'); input.focus();
+      lastFocus = d.activeElement; ov.classList.add('open'); input.focus();
       if (!idx) fetch('/search-index.json').then(function (r) { return r.json(); }).then(function (j) { idx = j; render(); }).catch(function () { idx = []; render(); });
     }
-    function closeAll() { ov.classList.remove('open'); }
+    function closeAll() { var was = ov.classList.contains('open'); ov.classList.remove('open'); if (was && lastFocus) lastFocus.focus(); }
     function render() {
       var q = input.value.trim().toLowerCase(); list.innerHTML = '';
       if (!idx) return;
@@ -100,28 +100,34 @@
         a.href = h.p.u; b.textContent = h.p.t; s.textContent = (h.p.d || '').slice(0, 110);
         a.appendChild(b); a.appendChild(s); li.appendChild(a); list.appendChild(li);
       });
-      window.gtag && gtag('event', 'site_search', { search_term: q });
+      clearTimeout(searchTimer); searchTimer = setTimeout(function () { window.gtag && gtag('event', 'site_search', { search_term: q }); }, 800);
     }
     sBtn.addEventListener('click', openSearch);
     input.addEventListener('input', render);
     ov.addEventListener('click', function (e) { if (e.target === ov) closeAll(); });
     d.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { closeAll(); closeConfirm(); }
+      if (e.key === 'Tab') {
+        var o = ov.classList.contains('open') ? ov : cm.classList.contains('open') ? cm : null;
+        if (o) { var f = o.querySelectorAll('input,button,a[href]'); if (f.length) { var a = f[0], z = f[f.length - 1];
+          if (e.shiftKey && d.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && d.activeElement === z) { e.preventDefault(); a.focus(); } } }
+      }
       var tag = (e.target.tagName || '').toLowerCase();
       if (e.key === '/' && tag !== 'input' && tag !== 'textarea' && !e.metaKey && !e.ctrlKey) { e.preventDefault(); openSearch(); }
     });
 
     // Confirmation modal: ipConfirm(msg) -> Promise<boolean>; any [data-confirm] link/button uses it
-    var cm = el('div', { class: 'ip-overlay', role: 'alertdialog', 'aria-modal': 'true' });
-    cm.innerHTML = '<div class="ip-panel" style="max-width:420px;margin-top:12vh"><p class="ip-cm-msg" style="margin:0;font-size:16px;line-height:1.5"></p><div class="ip-modal-actions"><button class="ip-btn ip-cm-no" type="button">Cancel</button><button class="ip-btn primary ip-cm-yes" type="button">Continue</button></div></div>';
+    var cm = el('div', { class: 'ip-overlay', role: 'alertdialog', 'aria-modal': 'true', 'aria-labelledby': 'ip-cm-msg' });
+    cm.innerHTML = '<div class="ip-panel" style="max-width:420px;margin-top:12vh"><p id="ip-cm-msg" class="ip-cm-msg" style="margin:0;font-size:16px;line-height:1.5"></p><div class="ip-modal-actions"><button class="ip-btn ip-cm-no" type="button">Cancel</button><button class="ip-btn primary ip-cm-yes" type="button">Continue</button></div></div>';
     d.body.appendChild(cm);
     var resolver = null;
-    function closeConfirm() { cm.classList.remove('open'); if (resolver) { resolver(false); resolver = null; } }
+    var cmFocus = null;
+    function closeConfirm() { var was = cm.classList.contains('open'); cm.classList.remove('open'); if (resolver) { resolver(false); resolver = null; } if (was && cmFocus) cmFocus.focus(); }
     window.ipConfirm = function (msg) {
-      cm.querySelector('.ip-cm-msg').textContent = msg; cm.classList.add('open'); cm.querySelector('.ip-cm-yes').focus();
+      cmFocus = d.activeElement; cm.querySelector('.ip-cm-msg').textContent = msg; cm.classList.add('open'); cm.querySelector('.ip-cm-yes').focus();
       return new Promise(function (res) { resolver = res; });
     };
-    cm.querySelector('.ip-cm-yes').addEventListener('click', function () { cm.classList.remove('open'); resolver && resolver(true); resolver = null; });
+    cm.querySelector('.ip-cm-yes').addEventListener('click', function () { cm.classList.remove('open'); resolver && resolver(true); resolver = null; cmFocus && cmFocus.focus(); });
     cm.querySelector('.ip-cm-no').addEventListener('click', closeConfirm);
     d.addEventListener('click', function (e) {
       var t = e.target.closest && e.target.closest('[data-confirm]'); if (!t || t.dataset.ipOk) return;
@@ -168,13 +174,16 @@
       d.querySelectorAll('form').forEach(function (f) {
         f.addEventListener('invalid', function (e) {
           e.preventDefault(); var i = e.target; i.classList.add('ip-invalid'); i.setAttribute('aria-invalid', 'true');
-          var m = i.parentNode.querySelector('.ip-field-error');
-          if (!m) { m = el('p', { class: 'ip-field-error', role: 'alert' }); i.insertAdjacentElement('afterend', m); }
+          if (!f.__ipFocused) { f.__ipFocused = true; i.focus(); setTimeout(function () { f.__ipFocused = false; }, 0); }
+          var host = i.closest('label') || i, par = host.parentNode;
+          if (/flex|grid/.test(getComputedStyle(par).display)) host = par;
+          var m = host.parentNode.querySelector('.ip-field-error');
+          if (!m) { m = el('p', { class: 'ip-field-error', role: 'alert' }); host.insertAdjacentElement('afterend', m); }
           m.textContent = i.validationMessage || 'Please check this field.';
         }, true);
         f.addEventListener('input', function (e) {
           var i = e.target; if (!i.classList || !i.classList.contains('ip-invalid')) return;
-          if (i.checkValidity()) { i.classList.remove('ip-invalid'); i.removeAttribute('aria-invalid'); var m = i.parentNode.querySelector('.ip-field-error'); m && m.remove(); }
+          if (i.checkValidity()) { i.classList.remove('ip-invalid'); i.removeAttribute('aria-invalid'); var m = f.querySelector('.ip-field-error'); m && m.remove(); }
         });
       });
     }
@@ -185,7 +194,7 @@
     d.querySelectorAll('img[loading=lazy]').forEach(function (img) {
       if (img.complete) return;
       img.classList.add('ip-fade');
-      var done = function () { img.classList.add('ip-in'); };
+      var done = function () { img.classList.add('ip-in'); setTimeout(function () { img.classList.remove('ip-fade', 'ip-in'); }, 500); };
       img.addEventListener('load', done); img.addEventListener('error', done);
     });
   });
