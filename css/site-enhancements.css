@@ -1,0 +1,64 @@
+/* Shared site enhancements (see js/site-enhancements.js). Low specificity so page styles win. */
+:root{--ip-accent:#B67550;--ip-ink:#2C2C2C;--ip-line:#EDE8E0;--ip-radius:18px}
+.ip-skip{position:fixed;left:12px;top:-60px;z-index:100001;background:#fff;color:var(--ip-ink);padding:12px 18px;border-radius:999px;box-shadow:0 2px 12px rgba(0,0,0,.2);font:600 14px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;text-decoration:none;transition:top .15s}
+.ip-skip:focus{top:12px;outline:2px solid var(--ip-accent)}
+:where(a,button,summary,[role=button]):focus-visible{outline:2px solid var(--ip-accent);outline-offset:3px}
+/* hover states */
+:where(a):hover{text-decoration-color:var(--ip-accent)}
+:where(button,.cta-button,.btn,[class*=btn-]):not(:disabled){transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease}
+:where(button,.cta-button,.btn,[class*=btn-]):not(:disabled):hover{transform:translateY(-1px)}
+:where(.card,[class*=-card]):hover{box-shadow:0 8px 24px rgba(0,0,0,.08)}
+:where(.card,[class*=-card]){transition:box-shadow .2s ease,transform .2s ease}
+/* progress bar */
+.ip-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--ip-accent);z-index:100000;pointer-events:none;transition:width .08s linear}
+/* floating controls */
+.ip-fab{position:fixed;z-index:9990;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 14px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.18);transition:opacity .2s,transform .2s,bottom .2s}
+.ip-contact{right:16px;bottom:16px;background:var(--ip-accent);color:#fff;padding:14px 20px;border-radius:999px;min-height:44px}
+.ip-top{left:16px;bottom:16px;width:44px;height:44px;justify-content:center;border-radius:50%;background:#fff;color:var(--ip-ink);opacity:0;pointer-events:none;transform:translateY(8px)}
+.ip-top.show{opacity:1;pointer-events:auto;transform:none}
+.ip-has-sticky .ip-contact,.ip-has-sticky .ip-top{bottom:88px}
+.ip-has-cookie .ip-contact,.ip-has-cookie .ip-top{bottom:92px}
+/* nav tools */
+.ip-tools{display:flex;align-items:center;gap:6px;list-style:none}
+.ip-tool{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:18px}
+.ip-tool:hover{background:rgba(0,0,0,.07)}
+/* overlay + modal */
+.ip-overlay{position:fixed;inset:0;z-index:100002;background:rgba(20,20,20,.55);display:none;align-items:flex-start;justify-content:center;padding:8vh 16px}
+.ip-overlay.open{display:flex}
+.ip-panel{background:#fff;color:var(--ip-ink);width:100%;max-width:560px;border-radius:var(--ip-radius);box-shadow:0 20px 60px rgba(0,0,0,.35);padding:20px;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;max-height:80vh;overflow:auto}
+.ip-panel input[type=search]{width:100%;box-sizing:border-box;font-size:16px;padding:14px 16px;border:1px solid var(--ip-line);border-radius:12px}
+.ip-results{list-style:none;margin:12px 0 0;padding:0}
+.ip-results a{display:block;padding:12px;border-radius:10px;text-decoration:none;color:inherit}
+.ip-results a:hover,.ip-results a:focus{background:#F5F3EE}
+.ip-results b{display:block;font-size:15px}.ip-results span{display:block;font-size:13px;color:#777;margin-top:2px}
+.ip-empty{color:#777;font-size:14px;padding:8px 4px}
+.ip-modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.ip-btn{border-radius:999px;border:1px solid var(--ip-line);background:#fff;color:var(--ip-ink);padding:12px 22px;font:600 14px/1 inherit;cursor:pointer;min-height:44px}
+.ip-btn.primary{background:var(--ip-accent);border-color:var(--ip-accent);color:#fff}
+/* cookie banner */
+.ip-cookie{position:fixed;left:12px;right:12px;bottom:12px;z-index:9995;max-width:640px;margin:0 auto;background:#fff;color:var(--ip-ink);border:1px solid var(--ip-line);border-radius:var(--ip-radius);box-shadow:0 8px 30px rgba(0,0,0,.18);padding:14px 16px;display:flex;gap:12px;align-items:center;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.ip-cookie a{color:var(--ip-accent)}
+/* copy buttons, password toggle */
+.ip-copy{margin-left:8px;padding:6px 12px;border-radius:999px;border:1px solid var(--ip-line);background:#fff;color:var(--ip-ink);font:600 12px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;cursor:pointer}
+.ip-pw{position:relative;display:block}.ip-pw>input{padding-right:64px!important;width:100%;box-sizing:border-box}
+.ip-pw>button{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--ip-accent);font:600 13px/1 -apple-system,Arial,sans-serif;cursor:pointer;padding:8px}
+/* form states */
+.ip-invalid{border-color:#B3261E!important;box-shadow:0 0 0 1px #B3261E}
+.ip-field-error{color:#B3261E;font:13px/1.4 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:6px 0 0}
+.ip-success{background:#EEF5EC;border:1px solid #BFD8B8;color:#2D5A27;border-radius:12px;padding:14px 16px;font:15px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+/* loading animation: lazy images fade in */
+img[loading=lazy].ip-fade{opacity:0;transition:opacity .4s ease}
+img[loading=lazy].ip-fade.ip-in{opacity:1}
+.ip-spin{display:inline-block;width:1em;height:1em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:ip-r .7s linear infinite;vertical-align:-.15em}
+@keyframes ip-r{to{transform:rotate(360deg)}}
+/* last updated */
+.ip-updated{white-space:nowrap}
+/* dark mode: invert the page, then re-invert media so photos keep true color */
+html.ip-dark{filter:invert(1) hue-rotate(180deg);background:#111}
+html.ip-dark :is(img,video,picture,iframe,canvas,[style*="background-image"],.ip-keep,.ip-fab,.ip-overlay,.ip-cookie,.ip-progress){filter:invert(1) hue-rotate(180deg)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.ip-progress,.ip-fab,img[loading=lazy].ip-fade{transition:none!important}.ip-spin{animation-duration:2s}}
+/* print */
+@media print{.ip-skip,.ip-progress,.ip-fab,.ip-overlay,.ip-cookie,.ip-tools,nav,.mobile-cta,.mobile-cta-bar,[class*=sticky]{display:none!important}
+html.ip-dark{filter:none}body{background:#fff!important;color:#000!important}
+a[href^=http]:after{content:" (" attr(href) ")";font-size:.85em;word-break:break-all}a[href^="#"]:after,a[href^="javascript"]:after{content:""}
+img{max-width:100%!important;break-inside:avoid}h1,h2,h3{break-after:avoid}details>*{display:block!important}}
