@@ -2,7 +2,7 @@
 title: "Coachella Valley Weekend Getaway: When to Go, Where to Base"
 date: 2026-05-03
 dateModified: 2026-07-30
-metaDescription: "Best October through April, brutal in summer. The honest weekend breakdown: timing, which side of the valley to base yourself, and how to handle the heat."
+metaDescription: "Best October through April, brutal in summer. The weekend breakdown: timing, which side of the valley to base yourself, and how to handle the heat."
 ogImage: /blog/images/coachella-valley-map.webp
 heroImage: /blog/images/coachella-valley-map.webp
 heroAlt: "Coachella Valley map showing Palm Springs, Indio, and the surrounding desert for a weekend getaway in Southern California"
@@ -24,11 +24,11 @@ layout: blog-post.njk
 
 <p>The first time I drove out to the Coachella Valley for a weekend, I had no idea where anything was. I knew the Coachella music festival was somewhere near Palm Springs. I knew it was hot. I booked a hotel in Palm Desert because the name sounded like the right vibe, ate at the one restaurant on Yelp that had more than 100 reviews, and spent the whole second afternoon trapped inside because I hadn't accounted for the fact that it was 108 degrees and I had no pool.</p>
 
-<p>That was a long time ago. I own vacation rentals in the valley now. I've watched thousands of guests come through. The trips that go wrong tend to go wrong in the same ways, and most of them are easily avoidable with a bit of honest advance information.</p>
+<p>That was a long time ago. I own vacation rentals in the valley now. I've watched thousands of guests come through. The trips that go wrong tend to go wrong in the same ways, and most of them are easily avoidable with a bit of advance information.</p>
 
 <p>This is that information.</p>
 
-<img src="/blog/images/coachella-valley-map.webp" loading="lazy" alt="Map of the Coachella Valley showing Palm Springs, Cathedral City, Palm Desert, La Quinta, and Indio along Interstate 10 in Southern California" width="1440" height="990" loading="eager">
+<img src="/blog/images/coachella-valley-map.webp" loading="lazy" alt="Map of the Coachella Valley showing Palm Springs, Cathedral City, Palm Desert, La Quinta, and Indio along Interstate 10 in Southern California" width="1440" height="990">
 <p class="image-caption">The Coachella Valley runs about 45 miles from Cathedral City in the west to Coachella and Indio in the east. Palm Springs and Indio are the two most different ends of that spectrum.</p>
 
 <h2>When to Go</h2>

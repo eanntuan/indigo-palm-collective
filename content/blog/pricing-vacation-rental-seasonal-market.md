@@ -49,7 +49,7 @@ layout: blog-post.njk
 
 <p>We drop nightly rates and minimum stays during summer. One-night and two-night bookings are fine. The guests who do book desert stays in summer are usually locals, regional travelers with a specific reason to be in the valley, or deal-hunters who planned ahead. They're often great guests, because they knew exactly what they were getting into. Don't try to hold peak rates through July. It doesn't work.</p>
 
-<p>The Sundune in Palm Springs holds up slightly better in summer than our Indio properties, partly because Palm Springs has more walkable infrastructure and attracts a slightly different guest type. But all three see reduced demand. Summer is the time to fill the gaps with flexible pricing, not to wait for a guest willing to pay January rates in August.</p>
+<p>The Sundune in Palm Springs holds up slightly better in summer than our Indio properties, partly because Palm Springs has more indoor attractions, restaurants and shows to fall back on and attracts a slightly different guest type. But all three see reduced demand. Summer is the time to fill the gaps with flexible pricing, not to wait for a guest willing to pay January rates in August.</p>
 
 <img src="/blog/images/ps-palm-street-blue-sky.webp" alt="Palm Springs street with palm trees and blue desert sky" loading="lazy" decoding="async" width="533" height="800">
 

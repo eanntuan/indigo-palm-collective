@@ -2,7 +2,7 @@
 title: "Indio From Palm Springs: 30-40 Min Drive, Which to Pick"
 date: 2026-02-05
 dateModified: 2026-10-01
-metaDescription: "Indio is about 25 miles from Palm Springs, 30-40 minutes on the I-10. We own rentals in both cities, so here is which one fits your trip, honestly."
+metaDescription: "Indio is about 25 miles from Palm Springs, 30-40 minutes on the I-10. We own rentals in both cities, so here is which one fits your trip and why."
 ogImage: /blog/images/mexican-restaurants-palm-springs-2.webp
 heroImage: /blog/images/mexican-restaurants-palm-springs-2.webp
 heroPosition: "center 60%"

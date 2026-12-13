@@ -3709,3 +3709,45 @@ Broken links, alt text, orphans: no real defects. The 2 HIGH hits (coachella/sta
 **StayFi:** not run, MCP call denied permission in this headless session.
 
 **Not actionable:** PIN-1/PIN-5 (Eann), GA4-1, TASK 10, RG-28 (Eann), RG-29 (CPA), 2027 planner sitemap entries, merge of `seo-lazy-attrs-2026-11-08`.
+
+### babysit-seo run 2026-12-13 (weekly, branch seo-weekly-2026-12-13)
+
+### What changed on 2026-12-13: GSC Check-in
+
+**Period:** 2026-09-13 to 2026-12-11 (90 days)
+
+**Overall:** 1,173 clicks, 121,464 impressions, 1.0% CTR, avg position 9.7. **vs. prior period:** +649 clicks, +54,838 impressions. Mobile 765 clicks (1.0%), desktop 374 (0.8%), tablet 34 (1.7%).
+
+**What's working:** `best-golf-courses-palm-springs-indio` (112 clicks), `palm-springs-vs-scottsdale` (100 clicks, pos 5.4), `halloween-2026-coachella-valley` (2.6% CTR), `palm-springs-birthday-freebies` (5.9% CTR, pos 4.2).
+
+**CTR opportunities:** `where-to-stay-coachella` (11,942 imps, 0.5%, pos 9.9), `palm-springs-vs-indio` (11,597 imps, 0.4%, pos 5.2; "how far is indio from palm springs" 974 imps at 0.9%, pos 3.4), `palm-springs-bars` (7,513 imps, 0.5%). Not re-queued: the Oct 8 title rewrites on these did not move CTR (see 2026-11-13 entry), so the lever is position and SERP features, not more title edits.
+
+**Weak pages:** none flagged by the script.
+
+**Action items:** none new from GSC beyond the standing striking-distance work on `where-to-stay-coachella`.
+
+### GSC Alert Email Review: 2026-12-13
+
+**Emails reviewed:** 18, 2026-10-15 to 2026-12-08. Only one is new since the last review: the 12-08 November performance digest (507 web clicks, 52.7K impressions, 55 pages with first impressions; top growing pages `best-golf-courses-palm-springs-indio` +45, `where-to-stay-coachella` +36, `indian-canyons-palm-springs` +17; devices 322 mobile / 173 desktop / 12 tablet). The rest are the 300/350/400-clicks milestones and the October Video indexing and Videos structured data notices (fixes validated 10-16, one "some fixes failed" notice on 10-15 for video indexing).
+
+**No open deficiencies found.** No coverage, mobile usability, Core Web Vitals, manual action or security alerts in the 60-day window. The 10-15 video indexing "failed" notice was not reproduced in any later email; worth one glance at the Video indexing report in Search Console.
+
+### Pinterest Check-in 2026-12-13
+
+**30d API:** 934 impressions, 5 saves, 43 pin clicks, 4 outbound clicks (down from 1,272 impressions on 11-18). No new pins, so posting cadence is the cause, not ad spend. About 4% of the 25K ceiling, links unchanged (Airbnb). Pin count, Quora and board data not refreshed this run. PIN-1 and PIN-5 remain Eann's.
+
+### GA4 Check-in 2026-12-13
+
+**Period:** 2026-12-06 to 2026-12-13. 352 active users (+98), 346 new, 430 sessions (+123), 85s avg session (-5s), 1,551 events. Organic Search 158 sessions, Direct 120, Organic Social 10, AI Assistant 7, Email 4. High-bounce (50+ views, >60%): homepage only, 54 views at 71.7%. Property pages: Terra Luz 14 views, Cozy Cactus 14, Sundune 6. Booking-flow pages: Terra Luz 11, Cozy Cactus 10, root 9. Top new page: `palm-springs-christmas-events` (22 views).
+
+### Palm Springs Life inspo 2026-12-13
+
+Feed live (newest 12-12). No new post drafted. Candidate queued: a Cabazon day trip from Indio (dinosaurs, outlets, date shakes), no dedicated post exists and `date-farms-indio-coachella-valley` is a ready internal link; needs fact research before writing. Already covered or no angle: Cathedral City, Desert Hot Springs resorts (`desert-hot-springs-day-trip`), Twentynine Palms (`joshua-tree-day-trip-from-indio`), Christmas events (`palm-springs-christmas-events`), dental/society/home-design pieces.
+
+### Technical SEO Health Checks 2026-12-13
+
+0 broken links. Alt text: 0 HIGH/MEDIUM; 3 LOW were duplicate `loading` attributes (`lazy` then `eager`), fixed in `casa-moto-pet-friendly-desert`, `best-vacation-rentals-pool-coachella-valley`, `coachella-valley-weekend-getaway`. Orphans: 0; the 4 weakly linked posts each gained an inbound link (`best-restaurants-palm-springs`, `palm-springs-midcentury-architecture-tour`, `things-to-do-indio-ca`, `palm-springs-neighborhood-guide`).
+
+### Actions taken 2026-12-13
+
+Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) and reworded the "walkable infrastructure" line in `pricing-vacation-rental-seasonal-market` so it no longer implies The Sundune is walkable. **Rachel:** no new posts (newest 12-08, already processed). **Hero audit:** due (last inventory 11-03, 40 days), not run this headless pass; the 9 open yes/no items from 11-03 are still Eann's. **Not run here:** StayFi, site scout, newsletter report (another agent). **Not actionable:** PIN-1, PIN-5, TASK 10, RG-23 to RG-29 (Eann/CPA/tool decisions).

@@ -16,7 +16,7 @@ keywords:
 articleSection: "Local Guide"
 property: ps-retreat
 readTime: "8 min read"
-excerpt: "The honest map of where to spend a gallery afternoon in Palm Springs, from the Wexler building downtown to the artist studios off Cherokee Way."
+excerpt: "A map of where to spend a gallery afternoon in Palm Springs, from the Wexler building downtown to the artist studios off Cherokee Way."
 layout: blog-post.njk
 ---
 
@@ -31,7 +31,7 @@ layout: blog-post.njk
 
 <h2>Downtown: Start at the Museum, Then Walk</h2>
 
-<p>The <a href="https://www.psmuseum.org/" target="_blank" rel="noopener"><strong>Palm Springs Art Museum</strong></a> is the anchor for a reason. Three floors, a theater, a bistro, and a permanent collection heavy on Western American and Native American art alongside rotating contemporary shows. Thursday nights from 5 to 8pm, admission is free, funded by the city, which is the move if you're trying to keep a trip budget honest.</p>
+<p>The <a href="https://www.psmuseum.org/" target="_blank" rel="noopener"><strong>Palm Springs Art Museum</strong></a> is the anchor for a reason. Three floors, a theater, a bistro, and a permanent collection heavy on Western American and Native American art alongside rotating contemporary shows. Thursday nights from 5 to 8pm, admission is free, funded by the city, which is the move if you're trying to keep a trip budget in check.</p>
 
 <p>What people skip is the museum's second building four blocks south: the <a href="https://www.psmuseum.org/visit/psam-a-and-d-center" target="_blank" rel="noopener"><strong>Architecture and Design Center</strong></a> at 300 S Palm Canyon Drive. It's a former bank, Santa Fe Federal Savings and Loan, built in 1961 by E. Stewart Williams and restored by the same firm that redid the Kaufmann House. The design store now lives inside the original vault, drive-through teller window and all. You go for the building. The art inside is a bonus.</p>
 
