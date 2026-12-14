@@ -4,7 +4,7 @@ date: 2025-11-25
 metaDescription: "A backup Honda Element plan became The Cozy Cactus: family vacation rental in Indio, CA. Now 4.97 stars and 146 reviews across three years of hosting."
 ogImage: /blog/images/cozy-cactus-exterior.webp
 heroImage: /blog/images/cozy-cactus-exterior.webp
-heroPosition: top
+heroPosition: "center 40%"
 heroAlt: "The Cozy Cactus vacation rental exterior in Indio near Coachella with colorful design and desert mountain views"
 keywords:
   - family vacation rental Indio
