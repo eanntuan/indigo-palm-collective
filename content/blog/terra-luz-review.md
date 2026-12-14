@@ -56,7 +56,7 @@ relatedPosts:
 <p>The design carries through every room. This is not a house with a nice living room and forgotten bedrooms. Dawn's brief was to create something that feels like a destination in every space, not just where you take photos for Instagram.</p>
 
 <img src="/blog/images/terra-luz-wild-tropics-bedroom.webp" alt="Terra Luz second bedroom with Wild Tropics blue wallpaper floor to ceiling and Merola tile headboard in Indio California" width="3202" height="4802" loading="lazy" decoding="async">
-<p class="image-caption">The Wild Tropics bedroom. Floor-to-ceiling wallpaper, tile headboard, terracotta pendants. The most photographed room in the house.</p>
+<p class="image-caption">The Wild Tropics bedroom, with floor-to-ceiling wallpaper, a tile headboard and terracotta pendants, is the most photographed room in the house.</p>
 
 <h2>Location</h2>
 

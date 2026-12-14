@@ -55,7 +55,7 @@ relatedPosts:
 
 <h2>Joshua Tree (Yes, It's Worth the Drive)</h2>
 
-<p>About 45 minutes from Indio. People treat it like a day trip. It should be. <a href="https://www.nps.gov/jotr/" target="_blank" rel="noopener noreferrer">Joshua Tree National Park</a> is one of the most accessible wilderness experiences in Southern California.</p>
+<p>It's about 45 minutes from Indio, and people treat it like a day trip, which is the right call. <a href="https://www.nps.gov/jotr/" target="_blank" rel="noopener noreferrer">Joshua Tree National Park</a> is one of the most accessible wilderness experiences in Southern California.</p>
 
 <p>Get there early. Like, sunrise early. The park is a completely different place at 6 AM versus noon. The light hits those rock formations and you'll understand why every photographer in California makes the pilgrimage.</p>
 

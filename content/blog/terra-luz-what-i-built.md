@@ -98,7 +98,7 @@ relatedPosts:
 <p>King bed, tropical wallpaper, and a mood that reads as somewhere between a Havana hotel and a Palm Springs boutique circa 1972. (The Pink Cabana at Sands Hotel & Spa was our inspiration here!) Retro tropical wallpaper paired with Anthropologie striped curtains adds boutique hotel personality, more grounded and more personal than precious. This room creates a delightful personal cove, a colorful cocoon that soothes as much as it rejuvenates. Guests either love it or find it overwhelming, and there's no middle ground. The people who love it really love it.</p>
 
 <img src="/blog/images/terra-luz-wild-tropics-main.webp" alt="Terra Luz Wild Tropics bedroom in Indio California with bold blue tropical wallpaper floor to ceiling, king bed with copper tufted headboard, and amber pendant lights" width="1600" height="1104" loading="lazy">
-<p class="image-caption">The Wild Tropics room. King bed, tropical wallpaper on every wall. Not for the minimalist in the group.</p>
+<p class="image-caption">The Wild Tropics room: king bed, tropical wallpaper on every wall, and not for the minimalist in the group.</p>
 
 <p>Full bedroom breakdown: <a href="/blog/terra-luz-wild-tropics-bedroom/">The Wild Tropics bedroom at Terra Luz</a>.</p>
 

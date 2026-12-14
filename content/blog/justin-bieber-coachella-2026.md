@@ -36,7 +36,7 @@ layout: blog-post.njk
 
 <p>You can figure out the set list on the fly. Just don't wing the housing. If you want to see <a href="/blog/where-to-stay-coachella/">where to stay for Coachella</a>, that post breaks down the tradeoffs.</p>
 
-<img src="/blog/images/cozy-cactus-patio.webp" alt="Cozy Cactus vacation rental patio in Indio CA, 7 minutes from Coachella festival grounds" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-patio.webp" alt="Cozy Cactus vacation rental patio in Indio CA, walking distance to the Coachella festival grounds" width="1400" height="933" loading="lazy">
 
 <h2>2. Location Is Everything.</h2>
 
