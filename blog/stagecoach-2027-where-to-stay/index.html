@@ -494,17 +494,18 @@
                 @media(max-width:480px){ #blogEmailForm button{flex:1 1 100%}}
             </style>
             <form id="blogEmailForm">
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <input type="email" name="email" placeholder="Your email" required>
                 <button type="submit">Subscribe</button>
             </form>
-            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">You're in. Check your inbox.</p>
+            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">Check your inbox and tap Confirm to finish.</p>
             <p id="blogEmailError" style="display:none;color:#a6473c;font-size:0.85rem;margin-top:1rem;">Something went wrong on our end. Email <a href="mailto:indigopalmco@gmail.com?subject=Newsletter%20signup" style="color:inherit;text-decoration:underline;">indigopalmco@gmail.com</a> and we'll add you directly.</p>
         </div>
     </section>
     <script>
         document.getElementById('blogEmailForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            const email = this.querySelector('input[name="email"]').value;
+            const payload = ipSignupPayload(this, 'blog', { post: location.pathname });
             const btn = this.querySelector('button');
             const errorEl = document.getElementById('blogEmailError');
             errorEl.style.display = 'none';
@@ -513,13 +514,13 @@
                 const res = await fetch('https://newsletter.indigopalm.co/signup', {
                     method: 'POST',
                     headers: {'Content-Type':'application/json'},
-                    body: JSON.stringify({email})
+                    body: JSON.stringify(payload)
                 });
                 const data = res.ok ? await res.json() : { success: false };
                 if (data.success) {
                     this.style.display = 'none';
                     document.getElementById('blogEmailSuccess').style.display = 'block';
-                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','event_label':email});
+                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','form':'blog','post':location.pathname,'first_touch_source':(payload.attribution.utmSource||payload.attribution.referrer||'direct'),'first_touch_campaign':payload.attribution.utmCampaign||''});
                     if (typeof pintrk !== 'undefined') pintrk('track','lead');
                 } else {
                     btn.disabled = false; btn.textContent = 'Subscribe';

@@ -155,24 +155,6 @@ const EMAIL_TEMPLATE = `<!DOCTYPE html>
         </td>
     </tr>
 
-    <!-- Divider -->
-    <tr><td style="padding: 32px 36px 0;"><hr style="border: none; border-top: 1px solid #EDE8E0; margin: 0;" /></td></tr>
-
-    <!-- Discount code -->
-    <tr>
-        <td style="padding: 28px 36px 0;">
-            <p style="margin: 0 0 14px; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: #B67550;">Your welcome gift</p>
-            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
-                <tr>
-                    <td style="padding: 28px; background-color: #B67550; border-radius: 3px; text-align: center;">
-                        <p style="margin: 0 0 8px; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.7);">10% off your first stay</p>
-                        <p style="margin: 0 0 10px; font-family: 'Courier New', Courier, monospace; font-size: 32px; letter-spacing: 0.1em; color: #ffffff; font-weight: 600;">WELCOME10</p>
-                        <p style="margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: rgba(255,255,255,0.6);">Enter at checkout on indigopalm.co</p>
-                    </td>
-                </tr>
-            </table>
-        </td>
-    </tr>
 
     <!-- CTA -->
     <tr>
@@ -211,23 +193,51 @@ export default {
     if (request.method === 'OPTIONS') {
       return new Response(null, {
         headers: {
-          'Access-Control-Allow-Origin': '*',
+          'Access-Control-Allow-Origin': 'https://indigopalm.co',
           'Access-Control-Allow-Methods': 'POST, OPTIONS',
           'Access-Control-Allow-Headers': 'Content-Type',
         },
       });
     }
 
+    const path = new URL(request.url).pathname;
+
     if (request.method === 'GET') {
-      return Response.redirect('https://indigopalm.co/', 301);
+      if (path !== '/confirm') return Response.redirect('https://indigopalm.co/', 301);
+      // GET only shows a button; a mail scanner pre-fetching the link cannot confirm anyone.
+      const t = new URL(request.url).searchParams.get('t') || '';
+      return page('One more tap', 'Confirm your email to join the Indigo Palm newsletter.',
+        `<form method="POST" action="/confirm"><input type="hidden" name="t" value="${t.replace(/[^\w.-]/g, '')}"><button>Yes, sign me up</button></form>`);
     }
 
     if (request.method !== 'POST') {
       return new Response('Method not allowed', { status: 405 });
     }
 
+    if (path === '/confirm') {
+      const t = (await request.formData()).get('t');
+      const p = await readToken(t, env);
+      if (!p) return page('Link expired', 'This link is invalid or older than 48 hours. Sign up again at indigopalm.co and we will send a fresh one.');
+      ctx.waitUntil(saveToGoogleSheets({ email: p.e, form: p.f, page: p.pg, landingPage: p.l, source: p.s, medium: p.m, campaign: p.c, country: p.co }, env).catch(err => console.error('Sheets save failed:', err)));
+      await sendWelcomeEmail(p.e, env);
+      const src = [`Form: ${p.f} (${p.pg})`, `First touch: ${p.s} / ${p.m || '-'} / ${p.c || '-'}`, `Landing page: ${p.l || '?'}`, `Country: ${p.co || '?'}`, 'Confirmed by clicking the email link'].join('\n');
+      ctx.waitUntil(sendOwnerNotification(p.e, src, env).catch(err => console.error('Owner notification failed:', err)));
+      return page("You're in", "Welcome email is on its way. See you in the desert.");
+    }
+
     try {
-      const { email } = await request.json();
+      const body = await request.json();
+      const { email } = body;
+      const origin = request.headers.get('Origin') || '';
+      const fromSite = /^https:\/\/(www\.)?indigopalm\.co$/.test(origin);
+      // Bots get a fake success so they don't retry; nothing is sent or saved.
+      if (!fromSite || body.hp || !(body.elapsed >= 2000)) {
+        console.warn('Signup rejected', JSON.stringify({ fromSite, hp: !!body.hp, elapsed: body.elapsed, form: body.form }));
+        return new Response(JSON.stringify({ success: true }), {
+          status: 200,
+          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
+        });
+      }
 
       if (typeof email !== 'string' || email.length > 254 || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(email)) {
         return new Response(JSON.stringify({
@@ -235,23 +245,20 @@ export default {
           error: 'Invalid email address'
         }), {
           status: 400,
-          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
         });
       }
 
-      const source = request.headers.get('Referer') || request.headers.get('Origin') || 'unknown';
-      ctx.waitUntil(saveToGoogleSheets(email, env).catch(err => console.error('Sheets save failed:', err)));
-
-      await sendWelcomeEmail(email, env);
-
-      ctx.waitUntil(sendOwnerNotification(email, source, env).catch(err => console.error('Owner notification failed:', err)));
+      const a = body.attribution || {};
+      const token = await makeToken({ e: email, ts: Date.now(), f: body.form, pg: body.page, l: a.landingPage, s: a.utmSource || a.referrer || 'direct', m: a.utmMedium, c: a.utmCampaign, co: request.cf?.country }, env);
+      await sendConfirmEmail(email, `https://newsletter.indigopalm.co/confirm?t=${token}`, env);
 
       return new Response(JSON.stringify({
         success: true,
-        message: 'Welcome email sent! Check your inbox.'
+        message: 'Check your inbox to confirm.'
       }), {
         status: 200,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
       });
 
     } catch (error) {
@@ -262,7 +269,7 @@ export default {
         debug: error.message,
       }), {
         status: 500,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
       });
     }
   },
@@ -299,7 +306,7 @@ async function sendOwnerNotification(email, source, env) {
       from: 'Indigo Palm Collective <hello@indigopalm.co>',
       to: ['indigopalmco@gmail.com'],
       subject: `New newsletter subscriber: ${email}`,
-      text: `New newsletter subscriber: ${email}\nSource: ${source}\nTime: ${new Date().toISOString()}`,
+      text: `New newsletter subscriber: ${email}\n${source}\nTime: ${new Date().toISOString()}`,
     }),
   });
   if (!response.ok) {
@@ -308,12 +315,49 @@ async function sendOwnerNotification(email, source, env) {
   }
 }
 
-async function saveToGoogleSheets(email, env) {
+async function saveToGoogleSheets(row, env) {
   const response = await fetch(env.SHEETS_WEBHOOK_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ email }),
+    body: JSON.stringify(row),
   });
   if (!response.ok) throw new Error('Failed to save to Google Sheets');
   return response.json();
+}
+
+const enc = new TextEncoder();
+const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+async function sign(data, env) {
+  const key = await crypto.subtle.importKey('raw', enc.encode(env.CONFIRM_SECRET || env.RESEND_API_KEY), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return b64u(await crypto.subtle.sign('HMAC', key, enc.encode(data)));
+}
+async function makeToken(p, env) {
+  const body = b64u(enc.encode(JSON.stringify(p)));
+  return `${body}.${await sign(body, env)}`;
+}
+async function readToken(t, env) {
+  try {
+    const [body, sig] = String(t || '').split('.');
+    if (!body || sig !== await sign(body, env)) return null;
+    const p = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(body.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
+    return Date.now() - p.ts < 48 * 3600e3 ? p : null;
+  } catch { return null; }
+}
+
+function page(title, msg, extra = '') {
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title></head><body style="margin:0;font-family:Georgia,serif;background:#faf7f2;color:#3a3a3a;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px"><main><h1 style="font-weight:400">${title}</h1><p style="max-width:420px;line-height:1.6">${msg}</p>${extra}<p><a href="https://indigopalm.co/" style="color:#B67550">indigopalm.co</a></p></main></body></html>`, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+}
+
+async function sendConfirmEmail(email, link, env) {
+  const response = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { 'Authorization': `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      from: 'Indigo Palm Collective <hello@indigopalm.co>',
+      to: [email],
+      subject: 'Confirm your email for Indigo Palm',
+      html: `<div style="font-family:Georgia,serif;max-width:480px;margin:0 auto;padding:32px 24px;color:#3a3a3a;line-height:1.6"><p>Hi, it's Eann from Indigo Palm Collective. Tap below to confirm you want our newsletter, a few emails a year about our desert homes, local spots and open dates.</p><p style="margin:28px 0"><a href="${link}" style="background:#B67550;color:#fff;text-decoration:none;padding:14px 28px;border-radius:999px;display:inline-block">Confirm my email</a></p><p style="font-size:13px;color:#777">The link works for 48 hours. If you didn't sign up, ignore this and nothing will be sent to you.</p></div>`,
+    }),
+  });
+  if (!response.ok) throw new Error(`Resend confirm failed: ${await response.text()}`);
 }
