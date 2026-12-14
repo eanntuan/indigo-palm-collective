@@ -3,9 +3,10 @@ title: "Best Italian Restaurants in Palm Springs and the Valley"
 date: 2026-11-09
 dateModified: 2026-11-09
 metaDescription: "Best Italian restaurants in Palm Springs and the Coachella Valley: red sauce classics, wood-oven pizza, patios, and group dinners, plus what to book ahead."
-ogImage: /blog/images/palm-desert-restaurant-patio.webp
-heroImage: /blog/images/palm-desert-restaurant-patio.webp
-heroAlt: "Desert patio at dusk with string lights, a pergola, and snow-dusted mountains in the distance in the Coachella Valley"
+ogImage: /blog/images/italian-restaurants-palm-springs-3.webp
+heroImage: /blog/images/italian-restaurants-palm-springs-3.webp
+heroAlt: "Flames burning inside a blue-tiled wood-fired pizza oven at a Palm Springs Italian restaurant"
+heroPosition: "center 60%"
 keywords:
   - best italian restaurants palm springs
   - italian food coachella valley

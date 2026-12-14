@@ -3,9 +3,10 @@ title: "ClassPass in Palm Springs: Studios, Options, What to Expect"
 date: 2026-03-28
 dateModified: 2026-05-05
 metaDescription: "ClassPass in Palm Springs: thinner studio selection than a big city, but still useful. What's available, which cities have more options, and how to book."
-ogImage: /blog/images/classpass-fitness-studio.webp
-heroImage: /blog/images/classpass-fitness-studio.webp
-heroAlt: "yoga and fitness studio class in Palm Springs California, woman on mat in a bright studio space"
+ogImage: /blog/images/classpass-yoga-class-hero.webp
+heroImage: /blog/images/classpass-yoga-class-hero.webp
+heroAlt: "Woman in a pink top stretching in a side bend on a yoga mat during a group studio class, with a water bottle and yoga blocks beside her"
+heroPosition: "center 70%"
 keywords:
   - ClassPass Palm Springs
   - Palm Springs fitness studios ClassPass
@@ -70,7 +71,7 @@ If you want something outdoor and the heat is tolerable, the Indian Canyons trai
 
 <img src="/blog/images/ps-desert-moonrise.webp" alt="Desert moonrise over Palm Springs with palm trees silhouetted against a pink and blue sky" loading="lazy" width="1200" height="1800">
 
-<img src="/blog/images/sundune-palm-springs-condo.webp" alt="The Sundune vacation rental in Palm Springs California, close to ClassPass fitness studios and hiking trails" width="1400" height="933" loading="lazy" decoding="async">
+<img src="/blog/images/sundune-living-room-wide.webp" alt="Living room at The Sundune in Palm Springs with an orange door, sofa and patio slider" width="1800" height="1142" loading="lazy" decoding="async">
 <p class="image-caption">The Sundune in Palm Springs. An early morning class fits naturally into a stay here. Most studios are within a 10-minute drive.</p>
 
 ## Booking Tips

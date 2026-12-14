@@ -3,9 +3,10 @@ title: "Dog-Friendly Palm Springs: Rentals, Trails + What to Skip"
 date: 2026-01-03
 dateModified: 2026-07-30
 metaDescription: "Most Palm Springs vacation rentals don't allow pets. Which three do, plus dog-friendly trails, outdoor patios, and the restrictions most guides skip over."
-ogImage: /blog/images/cozy-cactus-backyard.webp
-heroImage: /blog/images/cozy-cactus-backyard.webp
-heroAlt: "person and dog walking through the desert near Palm Springs California on a sunny day"
+ogImage: /blog/images/terra-luz-pool-pergola-wide.webp
+heroImage: /blog/images/terra-luz-pool-pergola-wide.webp
+heroAlt: "Terra Luz backyard pool with blue and white striped umbrella and white loungers under a pergola, a dog-friendly rental in Indio California"
+heroPosition: "center 60%"
 keywords:
   - pet friendly Palm Springs
   - dog friendly Palm Springs vacation rental

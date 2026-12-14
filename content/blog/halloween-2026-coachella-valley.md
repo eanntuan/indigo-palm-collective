@@ -3,10 +3,10 @@ title: "Halloween 2026 Palm Springs and Coachella Valley: 7 Events"
 date: 2026-10-08
 dateModified: 2026-10-27
 metaDescription: "Halloween 2026 in Palm Springs and the Coachella Valley: seven checked events from Oct 24 to Halloween night, with dog-friendly picks and where to sleep."
-ogImage: /blog/images/cozy-cactus-aerial.webp
-heroImage: /blog/images/cozy-cactus-aerial.webp
-heroAlt: "Aerial view of an Indio neighborhood at sunset, with a purple and orange sky over the mountains of the Coachella Valley"
-heroPosition: "center 30%"
+ogImage: /blog/images/halloween-pumpkin-patch-california.webp
+heroImage: /blog/images/halloween-pumpkin-patch-california.webp
+heroAlt: "Families wandering a sunny pumpkin patch in California on a fall afternoon, with orange pumpkins laid out on the ground and tall trees behind"
+heroPosition: "center 70%"
 keywords:
   - Halloween 2026 Palm Springs
   - Halloween events Coachella Valley

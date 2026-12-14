@@ -2,9 +2,10 @@
 title: "Trivia Nights in the Coachella Valley: 7 Game Night Spots"
 date: 2026-07-21
 metaDescription: "Trivia nights and game night in the Coachella Valley: 7 spots for pub trivia, bingo, anime nights, and D&D in Palm Springs, Cathedral City, Palm Desert."
-ogImage: /blog/images/palm-springs-bar-cocktails.webp
-heroImage: /blog/images/palm-springs-bar-cocktails.webp
-heroAlt: "Cocktails lined up on a bar in Palm Springs at night, the kind of place that runs weekly trivia in the Coachella Valley"
+ogImage: /blog/images/cc-foosball-room.webp
+heroImage: /blog/images/cc-foosball-room.webp
+heroPosition: 75%
+heroAlt: "Foosball table in a bright living room with a sofa and colorful framed art, set up for game night at a Coachella Valley rental"
 keywords:
   - game night Coachella Valley
   - trivia night Palm Springs

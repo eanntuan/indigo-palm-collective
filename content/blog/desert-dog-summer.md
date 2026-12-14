@@ -3,9 +3,10 @@ title: "Dogs in Desert Heat: Keeping Pets Safe in Palm Springs"
 date: 2026-04-03
 dateModified: 2026-05-11
 metaDescription: "Dog safety in Coachella Valley heat: how to keep your pet safe when it hits 100 degrees in Palm Springs or Indio, and a local dog food brand worth knowing."
-ogImage: /blog/images/desert-dog-hero.webp
-heroImage: /blog/images/desert-dog-hero.webp
-heroAlt: "person walking a dog through the desert on a warm sunny day in the Coachella Valley"
+ogImage: /blog/images/desert-dog-summer-bulldog-joshua-tree.webp
+heroImage: /blog/images/desert-dog-summer-bulldog-joshua-tree.webp
+heroAlt: "White French Bulldog panting on a leash beside a collapsible water bowl on a dry desert trail in Joshua Tree"
+heroPosition: "center 35%"
 keywords:
   - dog friendly palm springs
   - desert heat dog safety

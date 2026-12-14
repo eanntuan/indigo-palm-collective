@@ -1,6 +1,6 @@
 ---
 title: "Coachella 2027 Weekend Stay Planner for Indio"
-date: 2026-12-01
+date: 2026-12-06
 metaDescription: "Plan a Coachella 2027 weekend in Indio: when to arrive, how to pace three festival days, how to get in and out, and how to compare totals before you book."
 ogImage: /blog/images/indian-palms-aerial-pool-courts-hero.webp
 heroImage: /blog/images/indian-palms-aerial-pool-courts-hero.webp
@@ -23,8 +23,8 @@ layout: blog-post.njk
 relatedPosts:
   - title: "Coachella 2027: Private Home, Walk to the Polo Grounds"
     url: /blog/coachella-2027-where-to-stay/
-  - title: "Stagecoach 2027 Weekend Stay Planner for Indio"
-    url: /blog/stagecoach-2027-weekend-stay-planner/
+  - title: "Stagecoach 2027: Location, Lodging, and What to Book"
+    url: /blog/stagecoach-2027-where-to-stay/
   - title: "Grocery Stores in the Coachella Valley"
     url: /blog/grocery-stores-coachella-valley/
 faqItems:

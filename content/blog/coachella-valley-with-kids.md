@@ -3,9 +3,10 @@ title: "Coachella Valley with Kids: Best Rentals, Activities, Tips"
 date: 2026-01-18
 dateModified: 2026-07-30
 metaDescription: "Coachella Valley with kids: best months to visit, family-friendly vacation rentals in Indio, and where to take toddlers and babies in the desert."
-ogImage: /blog/images/cozy-cactus-infant-gear.webp
-heroImage: /blog/images/cozy-cactus-infant-gear.webp
-heroAlt: "Baby and family gear laid out at Cozy Cactus vacation rental in Indio CA, pack n play stroller and infant supplies"
+ogImage: /blog/images/palm-springs-community-pool-palms.webp
+heroImage: /blog/images/palm-springs-community-pool-palms.webp
+heroAlt: "Sunny Palm Springs community pool with palm trees and lounge deck, a good spot for a family pool day in the Coachella Valley"
+heroPosition: "center 70%"
 keywords:
   - Coachella Valley with kids
   - family vacation rental Indio CA

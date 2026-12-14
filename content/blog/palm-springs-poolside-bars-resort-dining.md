@@ -3,9 +3,10 @@ title: "Palm Springs Pool Bars: 8 Resorts, No Room Needed"
 date: 2026-07-22
 dateModified: 2026-09-28
 metaDescription: "Pool bars and poolside dining in Palm Springs without booking a room: 8 resorts that welcome walk-ins and day passes, from lounge chairs to cocktails."
-ogImage: /blog/images/palm-springs-bar-cocktails.webp
-heroImage: /blog/images/palm-springs-bar-cocktails.webp
-heroAlt: "Cocktails lined up on a Palm Springs bar, the poolside-resort drink you can order as a walk-in without booking a hotel room"
+ogImage: /blog/images/palm-springs-community-pool-palms.webp
+heroImage: /blog/images/palm-springs-community-pool-palms.webp
+heroPosition: center
+heroAlt: "Bright blue resort pool in Palm Springs lined with palm trees and white mid-century buildings"
 keywords:
   - Palm Springs poolside bars
   - resort dining Palm Springs
