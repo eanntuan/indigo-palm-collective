@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay for the BNP Paribas Open: 12 Miles Out"
 date: 2026-06-22
-dateModified: 2026-10-01
+dateModified: 2026-12-14
 metaDescription: "Where to stay for the BNP Paribas Open 2027: The Sundune in Palm Springs sleeps 4 with 3 king beds, 12 miles from Indian Wells Tennis Garden, shared pool."
 ogImage: /blog/images/palm-springs-downtown-palm-canyon-drive-hero.webp
 heroImage: /blog/images/palm-springs-downtown-palm-canyon-drive-hero.webp
@@ -126,7 +126,7 @@ relatedPosts:
 <h2>Frequently Asked Questions</h2>
 
 <h3>When is the BNP Paribas Open 2027?</h3>
-<p>The 2026 tournament ran March 6-16. The 2027 dates are typically announced in fall of the preceding year, usually the same first-two-weeks-of-March window. Check <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer">bnpparibasopen.com</a> for confirmed 2027 dates once they're released.</p>
+<p>The 2027 tournament runs February 28 through March 14, per <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer">bnpparibasopen.com</a>, which is a few days earlier than the usual first-two-weeks-of-March window, so check your arrival date against the session schedule before you book.</p>
 
 <h3>How far is Palm Springs from Indian Wells Tennis Garden?</h3>
 <p>12 miles west via Highway 111, about 20 minutes in normal March traffic. Indian Wells sits between Palm Springs and Indio, making both roughly equidistant. Palm Springs gives you walkable city access and more to do on non-match days. Indio gives you more space per dollar and pool access at most price points for larger groups.</p>

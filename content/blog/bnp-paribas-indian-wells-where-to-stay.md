@@ -1,8 +1,8 @@
 ---
-title: "BNP Paribas Open 2027: Where to Stay Near Indian Wells"
+title: "Indian Wells 2027: BNP Paribas Open Dates and Where to Stay"
 date: 2025-12-10
-dateModified: 2026-11-03
-metaDescription: "Palm Springs or Indio for the BNP Paribas Open 2027? Private vacation rentals near Indian Wells Tennis Garden, what to look for, and why a private pool matters after a full day in stadium seats."
+dateModified: 2026-12-14
+metaDescription: "Indian Wells 2027 runs February 28 to March 14. Where to stay for the BNP Paribas Open, Palm Springs or Indio, and what to look for in a rental nearby."
 ogImage: /blog/images/bnp-paribas-stadium-packed.webp
 heroImage: /blog/images/bnp-paribas-stadium-packed.webp
 heroAlt: "Packed Stadium 1 at the BNP Paribas Open in Indian Wells California during a match with full crowd"
@@ -35,7 +35,7 @@ relatedPosts:
     url: /blog/bnp-paribas-open-restaurants/
 ---
 
-<p>The <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>BNP Paribas Open</strong></a> is one of the largest tennis events in the world outside the Grand Slams, a combined Masters 1000 and WTA 1000 tournament held every March at the <a href="https://www.iwtg.net/" target="_blank" rel="noopener noreferrer"><strong>Indian Wells Tennis Garden</strong></a>. It draws 450,000-plus attendees over two weeks. The venue sits in Indian Wells, California, a small city that sits almost exactly between Palm Springs and Indio.</p>
+<p>The <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>BNP Paribas Open</strong></a> is one of the largest tennis events in the world outside the Grand Slams, a combined Masters 1000 and WTA 1000 tournament held every March (in 2027 it runs February 28 through March 14) at the <a href="https://www.iwtg.net/" target="_blank" rel="noopener noreferrer"><strong>Indian Wells Tennis Garden</strong></a>. It draws 450,000-plus attendees over two weeks. The venue sits in Indian Wells, California, a small city that sits almost exactly between Palm Springs and Indio.</p>
 
 <p>That geography creates the core accommodation question: Palm Springs to the west, or Indio to the east? Both are about 20-25 minutes from the venue. The right answer depends on what you want the non-tennis hours to look like.</p>
 
