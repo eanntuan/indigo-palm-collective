@@ -211,7 +211,7 @@ export default {
     if (request.method === 'OPTIONS') {
       return new Response(null, {
         headers: {
-          'Access-Control-Allow-Origin': '*',
+          'Access-Control-Allow-Origin': 'https://indigopalm.co',
           'Access-Control-Allow-Methods': 'POST, OPTIONS',
           'Access-Control-Allow-Headers': 'Content-Type',
         },
@@ -227,7 +227,18 @@ export default {
     }
 
     try {
-      const { email } = await request.json();
+      const body = await request.json();
+      const { email } = body;
+      const origin = request.headers.get('Origin') || '';
+      const fromSite = /^https:\/\/(www\.)?indigopalm\.co$/.test(origin);
+      // Bots get a fake success so they don't retry; nothing is sent or saved.
+      if (!fromSite || body.hp || !(body.elapsed >= 2000)) {
+        console.warn('Signup rejected', JSON.stringify({ fromSite, hp: !!body.hp, elapsed: body.elapsed, form: body.form }));
+        return new Response(JSON.stringify({ success: true }), {
+          status: 200,
+          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
+        });
+      }
 
       if (typeof email !== 'string' || email.length > 254 || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(email)) {
         return new Response(JSON.stringify({
@@ -235,12 +246,19 @@ export default {
           error: 'Invalid email address'
         }), {
           status: 400,
-          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+          headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
         });
       }
 
-      const source = request.headers.get('Referer') || request.headers.get('Origin') || 'unknown';
-      ctx.waitUntil(saveToGoogleSheets(email, env).catch(err => console.error('Sheets save failed:', err)));
+      const a = body.attribution || {};
+      const source = [
+        `Form: ${body.form || 'unknown'} (${body.page || '?'})`,
+        `First touch: ${a.utmSource || a.referrer || 'direct'} / ${a.utmMedium || '-'} / ${a.utmCampaign || '-'}`,
+        `Landing page: ${a.landingPage || '?'}`,
+        `Seconds on page: ${Math.round(body.elapsed / 1000)}`,
+        `Country: ${request.cf?.country || '?'}`,
+      ].join('\n');
+      ctx.waitUntil(saveToGoogleSheets({ email, form: body.form, page: body.page, landingPage: a.landingPage, source: a.utmSource || a.referrer || 'direct', medium: a.utmMedium, campaign: a.utmCampaign, country: request.cf?.country }, env).catch(err => console.error('Sheets save failed:', err)));
 
       await sendWelcomeEmail(email, env);
 
@@ -251,7 +269,7 @@ export default {
         message: 'Welcome email sent! Check your inbox.'
       }), {
         status: 200,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
       });
 
     } catch (error) {
@@ -262,7 +280,7 @@ export default {
         debug: error.message,
       }), {
         status: 500,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://indigopalm.co' },
       });
     }
   },
@@ -299,7 +317,7 @@ async function sendOwnerNotification(email, source, env) {
       from: 'Indigo Palm Collective <hello@indigopalm.co>',
       to: ['indigopalmco@gmail.com'],
       subject: `New newsletter subscriber: ${email}`,
-      text: `New newsletter subscriber: ${email}\nSource: ${source}\nTime: ${new Date().toISOString()}`,
+      text: `New newsletter subscriber: ${email}\n${source}\nTime: ${new Date().toISOString()}`,
     }),
   });
   if (!response.ok) {
@@ -308,11 +326,11 @@ async function sendOwnerNotification(email, source, env) {
   }
 }
 
-async function saveToGoogleSheets(email, env) {
+async function saveToGoogleSheets(row, env) {
   const response = await fetch(env.SHEETS_WEBHOOK_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ email }),
+    body: JSON.stringify(row),
   });
   if (!response.ok) throw new Error('Failed to save to Google Sheets');
   return response.json();

@@ -2569,6 +2569,7 @@ nav ul.nav-dropdown li a:hover { background: var(--cream); }
         <form name="email-signup" class="email-form" id="emailSignupForm">
             <label for="emailSignupInput" class="sr-only">Email address</label>
             <input type="email" id="emailSignupInput" name="email" placeholder="Enter your email" required>
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
             <button type="submit">SIGN UP</button>
         </form>
         <div class="form-success" id="signupSuccess" style="display: none;">
@@ -2924,7 +2925,7 @@ nav ul.nav-dropdown li a:hover { background: var(--cream); }
         newsletterForm.addEventListener('submit', async (e) => {
             e.preventDefault();
 
-            const email = newsletterForm.querySelector('input[name="email"]').value;
+            const payload = ipSignupPayload(newsletterForm, 'home');
             const submitButton = newsletterForm.querySelector('button[type="submit"]');
 
             // Disable button during submission
@@ -2936,7 +2937,7 @@ nav ul.nav-dropdown li a:hover { background: var(--cream); }
                 const response = await fetch('https://newsletter.indigopalm.co/signup', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ email })
+                    body: JSON.stringify(payload)
                 });
 
                 const result = await response.json();
@@ -2950,7 +2951,9 @@ nav ul.nav-dropdown li a:hover { background: var(--cream); }
                     if (typeof gtag !== 'undefined') {
                         gtag('event', 'newsletter_signup', {
                             'event_category': 'engagement',
-                            'event_label': email
+                            'form': 'home',
+                            'first_touch_source': (payload.attribution.utmSource || payload.attribution.referrer || 'direct'),
+                            'first_touch_campaign': payload.attribution.utmCampaign || ''
                         });
                     }
                 } else {
