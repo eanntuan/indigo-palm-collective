@@ -439,6 +439,9 @@
     </style>
 <link rel="stylesheet" href="/css/site-nav.css?v=5">
 <script src="/js/site-nav.js?v=2" defer></script>
+<script>try{localStorage.getItem("ip_theme")==="dark"&&document.documentElement.classList.add("ip-dark")}catch(e){}</script>
+<link rel="stylesheet" href="/css/site-enhancements.css">
+<script src="/js/site-enhancements.js" defer></script>
 </head>
 <body class="ip-nav-offset">
 
@@ -733,6 +736,7 @@
         <div class="quiz-email" id="quiz-email">
             <p id="qe-msg">Get local guides and new availability by email.</p>
             <form id="qe-form">
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
                 <button type="submit">Send it</button>
             </form>
@@ -800,18 +804,18 @@
     let winnerName = '';
     document.getElementById('qe-form').addEventListener('submit', async function (e) {
         e.preventDefault();
-        const btn = this.querySelector('button'), email = this.email.value;
+        const btn = this.querySelector('button');
         btn.disabled = true;
         try {
             const res = await fetch('https://newsletter.indigopalm.co/signup', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ email, source: 'quiz', result: winnerName })
+                body: JSON.stringify(ipSignupPayload(this, 'quiz', { result: winnerName }))
             });
             const data = res.ok ? await res.json() : { success: false };
             if (!data.success) throw 0;
             this.style.display = 'none';
-            document.getElementById('qe-msg').textContent = 'Done. Check your inbox.';
+            document.getElementById('qe-msg').textContent = 'Check your inbox and tap Confirm.';
             document.getElementById('qe-note').style.display = 'none';
             gtag('event', 'quiz_email_signup', { event_category: 'Quiz', result: winnerName });
             if (typeof pintrk !== 'undefined') pintrk('track', 'lead');

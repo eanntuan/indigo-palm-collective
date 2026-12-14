@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "netlify dev",
-    "build": "eleventy --input=content/blog --output=blog",
+    "build": "eleventy --input=content/blog --output=blog && node scripts/build-search-index.js",
     "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/*.test.mjs",
     "deploy": "netlify deploy --prod",
     "test:sandbox": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/sandbox/*.e2e.mjs"
