@@ -92,6 +92,14 @@ layout: blog-post.njk
 
 <p>The addresses are spread out along both streets, so drive between them and pull over, then check the city page for the other ten if you want to keep going.</p>
 
+<h2>Two More Worth Knowing About</h2>
+
+<p>Two properties on <a href="https://www.palmspringslife.com/the-guide/hotels-resorts/6-desert-hot-springs-resorts-for-mineral-pools-and-spa-retreats/" target="_blank" rel="noopener">Palm Springs Life's recent Desert Hot Springs resort roundup</a> don't fit the day-trip format, so they sit outside the list above, but they're useful to know if you're planning an overnight.</p>
+
+<p><strong>Hope Springs</strong> (68075 Club Circle Drive) is a ten-room, adults-only resort with three mineral pools fed by its own well. Most listings say pool access is for overnight guests only, so treat it as a place to stay, not a place to drop in for the afternoon, and call (760) 329-4003 to confirm current rules.</p>
+
+<p><strong>We Care Spa</strong> (18000 Long Canyon Road) is a juice-fasting retreat, and everyone there, day visitor or week-long guest, follows the liquid fast with no food allowed. ResortPass lists its spa day pass from $644, which includes a massage or facial, classes, juices and pool access. Availability and pricing change, so check before you drive up.</p>
+
 <h2>Practical Notes for the Drive</h2>
 
 <p>From Indio: Take Gene Autry Trail north toward I-10, then continue north on Gene Autry/Palm Drive into Desert Hot Springs. It's a straight shot, about 20 minutes with no traffic. Google Maps works fine.</p>

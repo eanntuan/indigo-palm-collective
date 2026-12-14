@@ -13,12 +13,12 @@
     <meta name="description" content="Inside the Terra Luz kitchen and dining room: the Old Havana shelf vignette, terracotta accent wall, table setting details, and how the whole space flows into the pool patio.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://indigopalm.co/blog/terra-luz-kitchen-dining/">
-    <link rel="preload" as="image" href="/blog/images/terra-luz-kitchen-hero.webp">
+    <link rel="preload" as="image" href="/blog/images/terra-luz-kitchen-orange-wall-wide.webp">
 
     <!-- Open Graph -->
     <meta property="og:title" content="How We Designed the Terra Luz Kitchen and Dining Room">
     <meta property="og:description" content="Inside the Terra Luz kitchen and dining room: the Old Havana shelf vignette, terracotta accent wall, table setting details, and how the whole space flows into the pool patio.">
-    <meta property="og:image" content="https://indigopalm.co/blog/images/terra-luz-kitchen-hero.webp">
+    <meta property="og:image" content="https://indigopalm.co/blog/images/terra-luz-kitchen-orange-wall-wide.webp">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://indigopalm.co/blog/terra-luz-kitchen-dining/">
     <meta property="og:site_name" content="Indigo Palm Collective">
@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="How We Designed the Terra Luz Kitchen and Dining Room">
     <meta name="twitter:description" content="Inside the Terra Luz kitchen and dining room: the Old Havana shelf vignette, terracotta accent wall, table setting details, and how the whole space flows into the pool patio.">
-    <meta name="twitter:image" content="https://indigopalm.co/blog/images/terra-luz-kitchen-hero.webp">
+    <meta name="twitter:image" content="https://indigopalm.co/blog/images/terra-luz-kitchen-orange-wall-wide.webp">
 
     <!-- Pinterest Domain Verification -->
     <meta name="p:domain_verify" content="35e730ef4830250fbf8c3192312ebaa7" />
@@ -41,7 +41,7 @@
       "@type": "BlogPosting",
       "headline": "How We Designed the Terra Luz Kitchen and Dining Room",
       "description": "Inside the Terra Luz kitchen and dining room: the Old Havana shelf vignette, terracotta accent wall, table setting details, and how the whole space flows into the pool patio.",
-      "image": "https://indigopalm.co/blog/images/terra-luz-kitchen-hero.webp",
+      "image": "https://indigopalm.co/blog/images/terra-luz-kitchen-orange-wall-wide.webp",
       "author": {
         "@type": "Person",
         "name": "Eann Tuan",
@@ -298,7 +298,7 @@
 
     
     <header class="blog-hero">
-        <img class="blog-hero-img" src="/blog/images/terra-luz-kitchen-hero.webp" alt="Terra Luz dining table with wooden bowl of oranges and Talavera tile coasters, glass doors open to the pool patio in Indio California" width="1400" height="480" style="object-position:center;" loading="eager" fetchpriority="high">
+        <img class="blog-hero-img" src="/blog/images/terra-luz-kitchen-orange-wall-wide.webp" alt="Terra Luz kitchen in Indio California with geometric black and white tile, white range, terracotta orange wall, sage green cabinet and rattan dining chair" width="1400" height="480" style="object-position:center;" loading="eager" fetchpriority="high">
         <div class="blog-hero-inner">
             <div class="blog-eyebrow">Property Story</div>
             <h1>How We Designed the Terra Luz Kitchen and Dining Room</h1>
@@ -408,17 +408,18 @@
                 @media(max-width:480px){ #blogEmailForm button{flex:1 1 100%}}
             </style>
             <form id="blogEmailForm">
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <input type="email" name="email" placeholder="Your email" required>
                 <button type="submit">Subscribe</button>
             </form>
-            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">You're in. Check your inbox.</p>
+            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">Check your inbox and tap Confirm to finish.</p>
             <p id="blogEmailError" style="display:none;color:#a6473c;font-size:0.85rem;margin-top:1rem;">Something went wrong on our end. Email <a href="mailto:indigopalmco@gmail.com?subject=Newsletter%20signup" style="color:inherit;text-decoration:underline;">indigopalmco@gmail.com</a> and we'll add you directly.</p>
         </div>
     </section>
     <script>
         document.getElementById('blogEmailForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            const email = this.querySelector('input[name="email"]').value;
+            const payload = ipSignupPayload(this, 'blog', { post: location.pathname });
             const btn = this.querySelector('button');
             const errorEl = document.getElementById('blogEmailError');
             errorEl.style.display = 'none';
@@ -427,13 +428,13 @@
                 const res = await fetch('https://newsletter.indigopalm.co/signup', {
                     method: 'POST',
                     headers: {'Content-Type':'application/json'},
-                    body: JSON.stringify({email})
+                    body: JSON.stringify(payload)
                 });
                 const data = res.ok ? await res.json() : { success: false };
                 if (data.success) {
                     this.style.display = 'none';
                     document.getElementById('blogEmailSuccess').style.display = 'block';
-                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','event_label':email});
+                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','form':'blog','post':location.pathname,'first_touch_source':(payload.attribution.utmSource||payload.attribution.referrer||'direct'),'first_touch_campaign':payload.attribution.utmCampaign||''});
                     if (typeof pintrk !== 'undefined') pintrk('track','lead');
                 } else {
                     btn.disabled = false; btn.textContent = 'Subscribe';

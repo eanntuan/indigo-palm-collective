@@ -3,10 +3,10 @@ title: "Palm Springs Art Galleries: Uptown and Backstreet Districts"
 date: 2026-07-11
 dateModified: 2026-09-16
 metaDescription: "Palm Springs art galleries guide: the Uptown Design District, Backstreet Art District, Janssen Artspace, and where to start your walk downtown."
-ogImage: /blog/images/tropicale-palm-springs.webp
-heroImage: /blog/images/tropicale-palm-springs.webp
-heroPosition: "center 75%"
-heroAlt: "Coral pink mid-century building with a teal Tropicale sign in Palm Springs, framed by palm trees under blue sky"
+ogImage: /blog/images/coachella-valley-murals-2.webp
+heroImage: /blog/images/coachella-valley-murals-2.webp
+heroAlt: "Colorful pop-art portrait mural on the wall of a Palm Springs storefront, with a blue patio umbrella and rainbow-painted steps"
+heroPosition: "center 50%"
 keywords:
   - Palm Springs art galleries
   - Uptown Design District galleries

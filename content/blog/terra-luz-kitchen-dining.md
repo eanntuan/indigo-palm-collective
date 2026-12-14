@@ -2,9 +2,9 @@
 title: "How We Designed the Terra Luz Kitchen and Dining Room"
 date: 2026-06-05
 metaDescription: "Inside the Terra Luz kitchen and dining room: the Old Havana shelf vignette, terracotta accent wall, table setting details, and how the whole space flows into the pool patio."
-ogImage: /blog/images/terra-luz-kitchen-hero.webp
-heroImage: /blog/images/terra-luz-kitchen-hero.webp
-heroAlt: "Terra Luz dining table with wooden bowl of oranges and Talavera tile coasters, glass doors open to the pool patio in Indio California"
+ogImage: /blog/images/terra-luz-kitchen-orange-wall-wide.webp
+heroImage: /blog/images/terra-luz-kitchen-orange-wall-wide.webp
+heroAlt: "Terra Luz kitchen in Indio California with geometric black and white tile, white range, terracotta orange wall, sage green cabinet and rattan dining chair"
 keywords:
   - terra luz kitchen dining room
   - vacation rental kitchen design indio

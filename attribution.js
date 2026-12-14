@@ -22,3 +22,19 @@
     // localStorage unavailable (private mode, blocked storage) — skip silently
   }
 })();
+
+// Signup payload shared by every newsletter form: honeypot, time-on-page, first-touch UTM.
+var ipLoadedAt = Date.now();
+window.ipSignupPayload = function (form, name, extra) {
+  var a = {};
+  try { a = JSON.parse(localStorage.getItem('ip_attribution') || '{}'); } catch (e) {}
+  var hp = form.querySelector('input[name="company_url"]');
+  return Object.assign({
+    email: form.querySelector('input[name="email"]').value,
+    form: name,
+    page: location.pathname,
+    hp: hp ? hp.value : '',
+    elapsed: Date.now() - ipLoadedAt,
+    attribution: a
+  }, extra || {});
+};

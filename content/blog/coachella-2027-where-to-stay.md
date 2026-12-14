@@ -1,7 +1,7 @@
 ---
 title: "Coachella 2027: Private Home, Walk to the Polo Grounds"
 date: 2026-06-16
-dateModified: 2026-07-30
+dateModified: 2026-12-11
 metaDescription: "Skip the shuttle math. A private Indio home with a pool, walking distance to the gates, sleeps 8, and no rideshare surge pricing for Coachella 2027."
 ogImage: /blog/images/festival-coachella-aerial.webp
 heroImage: /blog/images/festival-coachella-aerial.webp
@@ -107,7 +107,7 @@ relatedPosts:
 
 <h2>When to Book</h2>
 
-<p>The best Indian Palms vacation rentals for Coachella weekend book out in October or November of the preceding year. By January, walking-distance properties with private pools have limited availability at reasonable rates. If you're reading this before fall 2026, you're in the right window for 2027. After January, check both weekends and consider whether the weekend 2 inventory is more open.</p>
+<p>The best Indian Palms vacation rentals for Coachella weekend book out in October or November of the preceding year. By January, walking-distance properties with private pools have limited availability at reasonable rates. If you're reading this in December 2026, the prime window has mostly closed, so book this month if you can and check both weekends, since weekend 2 inventory can stay more open.</p>
 
 <p>For everything else about logistics once you arrive: the <a href="/blog/stagecoach-2027-where-to-stay/">Stagecoach guide</a> covers the Empire Polo Club neighborhood in detail. Most of it applies directly to Coachella.</p>
 
@@ -123,7 +123,7 @@ relatedPosts:
 <p>Indio for groups. Palm Springs for couples or solo travelers who want city access over festival proximity. The polo grounds are in Indio. Groups staying in Indio can return to their rental mid-day to recover, avoid surge pricing on rideshares, and walk home after the headliner. That proximity compounds meaningfully over three days.</p>
 
 <h3>How early should I book a Coachella 2027 vacation rental?</h3>
-<p>October or November 2026 for the best Indian Palms properties with private pools. By January 2027, walking-distance inventory at reasonable rates is mostly gone. Terra Luz is our private-pool option and the Cozy Cactus is the hot-tub-plus-community-pools option, and both open their calendars to direct bookings before Airbnb listings go live, so <a href="https://indigopalm.co" target="_blank" rel="noopener noreferrer">booking direct</a> early gives you first access.</p>
+<p>The best Indian Palms properties with private pools go in October and November of 2026, and by January 2027 walking-distance inventory at reasonable rates is mostly gone, so if you are still looking in December, book now and check weekend 2 first. Terra Luz is our private-pool option and the Cozy Cactus is the hot-tub-plus-community-pools option, and both open their calendars to direct bookings before Airbnb listings go live, so <a href="https://indigopalm.co" target="_blank" rel="noopener noreferrer">booking direct</a> early gives you first access.</p>
 
 <h3>Can I bring my dog to a Coachella vacation rental near the polo grounds?</h3>
 <p>Terra Luz inside Indian Palms Country Club is dog-friendly with a $150 per pet, per stay fee and a two-dog maximum, plus a fully fenced backyard that makes festival logistics manageable when you're out for long hours. The Cozy Cactus in the same neighborhood is not pet-friendly. Confirm any pet policy before booking, and check that the yard is securely fenced if your dog will be alone during festival hours.</p>
@@ -168,7 +168,7 @@ relatedPosts:
       "name": "How early should I book a Coachella 2027 vacation rental?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "October or November 2026 for the best Indian Palms properties with private pools. By January 2027, walking-distance inventory at reasonable rates is mostly gone. Terra Luz is our private-pool option and the Cozy Cactus is the hot-tub-plus-community-pools option, and both open their calendars to direct bookings before Airbnb listings go live, so booking direct early gives you first access."
+        "text": "The best Indian Palms properties with private pools go in October and November of 2026, and by January 2027 walking-distance inventory at reasonable rates is mostly gone, so if you are still looking in December, book now and check weekend 2 first. Terra Luz is our private-pool option and the Cozy Cactus is the hot-tub-plus-community-pools option, and both open their calendars to direct bookings before Airbnb listings go live, so booking direct early gives you first access."
       }
     },
     {

@@ -1,8 +1,8 @@
 ---
-title: "Indian Wells 2027: BNP Paribas Open Dates and Where to Stay"
+title: "BNP Paribas Open 2027: Hotels & Rentals Near Indian Wells"
 date: 2025-12-10
 dateModified: 2026-12-14
-metaDescription: "Indian Wells 2027 runs February 28 to March 14. Where to stay for the BNP Paribas Open, Palm Springs or Indio, and what to look for in a rental nearby."
+metaDescription: "BNP Paribas Open 2027 runs Feb 28 to Mar 14 in Indian Wells. Hotels near the Tennis Garden, plus Indio and Palm Springs rentals with private pools."
 ogImage: /blog/images/bnp-paribas-stadium-packed.webp
 heroImage: /blog/images/bnp-paribas-stadium-packed.webp
 heroAlt: "Packed Stadium 1 at the BNP Paribas Open in Indian Wells California during a match with full crowd"
@@ -39,19 +39,17 @@ relatedPosts:
 
 <p>That geography creates the core accommodation question: Palm Springs to the west, or Indio to the east? Both are about 20-25 minutes from the venue. The right answer depends on what you want the non-tennis hours to look like.</p>
 
+<h2>BNP Paribas Open 2027: Dates, Location and Tickets</h2>
+
+<p>The 2027 tournament runs <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer">February 28 to March 14</a> at the Indian Wells Tennis Garden, 78-200 Miles Avenue in Indian Wells, with qualifying first and the main draw starting Wednesday, March 3, according to the <a href="https://www.axs.com/sg/events/1484021/2027-bnp-paribas-open-session-01-wednesday-day-session-tickets" target="_blank" rel="noopener noreferrer">AXS session listings</a>. Tickets are sold through the official site and AXS.</p>
+
+<p>If you want to be there for the finals, March 13 and 14 are the nights to lock in first.</p>
+
 <img src="/blog/images/indian-wells-tennis-garden-aerial.webp" alt="Aerial view of the Indian Wells Tennis Garden showing Stadium 1, practice courts, and the Santa Rosa Mountains in the background" width="1024" height="768" loading="lazy">
 <p class="image-caption">The Indian Wells Tennis Garden from above. Stadium 1 seats just over 16,000. The practice courts in the back are where you can watch top players warm up at very close range on a grounds pass.</p>
 
 <img src="/blog/images/indian-palms-front-entrance.webp" alt="Indian Palms Country Club entrance gate in Indio California, a neighborhood popular with BNP Paribas Open attendees" width="1400" height="933" loading="lazy">
 <p class="image-caption">Indian Palms Country Club in Indio, about 20 minutes from the Indian Wells Tennis Garden. Quiet neighborhood, private pools common, good value for groups.</p>
-
-<h2>Coming for the WTA Finals in November 2026?</h2>
-
-<p>The Tennis Garden gets a second big tournament this year. The <a href="https://www.wtatennis.com/tournaments/808/wta-finals/2026" target="_blank" rel="noopener noreferrer"><strong>WTA Finals</strong></a>, the season-ending championship for the top women's singles players and doubles teams, run November 8 to 15, 2026, after the event was relocated from Riyadh.</p>
-
-<p>Round-robin matches fill Sunday, November 8 through Friday the 13th, with the semifinals Saturday and the final Sunday the 15th. Sessions are in Stadium 2, so even a cheap seat sits far closer to the court than a cheap seat in Stadium 1 does in March. Per the <a href="https://www.wtatennis.com/news/4526239/how-to-get-tickets-for-the-2026-wta-finals-in-indian-wells" target="_blank" rel="noopener noreferrer">WTA's ticket guide</a>, single sessions start at $75 for the first two days and climb to $130 for the final, and the Championship Weekend package starts at $290.</p>
-
-<p>The Palm Springs versus Indio math below works the same as it does in March, with one November twist: desert evenings get cool enough that an unheated pool turns into scenery. At <a href="/terra-luz/">Terra Luz</a> we heat the private pool for $75 a day, and <a href="/cozy-cactus/">The Cozy Cactus</a> has a private hot tub, which is where I'd want to end a long day of round-robin matches.</p>
 
 <h2>What the BNP Paribas Open Is</h2>
 
@@ -60,6 +58,12 @@ relatedPosts:
 <p>Stadium 1 is the main draw, with capacity just over 16,000. There are also permanent show courts and outer courts where you can watch early-round matches with a grounds pass at much closer range than you'd get at a Grand Slam. The venue itself is well-designed for the desert: shaded concourses, open sightlines, and a layout that makes it easy to move between courts.</p>
 
 <p>Match days run from roughly 10am to 10pm with multiple courts running simultaneously. Most attendees spend 6-10 hours at the venue on a match day. That's a long time in stadium seats in March desert heat, and it makes what you come home to more important than it might seem when you're booking.</p>
+
+<h2>Hotels Near the Indian Wells Tennis Garden</h2>
+
+<p>The closest full-service hotels sit in Indian Wells and La Quinta, roughly 1.3 to 2 miles from the gates depending on which map you trust: the <a href="https://www.tripadvisor.com/HotelsNear-g32523-d291280-Indian_Wells_Tennis_Garden-Indian_Wells_Greater_Palm_Springs_California.html" target="_blank" rel="noopener noreferrer">Tripadvisor distance list</a> puts the Renaissance Esmeralda at about 1.4 miles, the Grand Hyatt Indian Wells at 1.5, and the Tommy Bahama Miramonte and the Indian Wells Resort Hotel in the same range. Plan on driving rather than walking, since the distance is more than a mile each way.</p>
+
+<p>The catch is price and availability. Rooms this close tend to fill first and charge the most during tournament weeks, and a hotel room has no kitchen, no private pool and no room for a group to spread out. If you are two people who want to roll out of bed and be at the gates in ten minutes, a hotel is the right call. For four or more, or a trip longer than a long weekend, a rental 20 to 25 minutes away in Palm Springs or Indio usually costs less per person and gives you a place to recover.</p>
 
 <h2>Staying in Palm Springs</h2>
 

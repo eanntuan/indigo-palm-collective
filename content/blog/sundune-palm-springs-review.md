@@ -2,9 +2,9 @@
 title: "The Sundune Palm Springs: What 40 Guests Say"
 date: 2026-02-26
 metaDescription: "The Sundune Palm Springs: 4.93 stars across 40 stays. What guests say about the 2BR condo, the Uptown area, shared pool access, and what to expect."
-ogImage: /blog/images/sundune-palm-springs-condo.webp
-heroImage: /blog/images/sundune-palm-springs-condo.webp
-heroAlt: "Palm Springs midcentury modern vacation rental pool and patio"
+ogImage: /blog/images/sundune-living-room-wide.webp
+heroImage: /blog/images/sundune-living-room-wide.webp
+heroAlt: "Living room at The Sundune in Palm Springs with an orange front door, tan sofa, dining table and sliding doors to the patio"
 keywords:
   - Sundune Palm Springs review
   - Sundune Airbnb Palm Springs
@@ -85,8 +85,8 @@ relatedPosts:
 
 <h2>Booking</h2>
 
-<img src="/blog/images/sundune-palm-springs-condo.webp" alt="The Sundune Palm Springs vacation rental condo exterior with pool and midcentury modern architecture" width="1400" height="933" loading="lazy" decoding="async">
-<p class="image-caption">The Sundune at Palm Springs. Two bedrooms, two bathrooms, three king beds, and a shared HOA pool at Palm Canyon Villas.</p>
+<img src="/blog/images/sundune-kitchen-pink-tile.webp" alt="Kitchen at The Sundune in Palm Springs with pink tile" width="1800" height="1200" loading="lazy" decoding="async">
+<p class="image-caption">The kitchen at The Sundune. Two bedrooms, two bathrooms, three king beds, and a shared HOA pool at Palm Canyon Villas.</p>
 
 <p>The Sundune books out quickly for BNP Paribas Open weeks in March and during Coachella/Stagecoach weekends. If you're planning around a specific event, check availability early, ideally 2-3 months out.</p>
 

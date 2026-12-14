@@ -1,5 +1,5 @@
 ---
-title: "Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe"
+title: "Best Bars in Palm Springs: 11 Spots Locals Actually Drink"
 date: 2026-03-04
 dateModified: 2026-08-12
 metaDescription: "Margaritas at La Perlita, drag at Toucans, and nine more bars in Palm Springs sorted by vibe. No sponsored picks, just where we drink. Updated for 2026."

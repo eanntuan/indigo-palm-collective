@@ -13,12 +13,12 @@
     <meta name="description" content="Most Palm Springs vacation rentals don&#39;t allow pets. Which three do, plus dog-friendly trails, outdoor patios, and the restrictions most guides skip over.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://indigopalm.co/blog/pet-friendly-palm-springs/">
-    <link rel="preload" as="image" href="/blog/images/cozy-cactus-backyard.webp">
+    <link rel="preload" as="image" href="/blog/images/terra-luz-pool-pergola-wide.webp">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Dog-Friendly Palm Springs: Rentals, Trails + What to Skip">
     <meta property="og:description" content="Most Palm Springs vacation rentals don&#39;t allow pets. Which three do, plus dog-friendly trails, outdoor patios, and the restrictions most guides skip over.">
-    <meta property="og:image" content="https://indigopalm.co/blog/images/cozy-cactus-backyard.webp">
+    <meta property="og:image" content="https://indigopalm.co/blog/images/terra-luz-pool-pergola-wide.webp">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://indigopalm.co/blog/pet-friendly-palm-springs/">
     <meta property="og:site_name" content="Indigo Palm Collective">
@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Dog-Friendly Palm Springs: Rentals, Trails + What to Skip">
     <meta name="twitter:description" content="Most Palm Springs vacation rentals don&#39;t allow pets. Which three do, plus dog-friendly trails, outdoor patios, and the restrictions most guides skip over.">
-    <meta name="twitter:image" content="https://indigopalm.co/blog/images/cozy-cactus-backyard.webp">
+    <meta name="twitter:image" content="https://indigopalm.co/blog/images/terra-luz-pool-pergola-wide.webp">
 
     <!-- Pinterest Domain Verification -->
     <meta name="p:domain_verify" content="35e730ef4830250fbf8c3192312ebaa7" />
@@ -41,7 +41,7 @@
       "@type": "BlogPosting",
       "headline": "Dog-Friendly Palm Springs: Rentals, Trails + What to Skip",
       "description": "Most Palm Springs vacation rentals don't allow pets. Which three do, plus dog-friendly trails, outdoor patios, and the restrictions most guides skip over.",
-      "image": "https://indigopalm.co/blog/images/cozy-cactus-backyard.webp",
+      "image": "https://indigopalm.co/blog/images/terra-luz-pool-pergola-wide.webp",
       "author": {
         "@type": "Person",
         "name": "Eann Tuan",
@@ -353,7 +353,7 @@
 
     
     <header class="blog-hero">
-        <img class="blog-hero-img" src="/blog/images/cozy-cactus-backyard.webp" alt="person and dog walking through the desert near Palm Springs California on a sunny day" width="1400" height="480" style="object-position:center;" loading="eager" fetchpriority="high">
+        <img class="blog-hero-img" src="/blog/images/terra-luz-pool-pergola-wide.webp" alt="Terra Luz backyard pool with blue and white striped umbrella and white loungers under a pergola, a dog-friendly rental in Indio California" width="1400" height="480" style="object-position:center 60%;" loading="eager" fetchpriority="high">
         <div class="blog-hero-inner">
             <div class="blog-eyebrow">Travel Guide</div>
             <h1>Dog-Friendly Palm Springs: Rentals, Trails + What to Skip</h1>
@@ -482,17 +482,18 @@
                 @media(max-width:480px){ #blogEmailForm button{flex:1 1 100%}}
             </style>
             <form id="blogEmailForm">
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <input type="email" name="email" placeholder="Your email" required>
                 <button type="submit">Subscribe</button>
             </form>
-            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">You're in. Check your inbox.</p>
+            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">Check your inbox and tap Confirm to finish.</p>
             <p id="blogEmailError" style="display:none;color:#a6473c;font-size:0.85rem;margin-top:1rem;">Something went wrong on our end. Email <a href="mailto:indigopalmco@gmail.com?subject=Newsletter%20signup" style="color:inherit;text-decoration:underline;">indigopalmco@gmail.com</a> and we'll add you directly.</p>
         </div>
     </section>
     <script>
         document.getElementById('blogEmailForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            const email = this.querySelector('input[name="email"]').value;
+            const payload = ipSignupPayload(this, 'blog', { post: location.pathname });
             const btn = this.querySelector('button');
             const errorEl = document.getElementById('blogEmailError');
             errorEl.style.display = 'none';
@@ -501,13 +502,13 @@
                 const res = await fetch('https://newsletter.indigopalm.co/signup', {
                     method: 'POST',
                     headers: {'Content-Type':'application/json'},
-                    body: JSON.stringify({email})
+                    body: JSON.stringify(payload)
                 });
                 const data = res.ok ? await res.json() : { success: false };
                 if (data.success) {
                     this.style.display = 'none';
                     document.getElementById('blogEmailSuccess').style.display = 'block';
-                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','event_label':email});
+                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','form':'blog','post':location.pathname,'first_touch_source':(payload.attribution.utmSource||payload.attribution.referrer||'direct'),'first_touch_campaign':payload.attribution.utmCampaign||''});
                     if (typeof pintrk !== 'undefined') pintrk('track','lead');
                 } else {
                     btn.disabled = false; btn.textContent = 'Subscribe';

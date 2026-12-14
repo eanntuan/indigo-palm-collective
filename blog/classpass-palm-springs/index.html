@@ -13,12 +13,12 @@
     <meta name="description" content="ClassPass in Palm Springs: thinner studio selection than a big city, but still useful. What&#39;s available, which cities have more options, and how to book.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://indigopalm.co/blog/classpass-palm-springs/">
-    <link rel="preload" as="image" href="/blog/images/classpass-fitness-studio.webp">
+    <link rel="preload" as="image" href="/blog/images/classpass-yoga-class-hero.webp">
 
     <!-- Open Graph -->
     <meta property="og:title" content="ClassPass in Palm Springs: Studios, Options, What to Expect">
     <meta property="og:description" content="ClassPass in Palm Springs: thinner studio selection than a big city, but still useful. What&#39;s available, which cities have more options, and how to book.">
-    <meta property="og:image" content="https://indigopalm.co/blog/images/classpass-fitness-studio.webp">
+    <meta property="og:image" content="https://indigopalm.co/blog/images/classpass-yoga-class-hero.webp">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://indigopalm.co/blog/classpass-palm-springs/">
     <meta property="og:site_name" content="Indigo Palm Collective">
@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="ClassPass in Palm Springs: Studios, Options, What to Expect">
     <meta name="twitter:description" content="ClassPass in Palm Springs: thinner studio selection than a big city, but still useful. What&#39;s available, which cities have more options, and how to book.">
-    <meta name="twitter:image" content="https://indigopalm.co/blog/images/classpass-fitness-studio.webp">
+    <meta name="twitter:image" content="https://indigopalm.co/blog/images/classpass-yoga-class-hero.webp">
 
     <!-- Pinterest Domain Verification -->
     <meta name="p:domain_verify" content="35e730ef4830250fbf8c3192312ebaa7" />
@@ -41,7 +41,7 @@
       "@type": "BlogPosting",
       "headline": "ClassPass in Palm Springs: Studios, Options, What to Expect",
       "description": "ClassPass in Palm Springs: thinner studio selection than a big city, but still useful. What's available, which cities have more options, and how to book.",
-      "image": "https://indigopalm.co/blog/images/classpass-fitness-studio.webp",
+      "image": "https://indigopalm.co/blog/images/classpass-yoga-class-hero.webp",
       "author": {
         "@type": "Person",
         "name": "Eann Tuan",
@@ -298,7 +298,7 @@
 
     
     <header class="blog-hero">
-        <img class="blog-hero-img" src="/blog/images/classpass-fitness-studio.webp" alt="yoga and fitness studio class in Palm Springs California, woman on mat in a bright studio space" width="1400" height="480" style="object-position:center;" loading="eager" fetchpriority="high">
+        <img class="blog-hero-img" src="/blog/images/classpass-yoga-class-hero.webp" alt="Woman in a pink top stretching in a side bend on a yoga mat during a group studio class, with a water bottle and yoga blocks beside her" width="1400" height="480" style="object-position:center 70%;" loading="eager" fetchpriority="high">
         <div class="blog-hero-inner">
             <div class="blog-eyebrow">Local Guide</div>
             <h1>ClassPass in Palm Springs: Studios, Options, What to Expect</h1>
@@ -334,7 +334,7 @@
 <p>The valley has several drop-in studios that don't use ClassPass at all. Palm Springs has yoga studios on Palm Canyon Drive that take walk-ins. Some resort fitness centers charge a day pass fee that's reasonable if you're already in the area. The Palm Springs Recreation Department has public facilities that are open to visitors.</p>
 <p>If you want something outdoor and the heat is tolerable, the Indian Canyons trails and the trails at Palm Springs offer solid morning hikes that don't require a reservation. The <a href="/blog/palm-springs-morning-vs-evening/">Palm Springs morning guide</a> covers some of this if you want the fuller picture on timing your outdoor time right.</p>
 <img class="portrait" src="/blog/images/ps-desert-moonrise.webp" alt="Desert moonrise over Palm Springs with palm trees silhouetted against a pink and blue sky" loading="lazy" width="1200" height="1800">
-<img src="/blog/images/sundune-palm-springs-condo.webp" alt="The Sundune vacation rental in Palm Springs California, close to ClassPass fitness studios and hiking trails" width="1400" height="933" loading="lazy" decoding="async">
+<img src="/blog/images/sundune-living-room-wide.webp" alt="Living room at The Sundune in Palm Springs with an orange door, sofa and patio slider" width="1800" height="1142" loading="lazy" decoding="async">
 <p class="image-caption">The Sundune in Palm Springs. An early morning class fits naturally into a stay here. Most studios are within a 10-minute drive.</p>
 <h2>Booking Tips</h2>
 <p>Book classes 7 days out if your plan allows it. That's the typical opening window and gives you first access to the best slots. Keep an eye on cancellations the day before, since people often drop classes when travel plans shift.</p>
@@ -452,17 +452,18 @@
                 @media(max-width:480px){ #blogEmailForm button{flex:1 1 100%}}
             </style>
             <form id="blogEmailForm">
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <input type="email" name="email" placeholder="Your email" required>
                 <button type="submit">Subscribe</button>
             </form>
-            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">You're in. Check your inbox.</p>
+            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">Check your inbox and tap Confirm to finish.</p>
             <p id="blogEmailError" style="display:none;color:#a6473c;font-size:0.85rem;margin-top:1rem;">Something went wrong on our end. Email <a href="mailto:indigopalmco@gmail.com?subject=Newsletter%20signup" style="color:inherit;text-decoration:underline;">indigopalmco@gmail.com</a> and we'll add you directly.</p>
         </div>
     </section>
     <script>
         document.getElementById('blogEmailForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            const email = this.querySelector('input[name="email"]').value;
+            const payload = ipSignupPayload(this, 'blog', { post: location.pathname });
             const btn = this.querySelector('button');
             const errorEl = document.getElementById('blogEmailError');
             errorEl.style.display = 'none';
@@ -471,13 +472,13 @@
                 const res = await fetch('https://newsletter.indigopalm.co/signup', {
                     method: 'POST',
                     headers: {'Content-Type':'application/json'},
-                    body: JSON.stringify({email})
+                    body: JSON.stringify(payload)
                 });
                 const data = res.ok ? await res.json() : { success: false };
                 if (data.success) {
                     this.style.display = 'none';
                     document.getElementById('blogEmailSuccess').style.display = 'block';
-                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','event_label':email});
+                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','form':'blog','post':location.pathname,'first_touch_source':(payload.attribution.utmSource||payload.attribution.referrer||'direct'),'first_touch_campaign':payload.attribution.utmCampaign||''});
                     if (typeof pintrk !== 'undefined') pintrk('track','lead');
                 } else {
                     btn.disabled = false; btn.textContent = 'Subscribe';

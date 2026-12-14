@@ -7,7 +7,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe</title>
+    <title>Best Bars in Palm Springs: 11 Spots Locals Actually Drink</title>
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="Margaritas at La Perlita, drag at Toucans, and nine more bars in Palm Springs sorted by vibe. No sponsored picks, just where we drink. Updated for 2026.">
@@ -16,7 +16,7 @@
     <link rel="preload" as="image" href="/blog/images/palm-springs-bar-cocktails.webp">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe">
+    <meta property="og:title" content="Best Bars in Palm Springs: 11 Spots Locals Actually Drink">
     <meta property="og:description" content="Margaritas at La Perlita, drag at Toucans, and nine more bars in Palm Springs sorted by vibe. No sponsored picks, just where we drink. Updated for 2026.">
     <meta property="og:image" content="https://indigopalm.co/blog/images/palm-springs-bar-cocktails.webp">
     <meta property="og:type" content="article">
@@ -27,7 +27,7 @@
     <meta property="article:modified_time" content="2026-08-12">
     <meta property="article:author" content="https://indigopalm.co">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe">
+    <meta name="twitter:title" content="Best Bars in Palm Springs: 11 Spots Locals Actually Drink">
     <meta name="twitter:description" content="Margaritas at La Perlita, drag at Toucans, and nine more bars in Palm Springs sorted by vibe. No sponsored picks, just where we drink. Updated for 2026.">
     <meta name="twitter:image" content="https://indigopalm.co/blog/images/palm-springs-bar-cocktails.webp">
 
@@ -39,7 +39,7 @@
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "headline": "Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe",
+      "headline": "Best Bars in Palm Springs: 11 Spots Locals Actually Drink",
       "description": "Margaritas at La Perlita, drag at Toucans, and nine more bars in Palm Springs sorted by vibe. No sponsored picks, just where we drink. Updated for 2026.",
       "image": "https://indigopalm.co/blog/images/palm-springs-bar-cocktails.webp",
       "author": {
@@ -82,7 +82,7 @@
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://indigopalm.co"},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://indigopalm.co/blog"},
-        {"@type": "ListItem", "position": 3, "name": "Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe", "item": "https://indigopalm.co/blog/palm-springs-bars/"}
+        {"@type": "ListItem", "position": 3, "name": "Best Bars in Palm Springs: 11 Spots Locals Actually Drink", "item": "https://indigopalm.co/blog/palm-springs-bars/"}
       ]
     }
     </script>
@@ -301,7 +301,7 @@
         <img class="blog-hero-img" src="/blog/images/palm-springs-bar-cocktails.webp" alt="bartender pouring a cocktail at a Palm Springs bar, colorful drinks and warm evening lighting" width="1400" height="480" style="object-position:center;" loading="eager" fetchpriority="high">
         <div class="blog-hero-inner">
             <div class="blog-eyebrow">Local Guide</div>
-            <h1>Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe</h1>
+            <h1>Best Bars in Palm Springs: 11 Spots Locals Actually Drink</h1>
             <div class="article-meta">By Eann Tuan · March 4, 2026 · <span class="read-time">10 min read</span></div>
         </div>
     </header>
@@ -595,7 +595,7 @@
         <div class="cta-box">
             <h3>Ready to Book?</h3>
             <p>Two bedrooms, three king beds, and a shared pool and spa in Palm Springs. Sleeps up to four.</p>
-            <a href="/booking-flow/?property=ps-retreat" class="cta-button" onclick="gtag('event', 'blog_cta_click', {'event_category': 'Booking', 'event_label': 'The Sundune at Palm Springs - Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe', 'value': 1});">Book The Sundune</a>
+            <a href="/booking-flow/?property=ps-retreat" class="cta-button" onclick="gtag('event', 'blog_cta_click', {'event_category': 'Booking', 'event_label': 'The Sundune at Palm Springs - Best Bars in Palm Springs: 11 Spots Locals Actually Drink', 'value': 1});">Book The Sundune</a>
         </div>
     </article>
 
@@ -612,17 +612,18 @@
                 @media(max-width:480px){ #blogEmailForm button{flex:1 1 100%}}
             </style>
             <form id="blogEmailForm">
+            <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <input type="email" name="email" placeholder="Your email" required>
                 <button type="submit">Subscribe</button>
             </form>
-            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">You're in. Check your inbox.</p>
+            <p id="blogEmailSuccess" style="display:none;color:#738561;font-size:0.9rem;margin-top:1rem;">Check your inbox and tap Confirm to finish.</p>
             <p id="blogEmailError" style="display:none;color:#a6473c;font-size:0.85rem;margin-top:1rem;">Something went wrong on our end. Email <a href="mailto:indigopalmco@gmail.com?subject=Newsletter%20signup" style="color:inherit;text-decoration:underline;">indigopalmco@gmail.com</a> and we'll add you directly.</p>
         </div>
     </section>
     <script>
         document.getElementById('blogEmailForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            const email = this.querySelector('input[name="email"]').value;
+            const payload = ipSignupPayload(this, 'blog', { post: location.pathname });
             const btn = this.querySelector('button');
             const errorEl = document.getElementById('blogEmailError');
             errorEl.style.display = 'none';
@@ -631,13 +632,13 @@
                 const res = await fetch('https://newsletter.indigopalm.co/signup', {
                     method: 'POST',
                     headers: {'Content-Type':'application/json'},
-                    body: JSON.stringify({email})
+                    body: JSON.stringify(payload)
                 });
                 const data = res.ok ? await res.json() : { success: false };
                 if (data.success) {
                     this.style.display = 'none';
                     document.getElementById('blogEmailSuccess').style.display = 'block';
-                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','event_label':email});
+                    if (typeof gtag !== 'undefined') gtag('event','newsletter_signup',{'event_category':'blog','form':'blog','post':location.pathname,'first_touch_source':(payload.attribution.utmSource||payload.attribution.referrer||'direct'),'first_touch_campaign':payload.attribution.utmCampaign||''});
                     if (typeof pintrk !== 'undefined') pintrk('track','lead');
                 } else {
                     btn.disabled = false; btn.textContent = 'Subscribe';
@@ -679,7 +680,7 @@
     </footer>
 
     <div class="share-bar" role="region" aria-label="Save and share">
-        <a class="pin" id="pinSave" href="https://www.pinterest.com/pin/create/button/" target="_blank" rel="noopener" onclick="window.gtag&&gtag('event','pinterest_save_click',{'event_category':'share','event_label':'Best Bars in Palm Springs: 11 Local Picks, Sorted by Vibe'})">Save to Pinterest</a>
+        <a class="pin" id="pinSave" href="https://www.pinterest.com/pin/create/button/" target="_blank" rel="noopener" onclick="window.gtag&&gtag('event','pinterest_save_click',{'event_category':'share','event_label':'Best Bars in Palm Springs: 11 Spots Locals Actually Drink'})">Save to Pinterest</a>
         <button type="button" class="share" id="shareBtn">Share</button>
     </div>
     <script>
