@@ -3936,3 +3936,18 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 2. Videos structured data issues (detected 2026-10-15, fixed 2026-10-16). Status: already fixed, no `VideoObject` remains in the repo.
 
 **Positive signals:** 400 clicks in 28 days (11-17), November report 507 web clicks, 52.7K impressions (12-08).
+
+### babysit-seo run 2026-12-14 (manual, afternoon)
+
+**GSC (90d to 12-12):** 1,176 clicks (prior 530), 121,924 impressions (prior 67,174), CTR 1.0%, avg position 9.8. 28 days: 413 clicks vs 424. Last 7 days: 80 clicks vs 103.
+**GA4 (7d):** 442 sessions vs 278, 356 users vs 231. Organic Search 144, Direct 102, Organic Social 11, AI Assistant 9, Email 8.
+**Pinterest (30d):** 932 impressions, 5 saves, 42 pin clicks, 4 outbound clicks. No new pins, so cadence is the cause. Links stay on Airbnb.
+**Rachel:** newest post 12-08, already processed. **GSC alert emails:** nothing newer than the 12-08 November digest; no open deficiencies.
+**Technical:** 124 pages, 0 orphans, 1 weakly linked, 0 HIGH/MEDIUM alt text, sitemap redirect-stub check passes. **Scout:** unchanged (no HSTS/CSP/nosniff, public `/package.json`, Worker CORS `*` on `/api/availability`); `npm audit` still lists fixes that need `--force`.
+**StayFi:** 0 access points offline. November: 39 WiFi logins, 16 unique guests, 10 with email consent (63%). Repeat-guest and OTA-to-direct metrics are 0 because StayFi has no stay data for Oct to Dec.
+
+**Shipped today:** PR #36 newsletter signup hardening (bot filter, double opt-in, first-touch UTM on all 3 forms, GA no longer receives email addresses, WELCOME10 removed) plus worker deploy; PR #37 merged the 24-commit sprint branch (title rewrites for palm-springs-vs-indio, where-to-stay-coachella, bars); PR #38 removed 4 redirect-stub URLs from the sitemap; PR #39 BNP Indian Wells post (hotel-intent title, 2027 dates, hotels section, dropped past WTA Finals section).
+
+**Learnings:** 909 of the BNP page's 1,256 impressions were one informational query ("indian wells 2027", position 1.2, 0 clicks), so a title rewrite cannot fix it; the 12-14 daily sprint proposed a dates-focused title, main kept the hotel-intent title from #39. The Dec 14 signup spike (48 rows) came from datacenter bots hitting `newsletter.indigopalm.co/signup`, not visitors (GA4 showed 0 `newsletter_signup` events). The Jan newsletter drove 7 email-medium sessions and 1 book-now click.
+
+**Next check:** GSC in 2 to 4 weeks for the 3 title rewrites and the BNP page; confirm no new signup-spam notifications after the worker deploy; 2027 Stagecoach planner sitemap entry on 12-15.
