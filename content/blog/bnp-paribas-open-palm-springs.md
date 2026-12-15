@@ -119,7 +119,7 @@ relatedPosts:
 
 <p><strong>Book accommodation before November.</strong> BNP Paribas week fills the valley's top rentals by November or December of the preceding year. For March 2027, the right window is fall 2026. The Sundune takes direct bookings at <a href="https://indigopalm.co/the-sundune/" target="_blank" rel="noopener noreferrer">indigopalm.co/the-sundune/</a>.</p>
 
-<p><strong>Dog-friendly, with prior approval.</strong> The Sundune accepts dogs with advance notice. If you're bringing a dog, confirm before booking. Given that match days run 10am to 10pm, community pool access and an enclosed outdoor area makes the arrangement more manageable than a hotel would.</p>
+<p><strong>Dog-friendly, with prior approval.</strong> The Sundune takes one dog at $150 per stay, so email indigopalmco@gmail.com before you book. With match days running 10am to 10pm, a condo with a balcony and the shared pool is easier on a dog than a hotel room would be.</p>
 
 <p><strong>Stock the kitchen on arrival day.</strong> Stadium food at major tennis events is good by tournament standards (Nobu is literally inside the Indian Wells Tennis Garden) but expensive over a week. Having breakfast at the rental every morning and dinner most nights saves real money. There's a Stater Bros on Palm Canyon Drive and a Trader Joe's nearby. Do the grocery run first.</p>
 

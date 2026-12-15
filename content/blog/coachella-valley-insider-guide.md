@@ -107,7 +107,7 @@ relatedPosts:
 
 <p><a href="https://www.indian-canyons.com/" target="_blank" rel="noopener noreferrer"><strong>Indian Canyons</strong></a> in Palm Springs. Ancient Cahuilla trading routes lined with California fan palms. The Andreas Canyon trail follows a stream through a palm oasis. It feels like you walked through a portal into somewhere tropical.</p>
 
-<p><strong>Painted Canyon</strong> near Mecca (yes, there's a Mecca in California). Slot canyon. Ladder Canyon trail. You're literally climbing ladders bolted into canyon walls. It's free and it's one of the best hikes in Southern California. Not an exaggeration.</p>
+<p><strong>Painted Canyon</strong> near Mecca (yes, there's a Mecca in California) is a slot canyon, and on the Ladder Canyon trail you climb ladders bolted into the canyon walls. It's free and one of the best hikes in Southern California.</p>
 
 <p><strong>Thousand Palms Oasis</strong> is exactly what it sounds like. A short, flat walk to a natural palm oasis in the middle of the desert. Good for when you want nature without the cardio.</p>
 

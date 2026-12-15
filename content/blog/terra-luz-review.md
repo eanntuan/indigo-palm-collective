@@ -69,7 +69,7 @@ relatedPosts:
 
 <h2>What to Know Before You Book</h2>
 
-<p><strong>Dogs are welcome.</strong> $150 per pet per stay, 2 dog max. Fenced backyard. Dog bowl and treats in the kitchen. The saltwater pool is dog-accessible, though some guests ask about this specifically before booking.</p>
+<p><strong>Dogs are welcome.</strong> Up to 2 dogs at $150 per pet per stay (email indigopalmco@gmail.com before you book), with a fenced backyard and a dog bowl and treats waiting in the kitchen. The saltwater pool is dog-accessible, though some guests ask about this specifically before booking.</p>
 
 <p><strong>Check-in 4pm, checkout 10am.</strong> Early check-in or late checkout is available when the schedule allows. Ask in advance. Self-check-in via smart lock, codes sent 24 hours before arrival.</p>
 

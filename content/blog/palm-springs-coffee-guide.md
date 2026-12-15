@@ -195,6 +195,8 @@ layout: blog-post.njk
 
 <p>In summer, get your coffee run done before 9 AM. The shops stay open, but standing in a parking lot at 11 AM when it's 108°F is a character-building experience you only need once. In winter and spring, mornings in the valley are perfect: 65°F, clear sky, low wind. Take the long way back.</p>
 
+<p>If a latte isn't enough to carry you to lunch, our <a href="/blog/best-breakfast-palm-desert-indio/">Palm Desert and Indio breakfast guide</a> picks up where the coffee leaves off, from a 1957 diner counter to the spots that open early on festival mornings.</p>
+
 <p>If you want to know where to end the day after you've started it right, the <a href="/blog/palm-springs-bars/">Palm Springs bars guide</a> covers where to drink at night: tiki bars, rooftop spots, and the Arenas Road LGBTQ+ scene.</p>
 
 <h2>Frequently Asked Questions</h2>

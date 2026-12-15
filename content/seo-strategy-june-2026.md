@@ -3951,3 +3951,27 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **Learnings:** 909 of the BNP page's 1,256 impressions were one informational query ("indian wells 2027", position 1.2, 0 clicks), so a title rewrite cannot fix it; the 12-14 daily sprint proposed a dates-focused title, main kept the hotel-intent title from #39. The Dec 14 signup spike (48 rows) came from datacenter bots hitting `newsletter.indigopalm.co/signup`, not visitors (GA4 showed 0 `newsletter_signup` events). The Jan newsletter drove 7 email-medium sessions and 1 book-now click.
 
 **Next check:** GSC in 2 to 4 weeks for the 3 title rewrites and the BNP page; confirm no new signup-spam notifications after the worker deploy; 2027 Stagecoach planner sitemap entry on 12-15.
+
+### Daily SEO Sprint 2026-12-15
+
+**GSC (90d, 09-15 to 12-13):** 1,183 clicks (prior 532), 122,214 impressions (prior 68,052), CTR 1.0%, avg position 9.8. Mobile 770 clicks at 1.0%, desktop 379 at 0.8%. **7d (12-07 to 12-13):** 81 clicks (-17), 9,866 impressions (-646), 0.8% CTR, position 10.8. Working: `best-golf-courses-palm-springs-indio` (112 clicks), `palm-springs-vs-scottsdale` (101, pos 5.4), `halloween-2026-coachella-valley` (2.6%), `palm-springs-birthday-freebies` (6.1%, pos 4.2). Still leaking: `where-to-stay-coachella` (11,846 imps, 0.5%), `palm-springs-vs-indio` (11,624, 0.4%), `palm-springs-bars` (7,476, 0.5%), `bnp-paribas-indian-wells-where-to-stay` (3,167, 0.3%). No new title rewrites queued; the 12-14 rewrites (PR #37, #39) need 2 to 4 weeks of data. No weak pages flagged.
+
+**GSC alert emails (14d):** only the 12-08 November digest, already logged. No open deficiencies.
+
+**GA4 (12-08 to 12-15):** 346 active users (+87), 429 sessions (+121), 91s avg session (-2s). Organic Search 152, Direct 109, Email 28, Organic Social 9, AI Assistant 7. No page meets 50+ views and >60% bounce; the homepage dropped to 58.1% (90 views). Property pages: Terra Luz 28 / Cozy Cactus 26 / Sundune 21, the most even split in weeks. Booking-flow pages 28 views at 0% bounce.
+
+**Pinterest (API, 30d):** 935 impressions, 5 saves, 41 pin clicks, 5 outbound. Flat against 932 on 12-14, about 3.7% of the 25K ceiling, links stay on Airbnb. Organic boards (Cozy cactus instagram 386, Interior Design 352, which drove all 5 outbound) carry it, so cadence is the cause, not ads. Social board per-pin analytics failed 4/4 again.
+
+**Rachel:** no new posts (newest 12-08). **PSL feed:** live (newest 12-15). Added free Santa photos, the Dec 26 to 30 Grinch and Pronghorn Picnic Place s'mores to the WildLights section of `palm-springs-christmas-events` (source: livingdesert.org/events/wildlights-2026/). Skipped "5 Places for Holiday Pie" (no matching post). Queued: Rancho Mirage dining, Cabazon day trip, Desert Beat line in `indio-local-gems`.
+
+**Hero:** not rerun (full pass 12-14). **Technical:** 0 broken internal links, 0 HIGH/MEDIUM alt text (3 LOW lazy-load are false positives, source already has `loading="lazy"`), 0 orphans. Weakly linked `best-breakfast-palm-desert-indio` now gets a link from `palm-springs-coffee-guide`; `coachella-2027-weekend-stay-planner` still has 1 inbound link. Scripts need the google-workspace venv python (bs4).
+
+**audit-website:** 0 em dashes, 0 banned words. 1 CRITICAL fixed (`cozy-cactus-story` caption "15 minutes from Coachella" now walking distance). 4 HIGH fixed: drive-implying alt in `justin-bieber-coachella-2026`; stacked pet paragraphs in `terra-luz-review` (2 dogs, $150 per pet, email first) and `bnp-paribas-open-palm-springs` (Sundune: 1 dog, $150, balcony and shared pool, dropped the "enclosed outdoor area" claim); stacking in `coachella-valley-insider-guide`. **Flagged for Eann:** about 10 posts say booking direct "skips" the Airbnb service fee (e.g. `terra-luz-the-reveal`, `cozy-cactus-what-i-built`, `coachella-2027-where-to-stay`); the repo CLAUDE.md fee rule and the audit skill's "20%" rule disagree, so no sitewide rewrite until she picks one. MEDIUM/LOW left: "honest" in review titles/metas, clipped fragments in `palm-springs-local-guide-sundune`, stacking in `bnp-paribas-indian-wells-where-to-stay:103`.
+
+**Site health:** image-qa 15 HIGH, 1 new (`halloween-pumpkin-patch-california.webp`, 733KB). Striking distance: "bars near me" (570 imps, pos 8.1), "best public golf courses in palm springs" (530, 8.3), "best golf courses in palm springs" (431, 10.5), "coachella hotels in california" (356, 15.2, `where-to-stay-coachella`); Halloween query is out of season. Cron health: 4 of 8 expected runs missed in 3 days (Daily Briefing 12-13 and 12-14, SEO Sprint 12-13, Bookings Sprint 12-13).
+
+**Site scout + newsletter:** nothing new (HSTS, CSP, nosniff missing; public `/package.json`; Worker CORS `*`). `npm audit` not rerun, Node is not installed on this machine (also why the PriceLabs MCP fails). `jan-open-dates` (14d): 6 sessions, 3 users, 1 `book_now_click`, 5 of 6 mobile, top landing page `indian-canyons-palm-springs` (3). **StayFi:** MCP permission denied in this headless session.
+
+**Housekeeping:** an uncommitted `sitemap.xml` edit added 4 redirect stubs (would fail the deploy check) plus the Stagecoach 2027 planner, which main already lists. Stashed, verified redundant, dropped. Merged main into this branch; `search-index.json` conflict resolved with main's copy (CI regenerates it).
+
+**Not actionable:** PIN-1, PIN-5, TASK 10, RG-17, RG-23 to RG-29 (Eann/CPA/tool decisions), Airbnb fee wording (Eann).

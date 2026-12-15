@@ -141,7 +141,7 @@ layout: blog-post.njk
 <p>If that's the kind of vacation you've been looking for, we'd love to be your landing spot. <a href="/cozy-cactus/">Come stay with us.</a></p>
 
 <img src="/blog/images/cozy-cactus-exterior.webp" alt="The Cozy Cactus vacation rental exterior in Indio near Coachella with colorful design and desert mountain views" loading="lazy" decoding="async" width="800" height="533">
-<p class="image-caption">A place where families rest. 15 minutes from Coachella, designed for humans who appreciate when someone gives a damn.</p>
+<p class="image-caption">A place where families rest, walking distance to the Coachella grounds, designed for humans who appreciate when someone gives a damn.</p>
 
 <img src="/blog/images/cozy-cactus-aerial.webp" alt="Aerial drone shot of The Cozy Cactus vacation rental in Indian Palms Indio CA at sunset with pool and mountain views" loading="lazy" decoding="async" width="1400" height="933">
 <p class="image-caption">Indian Palms Country Club at sunset, with the mountains on the horizon.</p>
