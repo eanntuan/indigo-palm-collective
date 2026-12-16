@@ -3975,3 +3975,21 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **Housekeeping:** an uncommitted `sitemap.xml` edit added 4 redirect stubs (would fail the deploy check) plus the Stagecoach 2027 planner, which main already lists. Stashed, verified redundant, dropped. Merged main into this branch; `search-index.json` conflict resolved with main's copy (CI regenerates it).
 
 **Not actionable:** PIN-1, PIN-5, TASK 10, RG-17, RG-23 to RG-29 (Eann/CPA/tool decisions), Airbnb fee wording (Eann).
+
+### Daily SEO Sprint 2026-12-16
+
+**GSC (90d, 09-16 to 12-14):** 1,185 clicks (prior 539), 122,817 impressions (prior 68,722), CTR 1.0%, avg position 9.8. Mobile 772 clicks, desktop 380. CTR leaks unchanged: `where-to-stay-coachella` (11,812 imps, 0.5%), `palm-springs-vs-indio` (11,592, 0.4%, pos 5.2), `palm-springs-bars` (7,449, 0.5%), "how far is indio from palm springs" (968 imps, pos 3.4, 0.9%).
+
+**GA4 (12-09 to 12-16):** 338 active users (+67), 422 sessions (+104), 90s avg session. Direct 141, Organic Search 130, Email 28, Organic Social 9, AI Assistant 7. Homepage 57.7% bounce (87 views), `lax-to-palm-springs` 90% on 10 views (under the 50-view bar). Property pages: Terra Luz 29 / Cozy Cactus 27 / Sundune 21. `/booking-flow/terra-luz/` 13 views at 0% bounce.
+
+**Pinterest (API, 30d):** 888 impressions, 5 saves, 37 pin clicks, 3 outbound (935 on 12-15). About 3.6% of the 25K ceiling, links stay on Airbnb. Organic boards carry it (Cozy cactus instagram 370, Interior Design 334, which drove all 3 outbound), so cadence is the cause, not ads.
+
+**Rachel:** no new posts (newest 12-08). **PSL feed:** live (newest 12-16). Nothing drafted: Indian Wells Tennis Garden is covered by the BNP posts, La Quinta dining already queued.
+
+**Technical:** 0 broken internal links except `stagecoach-2027-weekend-stay-planner`, which is deliberately held in `.eleventyignore` until its publish date (false positive, same for the orphan HIGH). 0 HIGH/MEDIUM alt text. Rebuilt HTML for 7 posts that lagged their `.md` (Santa photos/s'mores in `palm-springs-christmas-events`, pet and caption fixes from 12-15).
+
+**Housekeeping:** the uncommitted `sitemap.xml` edit reappeared (5 entries: 4 redirect stubs plus the held Stagecoach planner). Same as 12-15, reverted. Something regenerates it before each run, worth finding.
+
+**audit-website:** 0 em dashes, 0 banned phrases, no fee or Polo Club distance errors (Palm Springs to Polo mileage hits are correct, the 15% hit is "15 minutes"). MEDIUM: `palm-springs-bars` title uses "Actually" ("Locals Actually Drink"), left alone because it is an indexed title.
+
+**Not run (headless limits):** StayFi MCP, site scout npm audit (no Node on PATH for the PriceLabs MCP), image-qa and striking-distance beyond the GSC CTR table above.
