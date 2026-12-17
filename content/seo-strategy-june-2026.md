@@ -3993,3 +3993,17 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **audit-website:** 0 em dashes, 0 banned phrases, no fee or Polo Club distance errors (Palm Springs to Polo mileage hits are correct, the 15% hit is "15 minutes"). MEDIUM: `palm-springs-bars` title uses "Actually" ("Locals Actually Drink"), left alone because it is an indexed title.
 
 **Not run (headless limits):** StayFi MCP, site scout npm audit (no Node on PATH for the PriceLabs MCP), image-qa and striking-distance beyond the GSC CTR table above.
+
+### Daily SEO Sprint, 2026-12-17
+
+**GSC (90d, to 12-15):** 1,184 clicks (+641 vs prior), 123,246 impressions (+54,043), 1.0% CTR, avg position 9.8. CTR leaks: `where-to-stay-coachella` (11,809 imps, 0.5%), `palm-springs-vs-indio` (11,582, 0.4%, pos 5.2), `palm-springs-bars` (7,440, 0.5%), `bnp-paribas-indian-wells-where-to-stay` (3,936, 0.2%, pos 4.9). Title/meta rewrites are the lever.
+
+**GA4 (7d):** 328 active users (+50), 411 sessions (+87), 86s avg session. Direct 150, Organic Search 127, Email 29 (newsletter), Organic Social 9, AI Assistant 6.
+
+**Pinterest (API, 30d):** 920 impressions, 5 saves, 36 pin clicks, 3 outbound. About 3.7% of the 25K ceiling, links stay on Airbnb.
+
+**Published:** `stagecoach-2027-weekend-stay-planner` (date 12-15 passed): removed from `.eleventyignore`, date set to 12-17, card added to `blog/index.html`, sitemap entry added. Orphan HIGH and broken-link HIGH both cleared. The sitemap regeneration also added 4 redirect stubs (`best-restaurants-near-coachella`, `bnp-paribas-open-vacation-rental-guide`, `things-to-do-palm-springs`, `where-to-stay-coachella-2026`), which were removed so only canonical pages are listed.
+
+**Technical:** 0 broken internal links, 0 orphans, 3 LOW missing lazy-load, 1 transient 503 on `bnp-paribas-indian-wells-where-to-stay` (200 on recheck). Weakly linked: `stagecoach-2027-weekend-stay-planner`, `bnp-paribas-open-vacation-rental-guide` (stub), `things-to-do-palm-springs` (stub).
+
+**Not run (headless limits):** StayFi MCP, site scout npm audit, PSL feed pass, Rachel check, hero audit (12-06 pass under 30 days).
