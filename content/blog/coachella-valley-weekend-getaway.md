@@ -93,7 +93,7 @@ layout: blog-post.njk
 
 <p>For the full breakdown on what to look for in a Coachella Valley rental, including the questions to ask before you book, the <a href="/blog/coachella-valley-vacation-rental-guide/">complete rental guide</a> is the place to start. If a private pool is a priority, the <a href="/blog/best-vacation-rentals-pool-coachella-valley/">best vacation rentals with pools in the Coachella Valley</a> covers the options worth knowing.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Backyard and patio at Cozy Cactus vacation rental in Indio California, ideal base for a Coachella Valley weekend getaway" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Covered patio, putting green and private hot tub in the Cozy Cactus backyard in Indio California" width="1400" height="933" loading="lazy">
 <p class="image-caption">The Cozy Cactus in Indian Palms, with a private hot tub, community pools a short walk off, and walking distance to the festival grounds. Exactly the kind of base you want for the afternoon heat recovery strategy.</p>
 
 <h2>The One Thing That Improves Every Coachella Valley Weekend</h2>

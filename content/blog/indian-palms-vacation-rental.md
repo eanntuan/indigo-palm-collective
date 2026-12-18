@@ -120,7 +120,7 @@ faqItems:
 
 <p><a href="/cozy-cactus/">Cozy Cactus</a> is a 3-bedroom family-focused home with a community pool steps away, private hot tub, and putting green. It's designed for families: pack-n-play, Stokke high chair, a toy collection built for ages 2-10, an organization system parents consistently mention in reviews. It sleeps up to 8.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Backyard pool and patio at the Cozy Cactus vacation rental in Indian Palms Country Club Indio CA" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Community pool with lounge chairs at Indian Palms Country Club in Indio CA, shared by Cozy Cactus guests" width="1400" height="933" loading="lazy">
 
 <img src="/blog/images/terra-luz-pool-backyard.webp" alt="Terra Luz saltwater pool with in-water loungers and terracotta deck in Indian Palms Country Club, Indio CA" width="1024" height="1536" loading="lazy">
 

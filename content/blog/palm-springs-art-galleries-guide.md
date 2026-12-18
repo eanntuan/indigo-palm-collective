@@ -63,6 +63,8 @@ layout: blog-post.njk
 
 <p>Downtown proper has one more stop worth the detour: <a href="https://imageville.us/" target="_blank" rel="noopener"><strong>Imageville</strong></a> at 128 La Plaza, Gary Dorothy's fine art photography gallery since 2002. His large-format prints of the surrounding desert and mountains are the kind of thing that looks better in person than any photo of a photo could show you.</p>
 
+<p>If your art night leans toward a stage, the <a href="https://www.palmspringsplazatheatre.com/" target="_blank" rel="noopener"><strong>Plaza Theatre</strong></a> is right around the corner at 128 S. Palm Canyon Drive. It opened in 1936 with a Greta Garbo premiere and reopened in December 2025 after a restoration, and the calendar now runs from comedy and concerts to the Palm Springs Symphony.</p>
+
 <img src="/blog/images/cc-curtain-wallart.webp" alt="Colorful gallery-style wall art detail inside an Indio vacation rental" width="769" height="1024" loading="lazy">
 <p class="image-caption">We put real art on the walls at our properties too. Small nod to the gallery habit that got us into this in the first place.</p>
 

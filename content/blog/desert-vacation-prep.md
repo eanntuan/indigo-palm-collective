@@ -62,7 +62,7 @@ relatedPosts:
 
 <p>If you're doing a multi-night stay, block out at least one afternoon with no agenda beyond the pool. Float, read something, and leave your phone alone. The desert is very good at making you stop.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Hot tub and backyard at Cozy Cactus vacation rental in Indio California with community pool steps away" width="1400" height="933" loading="lazy" decoding="async">
+<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Indian Palms community pool with lounge chairs along the fence, a short walk from the Cozy Cactus in Indio California" width="1400" height="933" loading="lazy" decoding="async">
 <p class="image-caption">The 3pm strategy. Pool first, headliner second. Works every time.</p>
 
 <h2>Food: Skip the Chains</h2>
