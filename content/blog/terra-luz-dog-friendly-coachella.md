@@ -1,7 +1,7 @@
 ---
 title: "Dog-Friendly Vacation Rental in Indio: Terra Luz"
 date: 2026-06-01
-metaDescription: "Terra Luz is a dog-friendly vacation rental in Indio, CA near Coachella. Fenced yard, pool, outdoor kitchen, up to 2 dogs. Honest details from the host."
+metaDescription: "Terra Luz is a dog-friendly vacation rental in Indio, CA near Coachella. Fenced yard, pool, outdoor kitchen, up to 2 dogs. Straight details from the host."
 ogImage: /blog/images/terra-luz-pool-backyard.webp
 heroImage: /blog/images/terra-luz-pool-umbrella.webp
 heroPosition: "center 55%"
@@ -54,7 +54,7 @@ relatedPosts:
 
 <p>Here's the policy in plain terms. Up to two dogs, a $150 per pet, per stay fee, and I ask that you email me at <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> to confirm before you book so I can make sure the dates and the dog situation line up.</p>
 
-<p>That's the whole thing. No per-night charge that balloons over a long weekend, no breed list, no surprise line item at checkout. I'd rather have an honest conversation up front than spring a fee on you later. If you've got two big dogs and a question about whether they'll be comfortable, just ask, and I'll tell you straight.</p>
+<p>That's the whole thing. No per-night charge that balloons over a long weekend, no breed list, no surprise line item at checkout. I'd rather have a straight conversation up front than spring a fee on you later. If you've got two big dogs and a question about whether they'll be comfortable, just ask, and I'll tell you straight.</p>
 
 <img src="/blog/images/terra-luz-pool-aerial.webp" alt="Aerial view of Terra Luz pool and fenced yard at pet-friendly rental near Coachella Valley" width="1024" height="1536" loading="lazy">
 <p class="image-caption">Aerial of the yard and pool. The fenced perimeter is the part that makes the difference for dog owners.</p>

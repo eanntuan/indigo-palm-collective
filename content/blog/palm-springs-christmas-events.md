@@ -1,7 +1,7 @@
 ---
 title: "Palm Springs Christmas 2026: Parade, Tamales and Lights"
 date: 2026-10-14
-dateModified: 2026-11-17
+dateModified: 2026-12-15
 metaDescription: "Palm Springs Christmas 2026: the Festival of Lights Parade on Dec 5, the Indio Tamale Festival, snow at the Tram, and drive-through lights, dates checked."
 ogImage: /blog/images/ps-palm-springs-sign.webp
 heroImage: /blog/images/ps-palm-springs-sign.webp
@@ -71,7 +71,7 @@ layout: blog-post.njk
 <p>These are the same grounds Coachella and Stagecoach use, which are walking distance from Indian Palms Country Club, though a drive-through means the car comes along regardless.</p>
 
 <h3>WildLights, Palm Desert</h3>
-<p>The Living Desert Zoo and Gardens (47900 Portola Ave) turns the zoo into a ticketed light walk on select nights. The <a href="https://www.livingdesert.org/events/wildlights-2026/2026-11-25/" target="_blank" rel="noopener">2026 schedule</a> skips around, so check your night: November 24, 25, 27 and 28, then December 4, 5, 10 to 12, 17 to 24 and 26 to 30, 6 to 9 PM with last entry at 8:30, closed Christmas Day. Tickets are $25 for adults and $20 for kids 3 to 17, sold for a specific date and non-refundable. December 10 is Jingle Pups dog night (your dog needs a ticket too), December 17 is adults only, and December 18 is Pride Night. If you're coming with little ones, my <a href="/blog/coachella-valley-with-kids/">Coachella Valley with kids guide</a> has the rest of the family-friendly list.</p>
+<p>The Living Desert Zoo and Gardens (47900 Portola Ave) turns the zoo into a ticketed light walk on select nights. The <a href="https://www.livingdesert.org/events/wildlights-2026/2026-11-25/" target="_blank" rel="noopener">2026 schedule</a> skips around, so check your night: November 24, 25, 27 and 28, then December 4, 5, 10 to 12, 17 to 24 and 26 to 30, 6 to 9 PM with last entry at 8:30, closed Christmas Day. Tickets are $25 for adults and $20 for kids 3 to 17, sold for a specific date and non-refundable. December 10 is Jingle Pups dog night (your dog needs a ticket too), December 17 is adults only, and December 18 is Pride Night. Santa photos are free through December 24 (the Grinch takes over December 26 to 30), and you can toast marshmallows for s'mores at Pronghorn Picnic Place, per the zoo's own WildLights page. If you're coming with little ones, my <a href="/blog/coachella-valley-with-kids/">Coachella Valley with kids guide</a> has the rest of the family-friendly list.</p>
 
 <h3>Candy Cane Lane, Cathedral City</h3>
 <p>It's a residential street, Minerva Road between Tachevah Drive and Avenida La Vista, and it's free. There are no official hours, the lights come on at dark, and weekends and the days closer to Christmas run busiest. Go earlier in the evening, since neighbors live there, and park and walk if you can. <a href="https://www.palmspringslife.com/arts-culture/families-on-candy-cane-lane-in-cathedral-city-share-their-holiday-traditions/" target="_blank" rel="noopener">Palm Springs Life</a> profiled some of the families behind it.</p>

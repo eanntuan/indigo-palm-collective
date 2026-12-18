@@ -63,7 +63,7 @@ layout: blog-post.njk
 
 <h2>4. Indian Wells Golf Resort</h2>
 
-<p>Indian Wells. Another 36-hole public facility, the Players Course and the Celebrity Course, both par 72 and both ranked among the top municipal courses in the country by Golfweek. The Celebrity Course has hosted the PGA Tour's Skins Game twice, and the clubhouse runs a full restaurant if you want to make a day of it rather than just a round.</p>
+<p>Indian Wells. Another 36-hole public facility, the Players Course and the Celebrity Course, both ranked among the top municipal courses in the country by Golfweek. The Players Course reopened in December 2025 after John Fought redesigned it, and it now plays as a par 71 with a new 223-yard par-3 ninth. The Celebrity Course has hosted the PGA Tour's Skins Game twice, and the clubhouse runs a full restaurant if you want to make a day of it rather than just a round.</p>
 
 <p>About 15 minutes from Terra Luz and The Cozy Cactus, and one of the better-conditioned public options if Indian Palms and Desert Willow are booked up.</p>
 

@@ -56,7 +56,7 @@ relatedPosts:
 <p>The design carries through every room. This is not a house with a nice living room and forgotten bedrooms. Dawn's brief was to create something that feels like a destination in every space, not just where you take photos for Instagram.</p>
 
 <img src="/blog/images/terra-luz-wild-tropics-bedroom.webp" alt="Terra Luz second bedroom with Wild Tropics blue wallpaper floor to ceiling and Merola tile headboard in Indio California" width="3202" height="4802" loading="lazy" decoding="async">
-<p class="image-caption">The Wild Tropics bedroom. Floor-to-ceiling wallpaper, tile headboard, terracotta pendants. The most photographed room in the house.</p>
+<p class="image-caption">The Wild Tropics bedroom, with floor-to-ceiling wallpaper, a tile headboard and terracotta pendants, is the most photographed room in the house.</p>
 
 <h2>Location</h2>
 
@@ -69,7 +69,7 @@ relatedPosts:
 
 <h2>What to Know Before You Book</h2>
 
-<p><strong>Dogs are welcome.</strong> $150 per pet per stay, 2 dog max. Fenced backyard. Dog bowl and treats in the kitchen. The saltwater pool is dog-accessible, though some guests ask about this specifically before booking.</p>
+<p><strong>Dogs are welcome.</strong> Up to 2 dogs at $150 per pet per stay (email indigopalmco@gmail.com before you book), with a fenced backyard and a dog bowl and treats waiting in the kitchen. The saltwater pool is dog-accessible, though some guests ask about this specifically before booking.</p>
 
 <p><strong>Check-in 4pm, checkout 10am.</strong> Early check-in or late checkout is available when the schedule allows. Ask in advance. Self-check-in via smart lock, codes sent 24 hours before arrival.</p>
 

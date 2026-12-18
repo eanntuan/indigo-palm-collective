@@ -49,7 +49,7 @@ One thing that trips people up: distances that look walkable often have highways
 
 Uptown is roughly between Amado Road and Vista Chino on North Palm Canyon Drive. It's where the antique shops, design boutiques, and small galleries concentrate. The pace is slower here. People are browsing, not rushing.
 
-If you're coming to Palm Springs to hunt for mid-century furniture, explore independent clothing shops, or just walk a stretch where most storefronts are interesting, Uptown is the right base. It's also a good starting point for a self-guided architecture walk, since some of the most photogenic residential streets are nearby.
+If you're coming to Palm Springs to hunt for mid-century furniture, explore independent clothing shops, or just walk a stretch where most storefronts are interesting, Uptown is the right base. It's also a good starting point for a self-guided architecture walk, since some of the most photogenic residential streets are nearby. If you are after secondhand finds, the <a href="/blog/thrift-vintage-shops-coachella-valley/">thrift and vintage shops guide</a> covers the best of the valley.
 
 <img src="/blog/images/ps-boulevard-palms-mountains.webp" alt="North Palm Canyon Drive in Palm Springs with palm trees lining the boulevard and San Jacinto Mountains behind" loading="lazy" width="1800" height="1800">
 <p class="image-caption">North Palm Canyon Drive runs through the heart of Uptown. The mountains behind it never stop being the backdrop.</p>

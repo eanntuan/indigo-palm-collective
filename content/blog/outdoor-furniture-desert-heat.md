@@ -104,7 +104,7 @@ layout: blog-post.njk
 
 <p>A weighted base rated for wind is not optional in the Coachella Valley. Desert afternoons generate real gusts, especially from late spring through summer, and an umbrella in a light base becomes a projectile; we learned that the obvious way. A weighted base rated for 30-35 mph winds (or higher) is the minimum for any property in the valley. The umbrella itself should be freestanding pole style rather than offset/cantilever if it's going to sit in a high-wind zone without a wall to buffer it.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Pool and backyard at The Cozy Cactus vacation rental in Indio California with outdoor seating and desert landscaping" width="1400" height="933" loading="lazy" decoding="async">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Wood-frame patio chairs and sofa under the covered patio at The Cozy Cactus in Indio, beside the putting green" width="1400" height="933" loading="lazy" decoding="async">
 <p class="image-caption">The Cozy Cactus backyard. Outdoor furniture here has survived multiple Coachella Valley summers.</p>
 
 <h2>The Short Version</h2>

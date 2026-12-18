@@ -1,6 +1,6 @@
 ---
 title: "Stagecoach 2027 Weekend Stay Planner for Indio"
-date: 2026-12-15
+date: 2026-12-17
 metaDescription: "Plan a Stagecoach 2027 weekend based in Indio: arrival day, pacing three festival days, entry timing, bag rules, and how to compare totals before you book."
 ogImage: /blog/images/stagecoach-festival-crowd.webp
 heroImage: /blog/images/stagecoach-festival-crowd.webp

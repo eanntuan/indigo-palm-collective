@@ -36,7 +36,7 @@ layout: blog-post.njk
 
 <p>You can figure out the set list on the fly. Just don't wing the housing. If you want to see <a href="/blog/where-to-stay-coachella/">where to stay for Coachella</a>, that post breaks down the tradeoffs.</p>
 
-<img src="/blog/images/cozy-cactus-patio.webp" alt="Cozy Cactus vacation rental patio in Indio CA, 7 minutes from Coachella festival grounds" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-patio.webp" alt="Cozy Cactus vacation rental patio in Indio CA, walking distance to the Coachella festival grounds" width="1400" height="933" loading="lazy">
 
 <h2>2. Location Is Everything.</h2>
 
@@ -78,7 +78,7 @@ layout: blog-post.njk
 
 <p>Coachella 2026 is done. If you missed it, here's the thing most people don't know: Coachella 2027 tickets drop May 1. That's eight days from now. They sell out fast, and so do the good rentals within 10 minutes of the grounds.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Backyard and hot tub at Cozy Cactus vacation rental in Indio CA, minutes from Coachella" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Backyard and hot tub at Cozy Cactus vacation rental in Indio CA, walking distance to Coachella" width="1400" height="933" loading="lazy">
 
 <p>The smartest move after a festival like this one is to lock in your housing before the tickets even go on sale. Every year I watch groups scramble for rentals in March because they waited until the lineup dropped. The houses closest to the polo grounds go first. If you want walking distance to the <a href="https://empirepolo.com/" target="_blank" rel="noopener noreferrer"><strong>Empire Polo Club</strong></a>, both <a href="/cozy-cactus/">The Cozy Cactus</a> and <a href="/terra-luz/">Terra Luz</a> are worth looking at now. Terra Luz has the private saltwater pool; the Cozy Cactus has a private hot tub and three heated community pools inside Indian Palms. Book either before the May 1 ticket rush puts everyone in booking mode at the same time.</p>
 

@@ -49,7 +49,7 @@ faqItems:
 <img src="/blog/images/stagecoach-festival-crowd.webp" alt="Stagecoach country music festival crowd at Empire Polo Club in Indio California with stage in background" width="1920" height="1080" loading="lazy" decoding="async">
 <p class="image-caption">Three days of country music at the Empire Polo Club. The crowd is different from Coachella, the heat is identical.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Pool and backyard at Cozy Cactus vacation rental in Indio CA, walking distance to Stagecoach festival grounds at Empire Polo Club" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Backyard at Cozy Cactus in Indio CA with a putting green and private hot tub, walking distance to the Stagecoach grounds at Empire Polo Club" width="1400" height="933" loading="lazy">
 <p class="image-caption">The Cozy Cactus backyard. Walking distance to the Stagecoach stage, no freeway. This is where festival weekends end well.</p>
 
 <h2>The Festival: What You're Working With</h2>

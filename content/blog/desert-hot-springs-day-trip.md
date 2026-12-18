@@ -1,7 +1,7 @@
 ---
 title: "Desert Hot Springs Day Trip: 7 Mineral Pools Worth Visiting"
 date: 2026-05-24
-dateModified: 2026-12-06
+dateModified: 2026-12-14
 metaDescription: "7 mineral pool spots near Indio and Palm Springs: from free public soaks to full-day spa passes. Two Bunch Palms, Azure Palm, Miracle Springs, and more."
 ogImage: /blog/images/cozy-cactus-hot-tub.webp
 heroImage: /blog/images/cozy-cactus-hot-tub.webp
@@ -28,7 +28,7 @@ layout: blog-post.njk
 
 <p>These are the seven spots worth knowing, from free to splurge.</p>
 
-<img src="/blog/images/desert-ridge-hike-valley-view.webp" alt="Desert valley view from an elevated trail near Indio, California, with mountain ranges in the distance" width="1400" height="1050" loading="lazy">
+<img src="/blog/images/desert-ridge-hike-valley-view.webp" alt="Desert valley view from a ridge trail near Indio, California, with mountain ranges in the distance" width="1400" height="1050" loading="lazy">
 <p class="image-caption">The drive to Desert Hot Springs crosses through this kind of landscape. About 20 minutes from Indio.</p>
 
 <h2>1. Two Bunch Palms Resort</h2>
@@ -79,6 +79,18 @@ layout: blog-post.njk
 
 <img src="/blog/images/desert-canyon-waterfall.webp" alt="Desert canyon waterfall near Palm Springs, the kind of landscape visible on the drive to Desert Hot Springs" width="1400" height="933" loading="lazy" decoding="async">
 <p class="image-caption">The drive through the desert to Desert Hot Springs. Twenty minutes from Indio and a different world.</p>
+
+<h2>Street Murals Between Soaks</h2>
+
+<p>Downtown Desert Hot Springs has turned into an open-air gallery, which gives you something to do while your skin dries out. The city's <a href="https://www.cityofdhs.org/experience-art/" target="_blank" rel="noopener">public art page</a> credits curator Casey Zoltan, founder of Known Gallery in Los Angeles, and lists every wall by address. Most of them sit on Palm Drive and Pierson Boulevard, and these are the three I would start with:</p>
+
+<ul>
+  <li><strong>Shepard Fairey</strong>, 66925 Pierson Boulevard. The OBEY founder, and the biggest name on the list.</li>
+  <li><strong>Royyal Dog</strong>, 65945 Pierson Boulevard. A South Korean artist known for photorealistic portraits that mix African American culture with traditional Korean hanbok.</li>
+  <li><strong>Cryptik</strong>, 12070 Palm Drive. Calligraphy and spiritual imagery from a Los Angeles artist, right on the main drag you drive in on.</li>
+</ul>
+
+<p>The addresses are spread out along both streets, so drive between them and pull over, then check the city page for the other ten if you want to keep going.</p>
 
 <h2>Two More Worth Knowing About</h2>
 

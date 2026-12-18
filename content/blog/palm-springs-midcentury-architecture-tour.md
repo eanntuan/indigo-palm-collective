@@ -49,7 +49,7 @@ relatedPosts:
 
 <h2>Stop 2: Movie Colony (East Palm Canyon / Alejo Road Area)</h2>
 
-<p>Head east on Alejo Road past Indian Canyon Drive. The Movie Colony neighborhood sits east of downtown and north of East Palm Canyon Drive. Frank Sinatra lived here. So did Cary Grant. The neighborhood attracted both Hollywood names and their architects, and the residential streets still read that way.</p>
+<p>Head east on Alejo Road past Indian Canyon Drive. The Movie Colony neighborhood sits east of downtown and north of East Palm Canyon Drive. Frank Sinatra lived here. So did Cary Grant. The neighborhood attracted both Hollywood names and their architects, and the residential streets still read that way. The story of who lived and played here is in the <a href="/blog/old-hollywood-palm-springs-history/">Old Hollywood Palm Springs history guide</a>.</p>
 
 <p>Walk along <strong>El Alameda</strong> and <strong>Via Lola</strong>. The homes are private, but almost all of them are visible from the street and the architecture is dense. Richard Neutra designed several homes in this area in the late 1940s and early 1950s. Look for the integration of indoor-outdoor space: the houses are designed to dissolve the wall between the living room and the yard.</p>
 
@@ -113,7 +113,7 @@ relatedPosts:
 
 <p>Modernism Week happens every February in Palm Springs. For 11 days, private homes open for tours, architects give talks, and the city essentially becomes one large architecture event. The Kaufmann House alone typically has a multi-hour wait. If midcentury architecture is a serious interest rather than a casual one, plan a February trip around it. The full guide to <a href="/blog/modernism-week-palm-springs/">what to expect at Modernism Week</a> covers the ticketing process and which events are worth prioritizing.</p>
 
-<p>For a neighborhood-by-neighborhood breakdown of where to sleep based on your trip type, the <a href="/blog/palm-springs-neighborhood-guide/">Palm Springs neighborhood guide</a> covers Movie Colony, Vista Las Palmas, Uptown, and more with honest trade-offs.</p>
+<p>For a neighborhood-by-neighborhood breakdown of where to sleep based on your trip type, the <a href="/blog/palm-springs-neighborhood-guide/">Palm Springs neighborhood guide</a> covers Movie Colony, Vista Las Palmas, Uptown, and more with the trade-offs of each.</p>
 
 <p>The Sundune is 10 minutes from downtown Palm Springs and a short drive from the Uptown Design District. If you're staying with us, you're already positioned to do this tour on arrival day. More on the neighborhood in the <a href="/blog/palm-springs-local-guide-sundune/">Sundune local guide.</a></p>
 
