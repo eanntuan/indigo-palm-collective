@@ -4033,3 +4033,17 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **Housekeeping:** the uncommitted `sitemap.xml` edit with the 4 redirect stubs came back again (lastmod 12-17, file written 12-17 16:05, after the morning run). Reverted. `scripts/check-sitemap-redirects.js` fails the deploy if they ever land, so this costs nothing on the live site. It points to a local session regenerating the sitemap without skipping `redirectTo` files. **PR #35** (this branch, 12-13 to 12-18 sprints) is clean and green but unmerged, so none of these fixes are live until Eann merges it.
 
 **Not actionable:** PIN-1, PIN-5, TASK 10, RG-17, RG-23 to RG-29 (Eann/CPA/tool decisions), Airbnb fee wording (Eann), merging PR #35 (Eann), adding `/opt/homebrew/bin` and Python 3.10+ to the launchd cron PATH (Eann's machine config).
+
+### Daily SEO Sprint, 2026-12-20
+
+**GSC (90d, 09-20 to 12-18):** 1,177 clicks (prior 552), 124,144 impressions (prior 70,309), 0.9% CTR, avg position 9.8. Mobile 762 clicks at 1.0%, desktop 382 at 0.8%. Same CTR leaks as 12-18 (`where-to-stay-coachella` 11,878 imps at 0.5%, `palm-springs-vs-indio` 11,517 at 0.4%, `palm-springs-bars` 7,346 at 0.5%, `bnp-paribas-indian-wells-where-to-stay` 4,220 at 0.2%). The 12-14 title rewrites are under a week old, so no new rewrites. No weak pages. Alert emails not re-mined (checked 12-18, none).
+
+**GA4 (12-13 to 12-20):** 291 active users (+5), 358 sessions (+20), 87s avg session (+32s). Direct 179, Organic Search 113, Email 30, AI Assistant 6, Organic Social 4. No page at 50+ views and >60% bounce (homepage 56.9% on 87). Property pages: Terra Luz 28 / Cozy Cactus 23 / Sundune 19.
+
+**Pinterest (API, 30d):** 887 impressions, 5 saves, 37 pin clicks, 3 outbound (904 on 12-18). About 3.5% of the 25K ceiling, links stay on Airbnb. Still a posting-cadence problem, not an ads problem.
+
+**Technical:** 0 broken internal links (132 pages, 4,346 targets), 0 orphans, 3 weakly linked (`bnp-paribas-open-vacation-rental-guide`, `stagecoach-2027-weekend-stay-planner`, `things-to-do-palm-springs`; queued for inbound links). Alt-text script reports 1 HIGH hit, not auto-fixed (decorative-image false-positive risk).
+
+**Copy audit:** 0 em dashes in blog copy, no new banned words ("oasis" hits are place names and literal geography). No edits made.
+
+**Housekeeping:** the uncommitted `sitemap.xml` edit with 4 redirect stubs (lastmod 12-19) came back again and was reverted. The bs4 check scripts need the Google venv python (system python lacks bs4). The pre-push hook false-flags every file if run from a subdirectory, so always push from the repo root. Skipped this run: Rachel, PSL, hero, StayFi, scout (covered 12-18). PR #35 still unmerged.
