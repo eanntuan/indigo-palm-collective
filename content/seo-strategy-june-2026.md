@@ -2095,6 +2095,18 @@ Source: lock-the-front-door-before-ai-touches
 Same post: her own ChatGPT two-step login was off the night before a security talk. Checklist for Eann (manual, her own logins): Airbnb, Hostaway, Square, Resend, PriceLabs, Cloudflare, GitHub, eann.tuan@gmail.com, indigopalmco@gmail.com, Monarch, QuickBooks. Not actionable by Claude.
 Source: lock-the-front-door-before-ai-touches
 
+### New from Rachel — 2026-12-20
+
+Two new posts. `i-gained-533-followers` (12-20) is her LinkedIn year in review: her best follower weeks lined up with live rooms (stages, Zoom classes), not posts. Her record-reach week (36 posts, 8,072 impressions) brought 2 followers. Her best quarter came from agents leaving comments on busy threads (906 comments over 4 weeks, 152 followers) while she never logged in. Two lessons transfer. `i-am-not-a-movie-director-i-forked` (12-19) uses Claude's chat-fork function to split a micro-drama build into 4 parallel parts. Skipped: standing policy already fans out subagents on multi-part work, and Indigo Palm has no video pipeline.
+
+**TASK RG-32: 2026 "best weeks" audit across channels (read-only analysis)**
+Rachel's method: find your 2 biggest weeks, check what you posted, then open the calendar and see what else happened. Do the same for 2026. Pull weekly GSC clicks, GA4 sessions by source, Pinterest API impressions/outbound clicks, and Hostaway direct + Airbnb bookings. Pick the top 2 weeks per channel, then line them up against blog publish dates (git log on content/blog), pin batches, Quora pushes, and local events (Coachella, Stagecoach, Modernism Week). The question: did volume (posts, pins) drive the good weeks, or did something off-site? This tests the standing "volume isn't the lever" conclusion with a full year of data, so 2027 planning starts from evidence. Output to /tmp/best-weeks-2026-YYYY-MM-DD.md, no website edits. Actionable by an agent once the Google token works (GSC/GA4 went `invalid_grant` on 12-06); Pinterest and Hostaway pulls work without it.
+Source: i-gained-533-followers
+
+**TASK RG-33: Comment where the room is already full (Quora/Reddit)**
+Rachel's agents only comment on posts in her lane that already have 10+ comments. The reach comes from people already reading that thread, not from new posts. For Indigo Palm, that points Sabbir's Quora/GEO scope at answering existing high-view questions (Coachella lodging, Indio vs Palm Springs, pet-friendly desert rentals) over starting new threads. Same for active r/palmsprings and r/Coachella threads. Her guardrails carry over directly: one lane (desert rental host who knows the valley), Eann's own words only (pull from listing copy and real guest stories, never invented ones), about 20 moves a sitting, and nothing posts until Eann or Sabbir approves. An agent can do the research and drafting: list 10 to 15 busy threads with view/answer counts, plus draft answers via indigo-palm-geo-seeder. Posting stays manual.
+Source: i-gained-533-followers
+
 ### Sprint check-in — 2026-12-06
 
 **GSC and GA4: blocked.** Both failed with `invalid_grant` (shared Google token expired or revoked). The GSC alert-email review (Gmail) uses the same token, so it was skipped too. Fix: Eann runs `! /Users/etuan/.claude/google-workspace-venv/bin/python3 ~/.claude/skills/babysit-seo/scripts/reauth_google.py` and signs in as eann.tuan@gmail.com. Re-run GSC, GA4 and the alert-email review once done.
@@ -4047,3 +4059,15 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **Copy audit:** 0 em dashes in blog copy, no new banned words ("oasis" hits are place names and literal geography). No edits made.
 
 **Housekeeping:** the uncommitted `sitemap.xml` edit with 4 redirect stubs (lastmod 12-19) came back again and was reverted. The bs4 check scripts need the Google venv python (system python lacks bs4). The pre-push hook false-flags every file if run from a subdirectory, so always push from the repo root. Skipped this run: Rachel, PSL, hero, StayFi, scout (covered 12-18). PR #35 still unmerged.
+
+### Weekly Sunday Rollup, 2026-12-20
+
+**Delta on top of the 08:09 daily sprint:** GSC 7d (12-12 to 12-18) 59 clicks (-22), 9,261 impressions (-535), 0.6% CTR, position 9.9.
+
+**Completed:** inbound links to the orphaned `stagecoach-2027-weekend-stay-planner` from `stagecoach-2027-where-to-stay`; BNP cross-links between `bnp-paribas-open-palm-springs` and `bnp-paribas-open-restaurants` (both were orphans); 4 links pointed straight at final pages instead of redirect stubs (`best-restaurants-near-coachella` to `best-restaurants-palm-springs` in 3 posts, `things-to-do-palm-springs` to `palm-springs-3-day-itinerary` in `coachella-valley-insider-guide`); MEDIUM stacking at `stagecoach-2027-weekend-stay-planner:69` merged.
+
+**Rachel:** 2 new posts, RG-32 (best-weeks audit) and RG-33 (comment on busy Quora/Reddit threads, Eann approves before posting) added to Part 9. **PSL feed:** live (newest 12-20). NYE 2027 piece has no matching post here, but 11 days out is too late to rank, so not written. La Quinta things-to-do is a possible new post, queued.
+
+**audit-website:** 0 em dashes, 0 banned phrases (the 2 "amazing" hits quote bad examples), no fee percentages, no Polo Club mileage/drive claims for Indian Palms, pet/pool/Sundune-walkability FAQs correct. MEDIUM: `palm-springs-bars` title "Actually" (indexed title, left alone).
+
+**Queued from stale-post-refresher:** `palm-springs-christmas-events` L120/L123/FAQ list Dec 5-6 events as upcoming; `modernism-week-palm-springs` L29/L31/L95 fall dates passed; `terra-luz-the-reveal` L124/L166 future tense on May opening and Phase 2; 11 "As of 2026" lines in `palm-springs-poolside-bars-resort-dining` go stale Jan 1.
