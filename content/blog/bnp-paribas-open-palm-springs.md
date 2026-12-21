@@ -81,7 +81,7 @@ relatedPosts:
 
 <h2>What to Do Besides Tennis</h2>
 
-<p>This is where Palm Springs earns the trip for first-timers. Indian Wells itself is a small city without much to do outside the venue. Palm Springs has layers.</p>
+<p>This is where Palm Springs earns the trip for first-timers. Indian Wells itself is a small city without much to do outside the venue. Palm Springs has layers. For where to eat on match days, see our <a href="/blog/bnp-paribas-open-restaurants/">BNP Paribas Open restaurant guide</a>.</p>
 
 <p><strong>Indian Canyons.</strong> The Andreas, Murray, and Palm canyons are 10 minutes from downtown Palm Springs and contain one of the largest native California fan palm oases in the world. The Palm Canyon trail is an easy 3-mile round trip that gets you into the canyon and away from the tournament crowd without any serious elevation. Go early, before the day heats up.</p>
 

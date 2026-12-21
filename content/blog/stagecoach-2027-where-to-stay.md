@@ -108,7 +108,7 @@ faqItems:
 
 <p>Stagecoach doesn't generate the same booking frenzy as Coachella, but the best Indio vacation rentals for festival weekend still go quickly. If you're planning for 2027, start looking in fall 2026. The properties within 10 minutes of the grounds at a reasonable price-per-bedroom have limited inventory.</p>
 
-<p>If you're reading this late and both Indio properties are booked, check Indian Palms Country Club more broadly, then La Quinta, then Palm Desert. Avoid anything more than 20 minutes from Indio if you want to use your home base during the day.</p>
+<p>If you're reading this late and both Indio properties are booked, check Indian Palms Country Club more broadly, then La Quinta, then Palm Desert. Avoid anything more than 20 minutes from Indio if you want to use your home base during the day. Once the house is booked, our <a href="/blog/stagecoach-2027-weekend-stay-planner/">Stagecoach 2027 weekend stay planner</a> walks through Thursday arrival, bag rules and pacing the three days.</p>
 
 <h2>Getting to the Festival</h2>
 

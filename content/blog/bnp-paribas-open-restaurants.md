@@ -22,7 +22,7 @@ layout: blog-post.njk
 
 <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>Indian Wells Tennis Garden</strong></a> has the best stadium food of any tennis tournament in the country. That's not a claim to take on faith: <a href="https://www.noburestaurants.com/indian-wells/home/" target="_blank" rel="noopener noreferrer"><strong>Nobu</strong></a> is literally inside the stadium, and MOTO Pizza is a regular on the concession circuit. And the 2026 lineup added Sweetfin poke bowls, Beecher's Handmade Cheese, and a Peruvian rice bowl concept called Pacha Mamas. Most tournaments have hot dogs. This one has black cod miso courtside.
 
-This post is specifically about the food. For accommodation, the [BNP Paribas Open: Where to Stay](/blog/bnp-paribas-indian-wells-where-to-stay/) post covers that separately.
+This post is specifically about the food. For accommodation, the [BNP Paribas Open: Where to Stay](/blog/bnp-paribas-indian-wells-where-to-stay/) post covers that separately, and our [BNP Paribas Open guide](/blog/bnp-paribas-open-palm-springs/) covers tickets, weather and getting around.
 
 <img src="/blog/images/indian-wells-tennis-garden-aerial.webp" alt="Aerial view of the Indian Wells Tennis Garden complex during the BNP Paribas Open with packed stadiums" loading="lazy" width="1024" height="768">
 

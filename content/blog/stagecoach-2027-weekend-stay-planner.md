@@ -66,7 +66,7 @@ faqItems:
 
 <p><strong>Know the bag rules before you pack.</strong> According to the festival's FAQ, a medium backpack must fit within 18 inches tall, 13 wide, and 8 thick when packed, and purses or handbags are allowed up to 12 by 6 by 12 inches. The FAQ also lists restrictions on items like professional cameras, wagons, and large umbrellas, and shows allowed and not-allowed chair examples. Read the full list on the festival's FAQ page before the group packs.</p>
 
-<p><strong>Use the house in the middle of the day.</strong> If your base is walking distance, you can go back for a shower, a meal, and a rest before the evening. That is one of the main reasons to stay close. The round trip is short enough to be worth it.</p>
+<p><strong>Use the house in the middle of the day.</strong> If your base is walking distance, you can go back for a shower, a meal, and a rest before the evening. That midday reset is the main reason to stay close, and the round trip is short enough to make it worth doing.</p>
 
 <p><strong>Pick up and drop off where the festival says to.</strong> For friends and family who are not walking, the FAQ lists a pick-up and drop-off area near Avenue 52 and Madison Street. Exact locations are shown on the pre-event maps, which the festival posts a few days before the event.</p>
 
