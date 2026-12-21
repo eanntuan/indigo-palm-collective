@@ -165,7 +165,7 @@ layout: blog-post.njk
 
 <h3>Birba</h3>
 
-<p><a href="https://www.birbaf10.com/" target="_blank" rel="noopener noreferrer"><strong>Birba</strong></a> is Italian in the Uptown Design District, open since 2011. The patio is tree-lined and one of the nicer outdoor seating situations in the city. The wood-fired pizzas are the thing to order: thin crust, careful ingredients, the prosciutto and arugula version is a regular call. The wine list is well-chosen without being overwrought. Wednesday through Sunday only.</p>
+<p><a href="https://www.birbaf10.com/" target="_blank" rel="noopener noreferrer"><strong>Birba</strong></a> is Italian in the Uptown Design District, open since 2011. The patio is tree-lined and one of the nicer outdoor seating situations in the city. The wood-fired pizzas are the thing to order: thin crust, careful ingredients, the prosciutto and arugula version is a regular call. The wine list is well-chosen without being overwrought. Wednesday through Sunday only. For the rest of the Italian options in town, see the <a href="/blog/best-italian-restaurants-palm-springs/">best Italian restaurants in Palm Springs</a>.</p>
 
 <p><strong>622 N Palm Canyon Dr, Palm Springs, CA 92262.</strong> (760) 327-5678. Wed-Sun 5-10pm. Find them at <a href="https://www.birbaf10.com/" target="_blank" rel="noopener">birbaf10.com</a>.</p>
 

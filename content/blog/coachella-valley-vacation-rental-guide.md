@@ -2,7 +2,7 @@
 title: "5 Things to Check Before Booking a Coachella Valley Rental"
 date: 2025-11-07
 dateModified: 2026-07-30
-metaDescription: "From pool access to honest reviews to a host who responds. Five things to check before booking a Coachella Valley vacation rental in Indio or Palm Springs."
+metaDescription: "From pool access to real reviews to a host who responds. Five things to check before booking a Coachella Valley vacation rental in Indio or Palm Springs."
 ogImage: /blog/images/palm-springs-community-pool-palms.webp
 heroImage: /blog/images/palm-springs-community-pool-palms.webp
 heroPosition: "center 40%"
@@ -21,7 +21,7 @@ keywords:
 articleSection: "Travel Guide"
 property: all
 readTime: "7 min read"
-excerpt: "From pool access to honest reviews to a host who responds. Five things worth checking before you book a Coachella Valley vacation rental."
+excerpt: "From pool access to real reviews to a host who responds. Five things worth checking before you book a Coachella Valley vacation rental."
 layout: blog-post.njk
 ---
 
@@ -102,7 +102,7 @@ layout: blog-post.njk
 
 <h2>Putting It Together</h2>
 
-<p>The rental that delivers is the one with a private heated pool, an address that's close to what you're doing, an honest total price when you run the full fee math, reviews that hold up across the whole year, and a host who answers questions in under a few hours. You'd think all five would be standard. They are not.</p>
+<p>The rental that delivers is the one with a private heated pool, an address that's close to what you're doing, a total price that holds up when you run the full fee math, reviews that hold up across the whole year, and a host who answers questions in under a few hours. You'd think all five would be standard. They are not.</p>
 
 <p>A little research before you book saves a lot of frustration once you're there, and none of these checks take more than ten minutes total.</p>
 

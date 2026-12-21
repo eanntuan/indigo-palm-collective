@@ -43,7 +43,7 @@ layout: blog-post.njk
 <p>The closer cities, in order of proximity to the polo grounds:</p>
 
 <ul>
-  <li><strong>Indio:</strong> 5-15 min depending on neighborhood. Best option for festival proximity. <a href="https://empirepolo.com/" target="_blank" rel="noopener noreferrer"><strong>Empire Polo Club</strong></a> is on Monroe Street.</li>
+  <li><strong>Indio:</strong> 5-15 min depending on neighborhood, and the best option for festival proximity, since <a href="https://empirepolo.com/" target="_blank" rel="noopener noreferrer"><strong>Empire Polo Club</strong></a> is on Monroe Street.</li>
   <li><strong>Coachella (city):</strong> 10-20 min. Cheaper inventory, more basic accommodations.</li>
   <li><strong>La Quinta:</strong> 15-25 min. Some nice properties here, slightly further south.</li>
   <li><strong>Indian Wells / Palm Desert:</strong> 20-35 min. Fine for a daytime festival, harder at midnight.</li>

@@ -63,7 +63,7 @@ faqItems:
 
 <p>The festival runs Friday through Sunday, so Thursday is your buffer. Aim to arrive in daylight, drop the bags, and do one grocery run for the whole weekend. We keep a <a href="/blog/grocery-stores-coachella-valley/">grocery guide for the valley</a> if you want to know where to go.</p>
 
-<p>Then keep the first night simple. A pool, an easy dinner, and an early night will do more for your Saturday than any dinner reservation. Save the restaurant plans for a night when you are not about to spend three days on your feet. If you want ideas, <a href="/blog/best-restaurants-near-coachella/">here is where we eat near the festival</a>.</p>
+<p>Then keep the first night simple. A pool, an easy dinner, and an early night will do more for your Saturday than any dinner reservation. Save the restaurant plans for a night when you are not about to spend three days on your feet. If you want ideas, <a href="/blog/best-restaurants-palm-springs/">here is where we eat near the festival</a>.</p>
 
 <h2>Friday to Sunday: a simple daily rhythm</h2>
 

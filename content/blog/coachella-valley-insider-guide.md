@@ -55,7 +55,7 @@ relatedPosts:
 
 <h2>Joshua Tree (Yes, It's Worth the Drive)</h2>
 
-<p>About 45 minutes from Indio. People treat it like a day trip. It should be. <a href="https://www.nps.gov/jotr/" target="_blank" rel="noopener noreferrer">Joshua Tree National Park</a> is one of the most accessible wilderness experiences in Southern California.</p>
+<p>It's about 45 minutes from Indio, and people treat it like a day trip, which is the right call. <a href="https://www.nps.gov/jotr/" target="_blank" rel="noopener noreferrer">Joshua Tree National Park</a> is one of the most accessible wilderness experiences in Southern California.</p>
 
 <p>Get there early. Like, sunrise early. The park is a completely different place at 6 AM versus noon. The light hits those rock formations and you'll understand why every photographer in California makes the pilgrimage.</p>
 
@@ -107,7 +107,7 @@ relatedPosts:
 
 <p><a href="https://www.indian-canyons.com/" target="_blank" rel="noopener noreferrer"><strong>Indian Canyons</strong></a> in Palm Springs. Ancient Cahuilla trading routes lined with California fan palms. The Andreas Canyon trail follows a stream through a palm oasis. It feels like you walked through a portal into somewhere tropical.</p>
 
-<p><strong>Painted Canyon</strong> near Mecca (yes, there's a Mecca in California). Slot canyon. Ladder Canyon trail. You're literally climbing ladders bolted into canyon walls. It's free and it's one of the best hikes in Southern California. Not an exaggeration.</p>
+<p><strong>Painted Canyon</strong> near Mecca (yes, there's a Mecca in California) is a slot canyon, and on the Ladder Canyon trail you climb ladders bolted into the canyon walls. It's free and one of the best hikes in Southern California.</p>
 
 <p><strong>Thousand Palms Oasis</strong> is exactly what it sounds like. A short, flat walk to a natural palm oasis in the middle of the desert. Good for when you want nature without the cardio.</p>
 
@@ -162,7 +162,7 @@ relatedPosts:
 <h3>Is the Coachella Valley worth visiting in summer?</h3>
 <p>Yes, with adjusted expectations. Daytime temperatures regularly exceed 110°F in July and August, so outdoor activities shift to early morning and evening. The tradeoff: the valley empties out, rates drop significantly, pools are warm enough to use all day, and Joshua Tree is pleasant at dawn when the desert cools overnight. Some people prefer it. More on that in the <a href="/blog/beyond-coachella-desert-escape/">year-round desert escape guide</a>.</p>
 
-<p>Heading west for a day trip? Our rundown of <a href="/blog/things-to-do-palm-springs/">things to do in Palm Springs</a> picks up where this valley guide leaves off.</p>
+<p>Heading west for a day trip? Our rundown of <a href="/blog/palm-springs-3-day-itinerary/">things to do in Palm Springs</a> picks up where this valley guide leaves off.</p>
 
 <script type="application/ld+json">
 {

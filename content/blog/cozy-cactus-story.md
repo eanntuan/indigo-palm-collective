@@ -4,7 +4,7 @@ date: 2025-11-25
 metaDescription: "A backup Honda Element plan became The Cozy Cactus: family vacation rental in Indio, CA. Now 4.97 stars and 146 reviews across three years of hosting."
 ogImage: /blog/images/cozy-cactus-exterior.webp
 heroImage: /blog/images/cozy-cactus-exterior.webp
-heroPosition: top
+heroPosition: "center 40%"
 heroAlt: "The Cozy Cactus vacation rental exterior in Indio near Coachella with colorful design and desert mountain views"
 keywords:
   - family vacation rental Indio
@@ -44,7 +44,7 @@ layout: blog-post.njk
 
 <p>So when I bought the property that became The Cozy Cactus, I started there. How do families with young kids rest? Not what makes a cute listing photo: what makes a mom not want to leave by day two because it's too much work to stay?</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="The Cozy Cactus backyard with hot tub, putting green, and colorful mural designed for families" loading="lazy" width="800" height="533">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="The Cozy Cactus backyard with hot tub, putting green, and colorful mural designed for families" loading="lazy" width="800" height="533">
 <p class="image-caption">The backyard: hot tub, putting green, and eye-catching mural where kids play while parents sip morning coffee</p>
 
 <h2>What I Built Instead</h2>
@@ -141,7 +141,7 @@ layout: blog-post.njk
 <p>If that's the kind of vacation you've been looking for, we'd love to be your landing spot. <a href="/cozy-cactus/">Come stay with us.</a></p>
 
 <img src="/blog/images/cozy-cactus-exterior.webp" alt="The Cozy Cactus vacation rental exterior in Indio near Coachella with colorful design and desert mountain views" loading="lazy" decoding="async" width="800" height="533">
-<p class="image-caption">A place where families rest. 15 minutes from Coachella, designed for humans who appreciate when someone gives a damn.</p>
+<p class="image-caption">A place where families rest, walking distance to the Coachella grounds, designed for humans who appreciate when someone gives a damn.</p>
 
 <img src="/blog/images/cozy-cactus-aerial.webp" alt="Aerial drone shot of The Cozy Cactus vacation rental in Indian Palms Indio CA at sunset with pool and mountain views" loading="lazy" decoding="async" width="1400" height="933">
 <p class="image-caption">Indian Palms Country Club at sunset, with the mountains on the horizon.</p>

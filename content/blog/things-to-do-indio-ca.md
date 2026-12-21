@@ -92,7 +92,7 @@ layout: blog-post.njk
 <p>30 minutes south. An accidental inland sea created by an irrigation canal breach in 1905 that never stopped. Bombay Beach, a half-abandoned town on the eastern side, is one of the most interesting accidental art installations in California. Don't swim. Stay for sunset.</p>
 
 <div class="item-heading"><span class="item-number">10</span>Indian Palms Country Club: Golf, Pickleball, and Three Pools</div>
-<p>If you're staying at <a href="/cozy-cactus/">Cozy Cactus</a> or <a href="/terra-luz/">Terra Luz</a>, you're already inside Indian Palms. Three community pools, pickleball, tennis, and a fitness center. Walkable to the festival grounds during Coachella and Stagecoach, one of the only spots in the valley where that's true.</p>
+<p>If you're staying at <a href="/cozy-cactus/">Cozy Cactus</a> or <a href="/terra-luz/">Terra Luz</a>, you're already inside Indian Palms. Three community pools, pickleball, tennis, and a fitness center. Walkable to the festival grounds during Coachella and Stagecoach, one of the only spots in the valley where that's true. If you want to play beyond the gates, here are the <a href="/blog/pickleball-courts-coachella-valley/">pickleball courts around the Coachella Valley</a>.</p>
 
 <div class="item-heading"><span class="item-number">11</span>Old Town Indio: Farmers Market on Saturday Mornings</div>
 <p>The Old Town Indio Certified Farmers Market runs Saturday mornings year-round. Local produce, date vendors, tamales, fresh citrus. It takes about 45 minutes, it's free to browse, and the coffee from the stand near the corner is better than most café coffee.</p>

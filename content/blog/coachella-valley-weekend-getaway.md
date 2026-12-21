@@ -2,11 +2,10 @@
 title: "Coachella Valley Weekend Getaway: When to Go, Where to Base"
 date: 2026-05-03
 dateModified: 2026-07-30
-metaDescription: "Best October through April, brutal in summer. The honest weekend breakdown: timing, which side of the valley to base yourself, and how to handle the heat."
-ogImage: /blog/images/palm-springs-mcm-neighborhood.webp
-heroImage: /blog/images/palm-springs-mcm-neighborhood.webp
-heroPosition: center
-heroAlt: "Mid-century modern home on a palm-lined Palm Springs street with desert mountains behind it"
+metaDescription: "Best October through April, brutal in summer. The weekend breakdown: timing, which side of the valley to base yourself, and how to handle the heat."
+ogImage: /blog/images/coachella-valley-map.webp
+heroImage: /blog/images/coachella-valley-map.webp
+heroAlt: "Coachella Valley map showing Palm Springs, Indio, and the surrounding desert for a weekend getaway in Southern California"
 keywords:
   - Coachella Valley weekend getaway
   - weekend trip Coachella Valley
@@ -25,11 +24,11 @@ layout: blog-post.njk
 
 <p>The first time I drove out to the Coachella Valley for a weekend, I had no idea where anything was. I knew the Coachella music festival was somewhere near Palm Springs. I knew it was hot. I booked a hotel in Palm Desert because the name sounded like the right vibe, ate at the one restaurant on Yelp that had more than 100 reviews, and spent the whole second afternoon trapped inside because I hadn't accounted for the fact that it was 108 degrees and I had no pool.</p>
 
-<p>That was a long time ago. I own vacation rentals in the valley now. I've watched thousands of guests come through. The trips that go wrong tend to go wrong in the same ways, and most of them are easily avoidable with a bit of honest advance information.</p>
+<p>That was a long time ago. I own vacation rentals in the valley now. I've watched thousands of guests come through. The trips that go wrong tend to go wrong in the same ways, and most of them are easily avoidable with a bit of advance information.</p>
 
 <p>This is that information.</p>
 
-<img src="/blog/images/coachella-valley-map.webp" loading="lazy" alt="Map of the Coachella Valley showing Palm Springs, Cathedral City, Palm Desert, La Quinta, and Indio along Interstate 10 in Southern California" width="1440" height="990" loading="eager">
+<img src="/blog/images/coachella-valley-map.webp" loading="lazy" alt="Map of the Coachella Valley showing Palm Springs, Cathedral City, Palm Desert, La Quinta, and Indio along Interstate 10 in Southern California" width="1440" height="990">
 <p class="image-caption">The Coachella Valley runs about 45 miles from Cathedral City in the west to Coachella and Indio in the east. Palm Springs and Indio are the two most different ends of that spectrum.</p>
 
 <h2>When to Go</h2>
@@ -94,7 +93,7 @@ layout: blog-post.njk
 
 <p>For the full breakdown on what to look for in a Coachella Valley rental, including the questions to ask before you book, the <a href="/blog/coachella-valley-vacation-rental-guide/">complete rental guide</a> is the place to start. If a private pool is a priority, the <a href="/blog/best-vacation-rentals-pool-coachella-valley/">best vacation rentals with pools in the Coachella Valley</a> covers the options worth knowing.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Backyard and patio at Cozy Cactus vacation rental in Indio California, ideal base for a Coachella Valley weekend getaway" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Covered patio, putting green and private hot tub in the Cozy Cactus backyard in Indio California" width="1400" height="933" loading="lazy">
 <p class="image-caption">The Cozy Cactus in Indian Palms, with a private hot tub, community pools a short walk off, and walking distance to the festival grounds. Exactly the kind of base you want for the afternoon heat recovery strategy.</p>
 
 <h2>The One Thing That Improves Every Coachella Valley Weekend</h2>

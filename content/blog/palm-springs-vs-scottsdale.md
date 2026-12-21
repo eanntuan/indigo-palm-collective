@@ -69,7 +69,7 @@ faqItems:
 
 <p>For vacation rentals, Palm Springs and Scottsdale are broadly comparable in per-night cost for similar properties. Where Palm Springs wins on value: a vacation rental with a private pool in Indian Palms Country Club (walking distance to Empire Polo Club) is significantly cheaper than comparable properties near Scottsdale's resort corridor. And you skip the platform fees when you <a href="/booking-flow/">book direct</a>.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Backyard pool at Cozy Cactus vacation rental in Indio California near Palm Springs" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Indian Palms Country Club community pool near the Cozy Cactus in Indio California" width="1400" height="933" loading="lazy">
 
 <h2>Bachelorette Parties</h2>
 

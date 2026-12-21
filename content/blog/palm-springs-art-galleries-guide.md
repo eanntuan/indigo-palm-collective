@@ -16,7 +16,7 @@ keywords:
 articleSection: "Local Guide"
 property: ps-retreat
 readTime: "8 min read"
-excerpt: "The honest map of where to spend a gallery afternoon in Palm Springs, from the Wexler building downtown to the artist studios off Cherokee Way."
+excerpt: "A map of where to spend a gallery afternoon in Palm Springs, from the Wexler building downtown to the artist studios off Cherokee Way."
 layout: blog-post.njk
 ---
 
@@ -31,7 +31,7 @@ layout: blog-post.njk
 
 <h2>Downtown: Start at the Museum, Then Walk</h2>
 
-<p>The <a href="https://www.psmuseum.org/" target="_blank" rel="noopener"><strong>Palm Springs Art Museum</strong></a> is the anchor for a reason. Three floors, a theater, a bistro, and a permanent collection heavy on Western American and Native American art alongside rotating contemporary shows. Thursday nights from 5 to 8pm, admission is free, funded by the city, which is the move if you're trying to keep a trip budget honest.</p>
+<p>The <a href="https://www.psmuseum.org/" target="_blank" rel="noopener"><strong>Palm Springs Art Museum</strong></a> is the anchor for a reason. Three floors, a theater, a bistro, and a permanent collection heavy on Western American and Native American art alongside rotating contemporary shows. Thursday nights from 5 to 8pm, admission is free, funded by the city, which is the move if you're trying to keep a trip budget in check.</p>
 
 <p>What people skip is the museum's second building four blocks south: the <a href="https://www.psmuseum.org/visit/psam-a-and-d-center" target="_blank" rel="noopener"><strong>Architecture and Design Center</strong></a> at 300 S Palm Canyon Drive. It's a former bank, Santa Fe Federal Savings and Loan, built in 1961 by E. Stewart Williams and restored by the same firm that redid the Kaufmann House. The design store now lives inside the original vault, drive-through teller window and all. You go for the building. The art inside is a bonus.</p>
 
@@ -62,6 +62,8 @@ layout: blog-post.njk
 <p>The reason to time your visit is First Wednesday Art Walk, held the first Wednesday of every month from roughly 5 to 7pm. The artists are in, there's usually wine, and you get to talk to the person who made the thing you're looking at. It runs rain or shine, every month, no exceptions for holidays.</p>
 
 <p>Downtown proper has one more stop worth the detour: <a href="https://imageville.us/" target="_blank" rel="noopener"><strong>Imageville</strong></a> at 128 La Plaza, Gary Dorothy's fine art photography gallery since 2002. His large-format prints of the surrounding desert and mountains are the kind of thing that looks better in person than any photo of a photo could show you.</p>
+
+<p>If your art night leans toward a stage, the <a href="https://www.palmspringsplazatheatre.com/" target="_blank" rel="noopener"><strong>Plaza Theatre</strong></a> is right around the corner at 128 S. Palm Canyon Drive. It opened in 1936 with a Greta Garbo premiere and reopened in December 2025 after a restoration, and the calendar now runs from comedy and concerts to the Palm Springs Symphony.</p>
 
 <img src="/blog/images/cc-curtain-wallart.webp" alt="Colorful gallery-style wall art detail inside an Indio vacation rental" width="769" height="1024" loading="lazy">
 <p class="image-caption">We put real art on the walls at our properties too. Small nod to the gallery habit that got us into this in the first place.</p>

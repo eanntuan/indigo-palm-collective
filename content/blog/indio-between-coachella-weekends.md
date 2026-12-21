@@ -175,7 +175,7 @@ layout: blog-post.njk
 <p>Spend the first day recovering by the pool. Then use the remaining days for the Salton Sea day trip (about 40 minutes south on Highway 86), a stop at Shields Date Garden for the date shake, and at least one evening at Rosemary HiFi in Old Town Indio. You don't need to fill every hour. The rental, the pool, and a couple of real meals will carry most of the week.</p>
 
 <h3>Is Shields Date Garden worth visiting?</h3>
-<p>Yes. The date shake is the most-awarded in the valley, and the 17-acre grove and short film about date cultivation are worth the extra hour. It's been on Highway 111 since 1924. You're going to pass it anyway. Stop.</p>
+<p>Yes. The date shake is the most-awarded in the valley, and the 17-acre grove and short film about date cultivation are worth the extra hour. It's been on Highway 111 since 1924, and you're going to pass it anyway, so stop.</p>
 
 <h3>How far is the Salton Sea from Indio?</h3>
 <p>About 35 miles south on Highway 86, roughly a 40-minute drive. The east shore around Bombay Beach and Salvation Mountain is the most interesting part. Go in the morning before the heat peaks, bring water and snacks, and keep realistic expectations: it's strange and beautiful, not polished or comfortable.</p>
@@ -222,7 +222,7 @@ layout: blog-post.njk
       "name": "Is Shields Date Garden worth visiting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The date shake is the most-awarded in the valley, and the 17-acre grove and short film about date cultivation are worth the extra hour. It's been on Highway 111 since 1924. You're going to pass it anyway. Stop."
+        "text": "Yes. The date shake is the most-awarded in the valley, and the 17-acre grove and short film about date cultivation are worth the extra hour. It's been on Highway 111 since 1924, and you're going to pass it anyway, so stop."
       }
     },
     {

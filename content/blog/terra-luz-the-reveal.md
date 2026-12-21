@@ -121,7 +121,7 @@ layout: blog-post.njk
 
 <p>One thing that didn't make it: the canopy drape setup. We'd ordered rods for a king canopy effect, but they sat too close to the bed frame to work structurally. We pulled them before the shoot. Sometimes a thing looks right in the mood board and doesn't work in three dimensions. This was one of those times.</p>
 
-<p>Looking to book this room for yourself? <a href="/terra-luz/">Terra Luz</a> opens May 21, 2026.</p>
+<p>Looking to book this room for yourself? <a href="/terra-luz/">Terra Luz</a> has been taking guests since May 21, 2026.</p>
 
 <h2>The Wallpaper Bedroom</h2>
 
@@ -139,7 +139,7 @@ layout: blog-post.njk
 <p>The third bedroom is the most opinionated one, which was the assignment. Frida Kahlo blue paint, the shade named specifically for her. A wall-to-wall rattan headboard that Orlin built and installed. A floating live-edge desk shelf. Bi-fold closet doors we stained to match the wood tones. Blue striped jute rug.</p>
 
 <img src="/blog/images/terra-luz-green-bedroom.webp" alt="Terra Luz wild tropics bedroom with Frida Kahlo blue walls, rattan headboard, and tropical bedding in Indio California" width="1024" height="1536" loading="lazy">
-<p class="image-caption">The wild tropics bedroom. The blue is Frida Kahlo blue. The rattan headboard is wall to wall. No subtlety intended.</p>
+<p class="image-caption">The Wild Tropics bedroom, where the blue is Frida Kahlo blue and the rattan headboard runs wall to wall. No subtlety intended.</p>
 
 <p>There's also a twin trundle under the main bed for when this room needs to sleep three. That was one of the smarter decisions we made early. The bedroom sits as a standalone suite for couples or a flexible room for families. Floor cushions in the corner do extra duty as kid seating.</p>
 
@@ -163,7 +163,7 @@ layout: blog-post.njk
 
 <h2>What's Next</h2>
 
-<p>Terra Luz opens to guests May 21, 2026. Phase 2 in Summer 2026 covers exterior paint. Phase 3 in 2027 is the pass-through window from the kitchen to the patio, which will make the indoor-outdoor flow something worth writing about again.</p>
+<p>Terra Luz opened to guests May 21, 2026. Exterior paint is the next phase, and after that, in 2027, comes the pass-through window from the kitchen to the patio, which will make the indoor-outdoor flow something worth writing about again.</p>
 
 <p>For now, the house is done. Not "done for now" done. Finished, which felt like it would never happen and then happened all at once in the two weeks before the photo shoot.</p>
 

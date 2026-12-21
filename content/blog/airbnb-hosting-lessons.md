@@ -80,7 +80,7 @@ relatedPosts:
 
 <p>We started photographing what guests find on arrival, same furniture, same art, nothing staged at its most photogenic. Guests who find the house matching the photos have one less thing to feel deceived about, and closing that expectation gap costs you nothing.</p>
 
-<img src="/blog/images/cozy-cactus-pool-backyard.webp" alt="Backyard at The Cozy Cactus vacation rental in Indio California with lounge chairs and desert landscaping" width="1400" height="933" loading="lazy">
+<img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Backyard at The Cozy Cactus in Indio with a putting green, color-block mural wall and covered patio seating" width="1400" height="933" loading="lazy">
 <p class="image-caption">The backyard photographed as guests find it, not styled within an inch of its life.</p>
 
 <h2>Respond to Every Bad Review Within 24 Hours</h2>

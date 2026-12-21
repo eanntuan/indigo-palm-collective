@@ -1,7 +1,7 @@
 ---
 title: "Thrift Stores Palm Springs & Vintage Shops: Local Guide"
 date: 2026-12-07
-dateModified: 2026-12-07
+dateModified: 2026-12-14
 metaDescription: "Thrift stores in Palm Springs, plus vintage shops and consignment in Palm Desert: where to find midcentury furniture and how to get it home."
 ogImage: /blog/images/palm-springs-mcm-neighborhood.webp
 heroImage: /blog/images/palm-springs-mcm-neighborhood.webp
@@ -38,6 +38,7 @@ layout: blog-post.njk
 <div class="summary-box">
   <table>
     <tr><th>Midcentury furniture</th><td>Palm Springs, North Palm Canyon Drive</td></tr>
+    <tr><th>Vintage clothing</th><td>Palm Springs, Uptown and downtown on Indian Canyon</td></tr>
     <tr><th>Designer consignment</th><td>Palm Desert, El Paseo</td></tr>
     <tr><th>Charity thrift</th><td>Revivals and Angel View, across the valley</td></tr>
     <tr><th>Best event</th><td>Palm Springs Vintage Market, first Sunday, October through May</td></tr>
@@ -64,6 +65,19 @@ layout: blog-post.njk
 <p>Both shops sit near the Uptown Design District, the stretch of North Palm Canyon Drive where Palm Springs keeps its vintage and design stores. The <a href="https://visitpalmsprings.com/blog/post/palm-springs-uptown-vintage-shopping/" target="_blank" rel="noopener">Visit Palm Springs vintage guide</a> lists the neighbors, from antiques and Atomic Age glassware to patio furniture and vintage clothing. It also covers The Shops at Thirteen Forty-Five, a complex of design shops in a 1955 building by architect E. Stewart Williams.</p>
 
 <p>Plan two hours for the strip, longer if you read every price tag. Our <a href="/blog/palm-springs-neighborhood-guide/">neighborhood guide</a> explains where Uptown sits relative to downtown.</p>
+
+<h2>Vintage Clothing Shops in Palm Springs</h2>
+
+<p>Furniture is the headline here, but the clothing racks are just as good if you want to dress the part for a weekend. A <a href="https://www.palmspringslife.com/shopping-style/shopping/5-places-to-outfit-a-retro-getaway-in-palm-springs/" target="_blank" rel="noopener">Palm Springs Life list of retro shopping stops</a> pointed me toward these three, and I checked each against the shop's own listing before adding it.</p>
+
+<h3>Iconic Atomic</h3>
+<p><a href="https://www.iconicatomic.com/" target="_blank" rel="noopener"><strong>Iconic Atomic</strong></a> is at 1103 North Palm Canyon Drive, at the Uptown end of the strip, and its site lists hours of Friday through Sunday, 10am to 6pm. The shop's map listing describes men's and women's vintage clothing from the late 1940s through the 1980s alongside midcentury furniture and housewares, and it calls itself size inclusive, which is rarer in vintage than it should be.</p>
+
+<h3>Mitchells Palm Springs</h3>
+<p>Downtown at 106 South Indian Canyon Drive, <a href="https://www.mitchellspalmsprings.com/" target="_blank" rel="noopener"><strong>Mitchells</strong></a> has sold designer vintage since 2013, 1960s through Y2K, with names like Pucci, Halston, Courreges and YSL plus some current designer resale. Its site posts hours of noon to 4 on Monday, Wednesday and Thursday, noon to 5 on Friday, 11 to 5 on weekends, and closed Tuesday. Price it like a boutique, because it is one.</p>
+
+<h3>Mojave Flea Trading Post</h3>
+<p><a href="https://www.shoptradingpost.com/palm-springs" target="_blank" rel="noopener"><strong>Mojave Flea Trading Post</strong></a> at 383 North Indian Canyon Drive is mostly a makers' market, with ceramics, candles, art prints and housewares from local artisans, but its own page also lists vintage apparel and accessories. Come for a vintage jacket and you will probably leave with a candle too. The page does not post hours, so email or call ahead.</p>
 
 <h2>Palm Springs Vintage Market and Charity Thrift</h2>
 

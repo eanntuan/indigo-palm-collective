@@ -88,7 +88,7 @@ layout: blog-post.njk
 
 <p>If you're a family with one or two kids, this is the room. King sleeps two adults, trundle adds a child's bed without bringing in a separate cot, and the books and cushions are already there. If you booked Terra Luz for a work-from-desert trip, the desk functions as a workspace rather than just being decorative. And if you're in a group of eight and this is the room that's left, it'll be comfortable and not boring to look at.</p>
 
-<p>The house sleeps eight across three bedrooms. For everything else at Terra Luz, pool to outdoor kitchen, read <a href="/blog/terra-luz-what-i-built/">what I built</a>. Bringing a dog? Check the <a href="/blog/terra-luz-dog-friendly-coachella/">pet policy first</a>. Book direct at <a href="/terra-luz/">indigopalm.co/terra-luz</a>.</p>
+<p>The house sleeps eight across three bedrooms. For everything else at Terra Luz, pool to outdoor kitchen, read <a href="/blog/terra-luz-what-i-built/">what I built</a>. If you're bringing a dog, check the <a href="/blog/terra-luz-dog-friendly-coachella/">pet policy first</a>, then book direct at <a href="/terra-luz/">indigopalm.co/terra-luz</a>.</p>
 
 <script type="application/ld+json">
 {

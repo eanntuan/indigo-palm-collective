@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay for the BNP Paribas Open: 12 Miles Out"
 date: 2026-06-22
-dateModified: 2026-10-01
+dateModified: 2026-12-14
 metaDescription: "Where to stay for the BNP Paribas Open 2027: The Sundune in Palm Springs sleeps 4 with 3 king beds, 12 miles from Indian Wells Tennis Garden, shared pool."
 ogImage: /blog/images/palm-springs-downtown-palm-canyon-drive-hero.webp
 heroImage: /blog/images/palm-springs-downtown-palm-canyon-drive-hero.webp
@@ -81,7 +81,7 @@ relatedPosts:
 
 <h2>What to Do Besides Tennis</h2>
 
-<p>This is where Palm Springs earns the trip for first-timers. Indian Wells itself is a small city without much to do outside the venue. Palm Springs has layers.</p>
+<p>This is where Palm Springs earns the trip for first-timers. Indian Wells itself is a small city without much to do outside the venue. Palm Springs has layers. For where to eat on match days, see our <a href="/blog/bnp-paribas-open-restaurants/">BNP Paribas Open restaurant guide</a>.</p>
 
 <p><strong>Indian Canyons.</strong> The Andreas, Murray, and Palm canyons are 10 minutes from downtown Palm Springs and contain one of the largest native California fan palm oases in the world. The Palm Canyon trail is an easy 3-mile round trip that gets you into the canyon and away from the tournament crowd without any serious elevation. Go early, before the day heats up.</p>
 
@@ -119,14 +119,14 @@ relatedPosts:
 
 <p><strong>Book accommodation before November.</strong> BNP Paribas week fills the valley's top rentals by November or December of the preceding year. For March 2027, the right window is fall 2026. The Sundune takes direct bookings at <a href="https://indigopalm.co/the-sundune/" target="_blank" rel="noopener noreferrer">indigopalm.co/the-sundune/</a>.</p>
 
-<p><strong>Dog-friendly, with prior approval.</strong> The Sundune accepts dogs with advance notice. If you're bringing a dog, confirm before booking. Given that match days run 10am to 10pm, community pool access and an enclosed outdoor area makes the arrangement more manageable than a hotel would.</p>
+<p><strong>Dog-friendly, with prior approval.</strong> The Sundune takes one dog at $150 per stay, so email indigopalmco@gmail.com before you book. With match days running 10am to 10pm, a condo with a balcony and the shared pool is easier on a dog than a hotel room would be.</p>
 
 <p><strong>Stock the kitchen on arrival day.</strong> Stadium food at major tennis events is good by tournament standards (Nobu is literally inside the Indian Wells Tennis Garden) but expensive over a week. Having breakfast at the rental every morning and dinner most nights saves real money. There's a Stater Bros on Palm Canyon Drive and a Trader Joe's nearby. Do the grocery run first.</p>
 
 <h2>Frequently Asked Questions</h2>
 
 <h3>When is the BNP Paribas Open 2027?</h3>
-<p>The 2026 tournament ran March 6-16. The 2027 dates are typically announced in fall of the preceding year, usually the same first-two-weeks-of-March window. Check <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer">bnpparibasopen.com</a> for confirmed 2027 dates once they're released.</p>
+<p>The 2027 tournament runs February 28 through March 14, per <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer">bnpparibasopen.com</a>, which is a few days earlier than the usual first-two-weeks-of-March window, so check your arrival date against the session schedule before you book.</p>
 
 <h3>How far is Palm Springs from Indian Wells Tennis Garden?</h3>
 <p>12 miles west via Highway 111, about 20 minutes in normal March traffic. Indian Wells sits between Palm Springs and Indio, making both roughly equidistant. Palm Springs gives you walkable city access and more to do on non-match days. Indio gives you more space per dollar and pool access at most price points for larger groups.</p>

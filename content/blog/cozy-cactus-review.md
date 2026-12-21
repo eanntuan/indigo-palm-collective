@@ -51,13 +51,13 @@ relatedPosts:
 <p><strong>How quickly they hear back.</strong> Guests mention that questions get answered fast. I take this one seriously. When someone is traveling with young kids and something isn't working, they need a real response, quickly, from a person who knows the house and can help.</p>
 
 <img src="/blog/images/cozy-cactus-labeled-drawers.webp" alt="Fully labeled kitchen drawers at The Cozy Cactus vacation rental Indio" width="1050" height="1400" loading="lazy">
-<p class="image-caption">Every drawer labeled. Every cabinet stocked. The thing people mention most in reviews.</p>
+<p class="image-caption">Every drawer labeled and every cabinet stocked, which is the thing people mention most in reviews.</p>
 
 <h2>The Outdoor Space</h2>
 
 <p>The backyard has a private hot tub, a covered patio, a putting green, and a mural wall. Indian Palms Country Club has three heated community pools, and the closest one is steps from the back gate, shared with the whole complex and on posted hours. This distinction matters: <strong>the hot tub is private and on the property</strong>, while the pools are community access.</p>
 
-<p>If you're looking for a private pool, <a href="/terra-luz/">Terra Luz</a> is our other property 15 minutes away, with a private saltwater pool and a heated spa. Spa heat comes with the stay. Heating the pool itself is an add-on, $75 a night with a two-night minimum or $400 for the week. Different vibe, same neighborhood distance to Coachella.</p>
+<p>If you're looking for a private pool, <a href="/terra-luz/">Terra Luz</a> is our other property in the same Indian Palms community, with a private saltwater pool and a heated spa. Spa heat comes with the stay. Heating the pool itself is an add-on, $75 a night with a two-night minimum or $400 for the week. Different vibe, same neighborhood distance to Coachella.</p>
 
 <img src="/blog/images/cozy-cactus-hot-tub.webp" alt="Private hot tub at The Cozy Cactus vacation rental in Indio California" width="1400" height="933" loading="lazy">
 <p class="image-caption">The private hot tub. Steps from the back door, not shared with anyone.</p>
@@ -101,7 +101,7 @@ relatedPosts:
 <h2>Frequently Asked Questions</h2>
 
 <h3>Does The Cozy Cactus have a private pool?</h3>
-<p>The hot tub is private and on the property. The pools are community access through Indian Palms Country Club, three heated pools with the nearest one steps from the back gate. If a private swimming pool is the priority, <a href="/terra-luz/">Terra Luz</a> is 15 minutes away with a private saltwater pool and a heated spa. Spa heating is included, and pool heating runs $75 per night with a two-night minimum or $400 per week.</p>
+<p>The hot tub is private and on the property. The pools are community access through Indian Palms Country Club, three heated pools with the nearest one steps from the back gate. If a private swimming pool is the priority, <a href="/terra-luz/">Terra Luz</a>, in the same Indian Palms community, has a private saltwater pool and a heated spa. Spa heating is included, and pool heating runs $75 per night with a two-night minimum or $400 per week.</p>
 
 <h3>Is The Cozy Cactus pet-friendly?</h3>
 <p>No. Guests traveling with dogs should look at Terra Luz, which is pet-friendly with prior approval and a $150 per pet, per stay fee. The Cozy Cactus has a fully fenced backyard but does not accept pets.</p>
@@ -141,7 +141,7 @@ relatedPosts:
       "name": "Does The Cozy Cactus have a private pool?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hot tub is private and on the property. The pools are community access through Indian Palms Country Club, three heated pools with the nearest one steps from the back gate. If a private swimming pool is the priority, Terra Luz is 15 minutes away with a private saltwater pool and a heated spa. Spa heating is included, and pool heating runs $75 per night with a two-night minimum or $400 per week."
+        "text": "The hot tub is private and on the property. The pools are community access through Indian Palms Country Club, three heated pools with the nearest one steps from the back gate. If a private swimming pool is the priority, Terra Luz, in the same Indian Palms community, has a private saltwater pool and a heated spa. Spa heating is included, and pool heating runs $75 per night with a two-night minimum or $400 per week."
       }
     },
     {
