@@ -6,7 +6,15 @@
     <atom:link href="https://indigopalm.co/blog/feed-general.xml" rel="self" type="application/rss+xml"/>
     <description>General Coachella Valley travel guides and hosting stories not tied to a single property.</description>
     <language>en-us</language>
-    <lastBuildDate>2026-12-14T00:00:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-21T00:00:00Z</lastBuildDate>
+    <item>
+        <title>Palm Springs Murals and Coachella Valley Street Art Route</title>
+        <link>https://indigopalm.co/blog/coachella-valley-murals-street-art/</link>
+        <guid>https://indigopalm.co/blog/coachella-valley-murals-street-art/</guid>
+        <pubDate>2026-12-21T00:00:00Z</pubDate>
+        <description>Palm Springs murals and Coachella Valley street art on a self-guided route: Coachella, Indio, Palm Desert, Desert Hot Springs, with parking and light tips.</description>
+        <enclosure url="https://indigopalm.co/blog/images/indio-sign-miles-ave.webp" type="image/webp"/>
+    </item>
     <item>
         <title>Cities of the Coachella Valley: Where to Stay in 2027</title>
         <link>https://indigopalm.co/blog/cities-of-the-coachella-valley/</link>
