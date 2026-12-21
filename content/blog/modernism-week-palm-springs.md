@@ -22,13 +22,13 @@ Every February, Palm Springs stops pretending to be a regular desert city and le
 
 The next February edition runs February 11 through 21, 2027, with over 450 individual events across the eleven days. The 2026 edition ran February 12 through 22. A shorter fall edition is only days away, October 15 through 18, 2026.
 
-## Fall 2026 Edition (Oct 15-18)
+## Fall 2026 Edition (Oct 15-18, now past)
 
 **Quick facts**
 
-- **Dates:** October 15 to 18, 2026, four days with more than 50 activities, per the <a href="https://modernismweek.com/october-2026/" target="_blank" rel="noopener noreferrer">official October page</a>.
-- **Tickets:** on sale now at modernismweek.com and sold per event. The official site lists no multi-day pass, and sales are final, with no exchanges or waitlists for sold-out events.
-- **Next February:** February 11 to 21, 2027. The schedule preview is October 25, 2026, and tickets go on sale November 1 at noon Pacific.
+- **Dates:** the fall edition ran October 15 to 18, 2026, four days with more than 50 activities, per the <a href="https://modernismweek.com/october-2026/" target="_blank" rel="noopener noreferrer">official October page</a>.
+- **Tickets:** sold per event at modernismweek.com. The official site lists no multi-day pass, and sales are final, with no exchanges or waitlists for sold-out events.
+- **Next February:** February 11 to 21, 2027. The schedule went up October 25, 2026, and tickets have been on sale since November 1.
 
 Headline events listed for the fall run include the Premier Double Decker Architectural Bus Tour, the featured home tour at The Marquee at Twin Palms, a walking tour of the butterfly-roofed Alexander homes in Twin Palms Estates, and Charles Phoenix's *Los Angelesland*, a Kodachrome-era slideshow of LA's midcentury look. New this year is an inaugural Fall Dining Series at King's Highway, built around local restaurants housed in landmark buildings. The Modernism Art District tour is free and self-guided, with studios open 11 a.m. to 4 p.m.
 
@@ -92,7 +92,7 @@ The festival runs rain or shine. February temperatures in Palm Springs average a
 
 Parking near event venues fills quickly on weekends. Downtown Palm Springs has a few public lots, but rideshare is easier if you're doing multiple stops. Many attendees rent bikes for the weekend.
 
-The full schedule for all 450+ events is posted at <a href="https://modernismweek.com" target="_blank" rel="noopener noreferrer">modernismweek.com</a> once the schedule preview goes live. For the 2027 festival that is October 25, 2026.
+The full schedule for all 450+ events is live at <a href="https://modernismweek.com" target="_blank" rel="noopener noreferrer">modernismweek.com</a>, posted October 25, 2026, so popular tours may already be sold out.
 
 <img src="/blog/images/ps-pink-door-midcentury.webp" alt="Pink door on a Palm Springs mid-century home with palm trees and blue sky" loading="lazy" width="1050" height="1400">
 

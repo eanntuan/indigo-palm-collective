@@ -4071,3 +4071,19 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **audit-website:** 0 em dashes, 0 banned phrases (the 2 "amazing" hits quote bad examples), no fee percentages, no Polo Club mileage/drive claims for Indian Palms, pet/pool/Sundune-walkability FAQs correct. MEDIUM: `palm-springs-bars` title "Actually" (indexed title, left alone).
 
 **Queued from stale-post-refresher:** `palm-springs-christmas-events` L120/L123/FAQ list Dec 5-6 events as upcoming; `modernism-week-palm-springs` L29/L31/L95 fall dates passed; `terra-luz-the-reveal` L124/L166 future tense on May opening and Phase 2; 11 "As of 2026" lines in `palm-springs-poolside-bars-resort-dining` go stale Jan 1.
+
+### Daily SEO Sprint, 2026-12-21
+
+**GSC (90d, 09-21 to 12-19):** 1,175 clicks (prior 558), 124,462 impressions (prior 70,816), 0.9% CTR, avg position 9.8. Mobile 761 clicks at 1.0%, desktop 381 at 0.8%. Same leaks as 12-20 (`where-to-stay-coachella` 11,882 imps at 0.5%, `palm-springs-vs-indio` 11,505 at 0.4%, `palm-springs-bars` 7,305 at 0.5%, `bnp-paribas-indian-wells-where-to-stay` 4,269 at 0.1%). The 12-14 rewrites are a week old, so no new title rewrites yet; re-check 12-28. Alert emails: 0 from sc-noreply in the last 4 days.
+
+**GA4 (12-14 to 12-21):** 285 active users (+10), 337 sessions (+5), 60s avg session (-37s). Direct 179, Organic Search 115, Email 28, AI Assistant 5, Organic Social 2. No page at 50+ views and >60% bounce (homepage 57.6% on 79). `lax-to-palm-springs` 18 views at 88.9% bounce and 6s is worth a look if it holds. Property pages: Terra Luz 26 / Cozy Cactus 23 / Sundune 15.
+
+**Pinterest (API, 30d):** 882 impressions, 5 saves, 38 pin clicks, 3 outbound. Organic boards carry it (`Cozy cactus instagram` 409, `Interior Design` 330); the two main property boards got 33 and 13. About 3.5% of the 25K ceiling, links stay on Airbnb.
+
+**Technical:** 0 broken internal links (132 pages, 4,349 targets), 0 orphans, 0 weakly linked (the 3 from 12-20 are fixed). Alt text: 0 HIGH, 0 MEDIUM, 3 LOW (missing lazy on top-of-post images).
+
+**Completed:** stale-post fixes queued 12-20: `palm-springs-christmas-events` parade and tamale FAQs (body + JSON-LD) now past tense with a 2027 pointer; `modernism-week-palm-springs` fall edition marked past, ticket and schedule lines updated; `terra-luz-the-reveal` "opens May 21" lines now past tense. Still queued: 11 "As of 2026" lines in `palm-springs-poolside-bars-resort-dining`, fix after Jan 1.
+
+**Copy audit:** 0 em dashes, 0 banned phrases or banned copy words, no wrong fee percentages, Polo Club/Sundune/pet hits are all question headings or correct wording.
+
+**Skipped:** Rachel (no posts since the 12-20 pair), PSL (new 12-21 shopping-gifts and Desert Hot Springs food pieces; gifts is too late for 2026, DHS food is a possible update to `desert-hot-springs-day-trip`, queued), hero audit (inside 30 days), StayFi (MCP not authenticated).

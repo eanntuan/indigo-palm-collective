@@ -121,7 +121,7 @@ layout: blog-post.njk
 
 <p>One thing that didn't make it: the canopy drape setup. We'd ordered rods for a king canopy effect, but they sat too close to the bed frame to work structurally. We pulled them before the shoot. Sometimes a thing looks right in the mood board and doesn't work in three dimensions. This was one of those times.</p>
 
-<p>Looking to book this room for yourself? <a href="/terra-luz/">Terra Luz</a> opens May 21, 2026.</p>
+<p>Looking to book this room for yourself? <a href="/terra-luz/">Terra Luz</a> has been taking guests since May 21, 2026.</p>
 
 <h2>The Wallpaper Bedroom</h2>
 
@@ -163,7 +163,7 @@ layout: blog-post.njk
 
 <h2>What's Next</h2>
 
-<p>Terra Luz opens to guests May 21, 2026. Phase 2 in Summer 2026 covers exterior paint. Phase 3 in 2027 is the pass-through window from the kitchen to the patio, which will make the indoor-outdoor flow something worth writing about again.</p>
+<p>Terra Luz opened to guests May 21, 2026. Exterior paint is the next phase, and after that, in 2027, comes the pass-through window from the kitchen to the patio, which will make the indoor-outdoor flow something worth writing about again.</p>
 
 <p>For now, the house is done. Not "done for now" done. Finished, which felt like it would never happen and then happened all at once in the two weeks before the photo shoot.</p>
 

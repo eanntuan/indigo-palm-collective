@@ -117,10 +117,10 @@ layout: blog-post.njk
 <h2>Frequently Asked Questions</h2>
 
 <h3>When is the Palm Springs Festival of Lights Parade in 2026?</h3>
-<p>Saturday, December 5, 2026, starting at 5:45 PM on Palm Canyon Drive in downtown Palm Springs. It's free, and the city's holiday tree lighting happens the night before, on Friday, December 4.</p>
+<p>The 2026 parade ran Saturday, December 5, starting at 5:45 PM on Palm Canyon Drive in downtown Palm Springs, free, with the city tree lighting the night before. It lands on the first Saturday of December every year, so plan on early December 2027 and check the city's events page in the fall for the confirmed date.</p>
 
 <h3>When is the Indio Tamale Festival in 2026?</h3>
-<p>The 34th festival runs Saturday and Sunday, December 5 and 6, 2026, in downtown Indio. The City of Indio lists admission as free, and published hours vary by source, so check the festival's own site the week of.</p>
+<p>The 34th festival ran Saturday and Sunday, December 5 and 6, 2026, in downtown Indio with free admission. It usually takes the first weekend of December, so watch the festival's own site in the fall for the 2027 dates and hours.</p>
 
 <h3>Does it snow in Palm Springs at Christmas?</h3>
 <p>Not on the valley floor, where December highs average about 69°F. There is usually snow at the top of the Palm Springs Aerial Tramway, which sits at 8,516 feet and runs 30 to 40 degrees cooler than the desert.</p>
@@ -151,8 +151,8 @@ layout: blog-post.njk
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "When is the Palm Springs Festival of Lights Parade in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Saturday, December 5, 2026, starting at 5:45 PM on Palm Canyon Drive in downtown Palm Springs. It is free, and the city's holiday tree lighting happens the night before, on Friday, December 4."}},
-    {"@type": "Question", "name": "When is the Indio Tamale Festival in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "The 34th festival runs Saturday and Sunday, December 5 and 6, 2026, in downtown Indio. The City of Indio lists admission as free, and published hours vary by source, so check the festival's own site the week of."}},
+    {"@type": "Question", "name": "When is the Palm Springs Festival of Lights Parade in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "The 2026 parade ran Saturday, December 5, starting at 5:45 PM on Palm Canyon Drive in downtown Palm Springs, free, with the city tree lighting the night before. It lands on the first Saturday of December every year, so plan on early December 2027 and check the city's events page in the fall for the confirmed date."}},
+    {"@type": "Question", "name": "When is the Indio Tamale Festival in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "The 34th festival ran Saturday and Sunday, December 5 and 6, 2026, in downtown Indio with free admission. It usually takes the first weekend of December, so watch the festival's own site in the fall for the 2027 dates and hours."}},
     {"@type": "Question", "name": "Does it snow in Palm Springs at Christmas?", "acceptedAnswer": {"@type": "Answer", "text": "Not on the valley floor, where December highs average about 69°F. There is usually snow at the top of the Palm Springs Aerial Tramway, which sits at 8,516 feet and runs 30 to 40 degrees cooler than the desert."}},
     {"@type": "Question", "name": "Where can I see Christmas lights in the Coachella Valley?", "acceptedAnswer": {"@type": "Answer", "text": "The three best-known options are Magic of Lights, a drive-through show at the Empire Polo Club in Indio, WildLights at The Living Desert in Palm Desert, and Candy Cane Lane, a free residential street in Cathedral City. Magic of Lights runs November 20 to January 2, WildLights runs select nights November 24 to December 30, and Candy Cane Lane is free every night once it gets dark."}},
     {"@type": "Question", "name": "Is it warm enough to use the pool at Christmas?", "acceptedAnswer": {"@type": "Answer", "text": "Highs around 69°F make a heated pool pleasant at midday, but nights drop to about 43°F, so plan on heat or a hot tub. Terra Luz offers pool heating for $75 a night with a 2-night minimum and includes spa heating, and The Cozy Cactus has a private hot tub."}}
