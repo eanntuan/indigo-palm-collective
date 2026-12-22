@@ -4087,3 +4087,17 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **Copy audit:** 0 em dashes, 0 banned phrases or banned copy words, no wrong fee percentages, Polo Club/Sundune/pet hits are all question headings or correct wording.
 
 **Skipped:** Rachel (no posts since the 12-20 pair), PSL (new 12-21 shopping-gifts and Desert Hot Springs food pieces; gifts is too late for 2026, DHS food is a possible update to `desert-hot-springs-day-trip`, queued), hero audit (inside 30 days), StayFi (MCP not authenticated).
+
+### Babysit-SEO Check-in, 2026-12-22
+
+**GSC / GA4:** not pulled. Google token expired (`invalid_grant`) for both scripts. Needs Eann to run `reauth_google.py` in her own terminal, then re-run both reports.
+
+**Pinterest (API, 30d):** 878 impressions, 5 saves, 38 pin clicks, 3 outbound (887 on 12-20). About 3.5% of the 25K ceiling, links stay on Airbnb.
+
+**Technical:** 0 broken internal links (132 pages, 4,349 targets), 0 HIGH/MEDIUM alt text, 3 LOW missing `loading="lazy"` (`casa-moto-pet-friendly-desert`, `best-vacation-rentals-pool-coachella-valley`, `coachella-valley-weekend-getaway`). The 2 "orphans" (`best-restaurants-near-coachella`, `things-to-do-palm-springs`) are 200-byte redirect stubs that a stray sitemap edit had listed; the sitemap is back to HEAD, so they are not real orphans.
+
+**Site scout:** no new findings. HSTS, CSP, nosniff still missing (Cloudflare call, Eann's). `/package.json` is publicly served (MEDIUM, unchanged). `npm audit --omit=dev`: 3 high, 4 moderate (axios, form-data, follow-redirects, moment, qs, uuid), none new to the site since 12-18.
+
+**StayFi:** MCP needs re-auth (`/mcp`), so offline APs, sign-ins and repeat-guest numbers are pending.
+
+**Guest guide links (not SEO):** the bare `/terra-luz/welcome-guide` URL in the Airbnb welcome message 404s by design (Worker gate). StayFi emails for Cozy Cactus and Terra Luz were also 404ing and were repointed to `/go/welcome-*` on branch `fix/stayfi-welcome-guide-links`.
