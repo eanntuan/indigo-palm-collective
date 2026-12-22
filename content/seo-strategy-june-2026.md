@@ -4090,7 +4090,9 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 
 ### Babysit-SEO Check-in, 2026-12-22
 
-**GSC / GA4:** not pulled. Google token expired (`invalid_grant`) for both scripts. Needs Eann to run `reauth_google.py` in her own terminal, then re-run both reports.
+**GSC (90d, 09-22 to 12-20):** 1,176 clicks (prior 566), 124,943 impressions (prior 71,264), 0.9% CTR, avg position 9.8. Mobile 759 clicks at 1.0%, desktop 384 at 0.8%. Same CTR leaks as 12-20: `where-to-stay-coachella` 11,894 imps at 0.5%, `palm-springs-vs-indio` 11,498 at 0.4%, `palm-springs-bars` 7,263 at 0.5%.
+
+**GA4 (12-15 to 12-22):** 289 active users (+28), 345 sessions (+31), 96s avg session (+21s). Direct 178, Organic Search 112, Email 8, AI Assistant 5, Organic Social 2. Flag: homepage 51 views at 69.4% bounce (over the 60% line, up from 56.9% on 12-20; watch one more week, then test above-the-fold CTA). Google token was expired and was re-authed by Eann today.
 
 **Pinterest (API, 30d):** 878 impressions, 5 saves, 38 pin clicks, 3 outbound (887 on 12-20). About 3.5% of the 25K ceiling, links stay on Airbnb.
 
