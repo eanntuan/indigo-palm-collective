@@ -3,10 +3,10 @@ title: "Palm Springs Aerial Tram: $36.95 Tickets, Worth It?"
 date: 2026-01-21
 dateModified: 2026-11-14
 metaDescription: "Yes, it's worth it, with caveats. Adult tickets are $36.95, the top sits at 8,516 feet, and timed tickets skip the line. Best time to go inside."
-ogImage: /blog/images/ps-aerial-tram-sunrise.webp
-heroImage: /blog/images/ps-aerial-tram-sunrise.webp
-heroPosition: "center 70%"
-heroAlt: "Palm Springs Aerial Tram gondola climbing above the clouds at sunrise on Mount San Jacinto"
+ogImage: /blog/images/ps-aerial-tram-car.webp
+heroImage: /blog/images/ps-aerial-tram-car.webp
+heroPosition: "center 55%"
+heroAlt: "Palm Springs Aerial Tram car climbing the rocky cliffs of Mount San Jacinto above the desert floor"
 keywords:
   - Palm Springs Aerial Tram
   - Palm Springs Aerial Tramway tickets
