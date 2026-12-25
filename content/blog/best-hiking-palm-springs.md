@@ -287,7 +287,7 @@ relatedPosts:
 
 <p>Plan 6 to 8 hours total including tram time. Free wilderness permits are required and available from the ranger station at Mountain Station. Take one of the first trams up and be back at Mountain Station at least an hour before the last tram down. Weather changes fast above 9,000 feet, particularly in spring. Snow is possible on the summit into May. This is a legitimate backcountry day. Don't do it in trail runners without checking conditions first. <a href="https://www.alltrails.com/trail/us/california/san-jacinto-peak-from-the-tramway" target="_blank" rel="noopener">San Jacinto Peak on AllTrails</a>.</p>
 
-<img src="/blog/images/ps-aerial-tram-sunrise.webp" alt="Sunrise view from the Palm Springs Aerial Tramway area with alpine light on granite peaks above the desert" width="1400" height="933" loading="lazy">
+<img src="/blog/images/ps-aerial-tram-car.webp" alt="Palm Springs Aerial Tram car climbing past granite cliffs and pines toward Mountain Station, the start of the San Jacinto Peak hike" width="1280" height="853" loading="lazy">
 <p class="image-caption">Early tram means early summit. The first clear morning after a rainstorm is the one worth waiting for.</p>
 
 <h2>9. East Indio Hills Badlands (Moderate)</h2>
