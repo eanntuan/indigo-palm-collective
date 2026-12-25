@@ -37,8 +37,10 @@ HOMES = {
 def build(k, h):
     u = utm(h['slug'])
     cards = ''.join(
-        f'<tr><td style="padding: 14px 0; border-bottom: 1px solid #EDE8E0;"><p style="margin: 0 0 4px; font-family: {SERIF}; font-size: 19px; line-height: 1.3; color: {INK};">'
-        f'{a(f"{S}/blog/{s}/{u}", t)}</p><p style="margin: 0; font-family: {SANS}; font-size: 14px; line-height: 1.6; color: {GREY};">{d}</p></td></tr>'
+        f'<tr><td style="padding: 0 0 26px;"><a href="{S}/blog/{s}/{u}" style="text-decoration: none;"><img src="{img("guide-pick-" + s + ".jpg")}" alt="{t}" width="508" '
+        f'style="display: block; width: 100%; max-width: 508px; height: auto; border-radius: 16px;"></a>'
+        f'<p style="margin: 12px 0 4px; font-family: {SERIF}; font-size: 21px; line-height: 1.3; color: {INK};">{a(f"{S}/blog/{s}/{u}", t)}</p>'
+        f'<p style="margin: 0; font-family: {SANS}; font-size: 14px; line-height: 1.6; color: {GREY};">{d}</p></td></tr>'
         for t, d, s in h['picks'])
     cta = (f'<a href="{S}/{h["page"]}/{u}" style="display: inline-block; padding: 14px 40px; background-color: {TERRA}; color: #ffffff; text-decoration: none; border-radius: 999px; '
            f'font-family: {SANS}; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;">See {h["name"]} dates &rarr;</a>')
@@ -56,7 +58,7 @@ def build(k, h):
 <h1 class="big" style="margin: 0; font-family: {SERIF}; font-size: 30px; font-weight: 400; line-height: 1.2; color: {INK};"><singleline label="Headline">{h["head"]}</singleline></h1></td></tr>
 <tr><td class="pad" style="padding: 0 36px;"><img src="{img("guide-" + k + ".jpg")}" alt="{h["alt"]}" width="508" style="display: block; width: 100%; max-width: 508px; height: auto; border-radius: 20px;"></td></tr>
 <tr><td class="pad" style="padding: 28px 36px 0;"><multiline label="Intro">{p("Hi [firstname,fallback=],", 10)}{p(h["intro"], 0)}</multiline></td></tr>
-<tr><td class="pad" style="padding: 18px 36px 0;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top: 2px solid {INK};">{cards}</table></td></tr>
+<tr><td class="pad" style="padding: 26px 36px 0;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">{cards}</table></td></tr>
 <tr><td align="center" class="pad" style="padding: 28px 36px 0;"><multiline label="Closing">{p("Whenever you are ready to come back, the calendar is open.", 18)}</multiline>{cta}</td></tr>
 <tr><td class="pad" style="padding: 32px 36px 36px; text-align: center;"><img src="{S}/images/eann-portrait.webp" alt="Eann, host at Indigo Palm Collective" width="72" height="72" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: center 12%; display: block; margin: 0 auto 14px;">
 <p style="margin: 0 0 4px; font-family: {SANS}; font-size: 15px; line-height: 1.7; color: {GREY};">See you in the desert.</p><p style="margin: 0; font-family: {SERIF}; font-size: 18px; color: {INK};">Eann</p></td></tr>
