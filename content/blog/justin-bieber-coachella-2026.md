@@ -76,7 +76,7 @@ layout: blog-post.njk
 
 <h2>5. Start Planning for 2027 Now.</h2>
 
-<p>Coachella 2026 is done. If you missed it, here's the thing most people don't know: Coachella 2027 tickets drop May 1. That's eight days from now. They sell out fast, and so do the good rentals within 10 minutes of the grounds.</p>
+<p>Coachella 2026 is done, and Coachella 2027 tickets went on sale last spring, so check coachella.com for what's left before you plan around a pass. The good rentals within 10 minutes of the grounds go just as fast.</p>
 
 <img src="/blog/images/cozy-cactus-backyard-putting-green.webp" alt="Backyard and hot tub at Cozy Cactus vacation rental in Indio CA, walking distance to Coachella" width="1400" height="933" loading="lazy">
 

@@ -4103,3 +4103,23 @@ Removed "honest" filler from 6 posts (meta descriptions kept at 140-155 chars) a
 **StayFi:** MCP needs re-auth (`/mcp`), so offline APs, sign-ins and repeat-guest numbers are pending.
 
 **Guest guide links (not SEO):** the bare `/terra-luz/welcome-guide` URL in the Airbnb welcome message 404s by design (Worker gate). StayFi emails for Cozy Cactus and Terra Luz were also 404ing and were repointed to `/go/welcome-*` on branch `fix/stayfi-welcome-guide-links`.
+
+### Daily SEO Sprint, 2026-12-25
+
+**GSC (90d, 09-25 to 12-23):** 1,182 clicks (prior 585), 126,991 impressions (prior 72,333), 0.9% CTR, avg position 9.9. Mobile 754 clicks at 1.0%, desktop 392 at 0.8%. 7d (12-17 to 12-23): 65 clicks (+1), 9,323 impressions (-536). Same leaks: `where-to-stay-coachella` 11,953 imps at 0.4%, `palm-springs-vs-indio` 11,352 at 0.4%, `palm-springs-bars` 7,161 at 0.4%, `bnp-paribas-indian-wells-where-to-stay` 5,112 at 0.1%. The 12-14 rewrites get their re-check 12-28. No weak pages. Alert emails: 0 from sc-noreply since 12-08.
+
+**GA4 (12-18 to 12-25):** 295 active users (+45), 346 sessions (+26), 78s avg session (-33s). Direct 156, Organic Search 131, Unassigned 14, Email 10, AI Assistant 8. Homepage 56 views at 63.6% bounce, second week over 60% (69.4% on 12-22): above-the-fold CTA test is now due. Property pages: Terra Luz 21 / Cozy Cactus 15 / Sundune 4. Singapore is the top city (46 users), likely bot traffic. **Newsletter `jan-open-dates`:** 16 sessions, 4 users, 7 engaged, top landing `/blog/indian-canyons-palm-springs/` (8), 1 `book_now_click`.
+
+**Pinterest (API, 30d):** 899 impressions, 5 saves, 38 pin clicks, 4 outbound. About 3.6% of the 25K ceiling, so links stay on Airbnb. Organic boards still carry it (`Cozy cactus instagram` 467, `Interior Design` 283).
+
+**Technical:** 0 broken internal links (132 pages, 4,344 targets), 0 orphans, 8 weakly linked. Alt text 0 HIGH/MEDIUM, 3 LOW. image-qa: same 15 HIGH as 12-21 (8 heroes under 1200px, 7 body images over 600KB), none new. Hero re-check of posts since 12-06: all landscape with alt, 4 under 1600px (`bnp-paribas-open-restaurants`, `best-breakfast-palm-desert-indio`, and `cities-of-the-coachella-valley` and `coachella-valley-weekend-getaway`, which share `coachella-valley-map.webp`).
+
+**Completed:**
+- `things-to-do-palm-desert` (pos 18.6, 3,017 imps): keyword-first title, new meta, Acrisure Arena/Firebirds and Santa Rosa Mountains hiking sections, Living Desert prices and hours corrected, El Paseo Art Walk corrected from "every Thursday" to first Friday, Nov-Apr (PSL Palm Desert piece used as topic only).
+- audit-website: 27 CRITICAL fixed, mostly stale dates: `palm-springs-christmas-events` body (Dec 4-6 events), `modernism-week-palm-springs` fall edition and ticket lines, `stagecoach-2027-where-to-stay` booking-window lines, `justin-bieber-coachella-2026` "eight days from now", `bnp-paribas-open-palm-springs` booking window. 1 HIGH stacking fix in `bnp-paribas-open-palm-springs`. 0 em dashes, 0 banned phrases.
+
+**Queued:** a Rancho Mirage things-to-do post (no city coverage yet); PSL updates for Coachella eats, wild places/tours, and transit; the Jan 1 stale lines (`palm-springs-poolside-bars-resort-dining` "As of 2026" x11, `best-golf-courses-palm-springs-indio:62`, `coachella-2027-where-to-stay:110/171`); audit MEDIUMs (Modernism Week pass-bundle contradiction, Sundune "mid-century" claim, link text sending festival readers to the Palm Springs restaurant guide).
+
+**Striking distance:** "bars near me" 571 imps pos 8.1, "best public golf courses in palm springs" 533 pos 8.4, "best golf courses in palm springs" 432 pos 10.6, "coachella hotels in california" 400 pos 15.9 (`where-to-stay-coachella`, 3,532 imps across 61 queries for 1 click).
+
+**Site scout:** unchanged (HSTS HIGH, CSP/nosniff MEDIUM, `/package.json` exposed). npm audit not run, since Node is not installed on this machine. **Rachel:** no new posts since 12-20. **StayFi:** tool permission denied in the headless session, so no numbers. **Cron health:** 6 of 6 runs missed 12-22 to 12-24 (gateway 502 timeouts on 12-23/24, Google `invalid_grant` on 12-22, since fixed).

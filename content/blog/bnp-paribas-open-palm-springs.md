@@ -81,7 +81,7 @@ relatedPosts:
 
 <h2>What to Do Besides Tennis</h2>
 
-<p>This is where Palm Springs earns the trip for first-timers. Indian Wells itself is a small city without much to do outside the venue. Palm Springs has layers. For where to eat on match days, see our <a href="/blog/bnp-paribas-open-restaurants/">BNP Paribas Open restaurant guide</a>.</p>
+<p>This is where Palm Springs earns the trip for first-timers, since Indian Wells itself is a small city without much to do outside the venue. For where to eat on match days, see our <a href="/blog/bnp-paribas-open-restaurants/">BNP Paribas Open restaurant guide</a>.</p>
 
 <p><strong>Indian Canyons.</strong> The Andreas, Murray, and Palm canyons are 10 minutes from downtown Palm Springs and contain one of the largest native California fan palm oases in the world. The Palm Canyon trail is an easy 3-mile round trip that gets you into the canyon and away from the tournament crowd without any serious elevation. Go early, before the day heats up.</p>
 
@@ -117,7 +117,7 @@ relatedPosts:
 
 <h2>Practical Notes</h2>
 
-<p><strong>Book accommodation before November.</strong> BNP Paribas week fills the valley's top rentals by November or December of the preceding year. For March 2027, the right window is fall 2026. The Sundune takes direct bookings at <a href="https://indigopalm.co/the-sundune/" target="_blank" rel="noopener noreferrer">indigopalm.co/the-sundune/</a>.</p>
+<p><strong>Book accommodation before November.</strong> BNP Paribas week fills the valley's top rentals by November or December of the preceding year. For March 2027 that window is closing, so book now if you haven't. The Sundune takes direct bookings at <a href="https://indigopalm.co/the-sundune/" target="_blank" rel="noopener noreferrer">indigopalm.co/the-sundune/</a>.</p>
 
 <p><strong>Dog-friendly, with prior approval.</strong> The Sundune takes one dog at $150 per stay, so email indigopalmco@gmail.com before you book. With match days running 10am to 10pm, a condo with a balcony and the shared pool is easier on a dog than a hotel room would be.</p>
 

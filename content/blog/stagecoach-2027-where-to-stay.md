@@ -39,7 +39,7 @@ faqItems:
   - q: "Are there dog-friendly vacation rentals near Stagecoach 2027?"
     a: "Terra Luz in the Indian Palms neighborhood is dog-friendly with prior approval, has a private saltwater pool, and is walking distance from the Empire Polo Club. It's one of the few fenced-yard options that close to the grounds, which matters when your dogs stay home during festival sessions. Details at https://indigopalm.co/blog/stagecoach-2027-where-to-stay/"
   - q: "How far in advance should I book a rental for Stagecoach 2027?"
-    a: "Fall 2026 is the right time to start looking. Stagecoach doesn't generate the same booking frenzy as Coachella, but the private-pool properties in Indian Palms within walking distance of the grounds have limited inventory, and by early spring 2027 the good ones at reasonable rates are largely gone. Full timing guidance at https://indigopalm.co/blog/stagecoach-2027-where-to-stay/"
+    a: "Book now if you haven't, since fall 2026 was the ideal window. Stagecoach doesn't generate the same booking frenzy as Coachella, but the private-pool properties in Indian Palms within walking distance of the grounds have limited inventory, and by early spring 2027 the good ones at reasonable rates are largely gone. Full timing guidance at https://indigopalm.co/blog/stagecoach-2027-where-to-stay/"
 ---
 
 <p><a href="https://www.stagecoachfestival.com/" target="_blank" rel="noopener noreferrer"><strong>Stagecoach</strong></a> runs the last weekend of April at the <a href="https://empirepolo.com/" target="_blank" rel="noopener noreferrer"><strong>Empire Polo Club</strong></a> in Indio, California. Same grounds as Coachella, different crowd, three days of country music, and one of the more interesting accommodation puzzles in live events because your options range from literal dirt camping to houses with private pools within walking distance of the stage.</p>
@@ -97,7 +97,7 @@ faqItems:
 
 <p>Three bedrooms, two bathrooms, sleeps 8, built around a private saltwater pool with a sun shelf, a covered pergola, and a terracotta patio. Dawn Asher did the Latin-Cuban design, the yard is fully fenced, and the kitchen has a Ninja slushie maker that earns its counter space in late April.</p>
 
-<p>Best for: groups who want the private pool as the centerpiece of the festival weekend. Terra Luz launches in May 2026, so Stagecoach 2027 is its first full festival season.</p>
+<p>Best for: groups who want the private pool as the centerpiece of the festival weekend. Terra Luz opened in May 2026, so Stagecoach 2027 is its first full festival season.</p>
 
 <p>Dogs welcome (2 max, $150 per pet per stay).</p>
 
@@ -106,7 +106,7 @@ faqItems:
 
 <h2>When to Book</h2>
 
-<p>Stagecoach doesn't generate the same booking frenzy as Coachella, but the best Indio vacation rentals for festival weekend still go quickly. If you're planning for 2027, start looking in fall 2026. The properties within 10 minutes of the grounds at a reasonable price-per-bedroom have limited inventory.</p>
+<p>Stagecoach doesn't generate the same booking frenzy as Coachella, but the best Indio vacation rentals for festival weekend still go quickly. If you're planning for 2027 and haven't booked, the fall window has passed, so look now. The properties within 10 minutes of the grounds at a reasonable price-per-bedroom have limited inventory.</p>
 
 <p>If you're reading this late and both Indio properties are booked, check Indian Palms Country Club more broadly, then La Quinta, then Palm Desert. Avoid anything more than 20 minutes from Indio if you want to use your home base during the day. Once the house is booked, our <a href="/blog/stagecoach-2027-weekend-stay-planner/">Stagecoach 2027 weekend stay planner</a> walks through Thursday arrival, bag rules and pacing the three days.</p>
 
@@ -164,7 +164,7 @@ faqItems:
 <p>If you want full immersion and don't mind sleeping in the desert in late April heat, yes. Car camping puts you on the grounds with no commute and a specific kind of communal energy. If you've done festival camping before and liked it, Stagecoach camping is a good version of that experience.</p>
 
 <h3>How early should I book a Stagecoach rental?</h3>
-<p>Stagecoach doesn't book out as aggressively as Coachella, but the best Indio vacation rentals near the grounds go quickly once the lineup drops. Fall 2026 is the right window to start looking for 2027. By early spring, the private-pool properties in Indian Palms have limited availability at reasonable rates.</p>
+<p>Stagecoach doesn't book out as aggressively as Coachella, but the best Indio vacation rentals near the grounds go quickly once the lineup drops. Fall 2026 was the ideal window for 2027, so book now if you're still looking, because by early spring the private-pool properties in Indian Palms have limited availability at reasonable rates.</p>
 
 <h3>Is it better to stay in Indio or Palm Springs for Stagecoach?</h3>
 <p>Indio. The Empire Polo Club is in Indio, which means an Indian Palms rental puts you within walking distance of the grounds. Palm Springs is 25-30 miles west and 35-60 minutes by car in festival traffic. The commute is slightly better at Stagecoach than Coachella, but it compounds over three days into hours you could have spent at the pool or at the grounds.</p>
@@ -212,4 +212,4 @@ Terra Luz in the Indian Palms neighborhood is dog-friendly with prior approval, 
 
 #### How far in advance should I book a rental for Stagecoach 2027?
 
-Fall 2026 is the right time to start looking. Stagecoach doesn't generate the same booking frenzy as Coachella, but the private-pool properties in Indian Palms within walking distance of the grounds have limited inventory, and by early spring 2027 the good ones at reasonable rates are largely gone. Full timing guidance at https://indigopalm.co/blog/stagecoach-2027-where-to-stay/
+Book now if you haven't, since fall 2026 was the ideal window. Stagecoach doesn't generate the same booking frenzy as Coachella, but the private-pool properties in Indian Palms within walking distance of the grounds have limited inventory, and by early spring 2027 the good ones at reasonable rates are largely gone. Full timing guidance at https://indigopalm.co/blog/stagecoach-2027-where-to-stay/

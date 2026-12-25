@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay for Modernism Week Palm Springs 2027"
 date: 2026-04-12
-dateModified: 2026-10-06
+dateModified: 2026-12-25
 metaDescription: "Modernism Week runs eleven days each February with 450+ events. What sells out first, how to get tickets, and where to stay minutes from the venues."
 ogImage: /blog/images/ps-blue-door-cacti.webp
 heroImage: /blog/images/ps-blue-door-cacti.webp
@@ -20,7 +20,7 @@ layout: blog-post.njk
 
 Every February, Palm Springs stops pretending to be a regular desert city and leans fully into what it is: one of the most intact collections of mid-century modern architecture in the country. Modernism Week is eleven days of home tours, double-decker bus rides, film screenings, and cocktail parties built around that fact. If you care about architecture at all, it's worth building a trip around.
 
-The next February edition runs February 11 through 21, 2027, with over 450 individual events across the eleven days. The 2026 edition ran February 12 through 22. A shorter fall edition is only days away, October 15 through 18, 2026.
+The next February edition runs February 11 through 21, 2027, with over 450 individual events across the eleven days. The 2026 edition ran February 12 through 22, and the shorter fall edition ran October 15 through 18, 2026.
 
 ## Fall 2026 Edition (Oct 15-18, now past)
 
@@ -30,9 +30,9 @@ The next February edition runs February 11 through 21, 2027, with over 450 indiv
 - **Tickets:** sold per event at modernismweek.com. The official site lists no multi-day pass, and sales are final, with no exchanges or waitlists for sold-out events.
 - **Next February:** February 11 to 21, 2027. The schedule went up October 25, 2026, and tickets have been on sale since November 1.
 
-Headline events listed for the fall run include the Premier Double Decker Architectural Bus Tour, the featured home tour at The Marquee at Twin Palms, a walking tour of the butterfly-roofed Alexander homes in Twin Palms Estates, and Charles Phoenix's *Los Angelesland*, a Kodachrome-era slideshow of LA's midcentury look. New this year is an inaugural Fall Dining Series at King's Highway, built around local restaurants housed in landmark buildings. The Modernism Art District tour is free and self-guided, with studios open 11 a.m. to 4 p.m.
+Headline events for the fall run included the Premier Double Decker Architectural Bus Tour, the featured home tour at The Marquee at Twin Palms, a walking tour of the butterfly-roofed Alexander homes in Twin Palms Estates, and Charles Phoenix's *Los Angelesland*, a Kodachrome-era slideshow of LA's midcentury look. New in 2026 was an inaugural Fall Dining Series at King's Highway, built around local restaurants housed in landmark buildings. The Modernism Art District tour is free and self-guided, with studios open 11 a.m. to 4 p.m.
 
-Fall prices (confirm on the ticket site, since they come from event listings): the double-decker bus tour is $130, the Twin Palms home tour $40, the Frey House II tour $75 ($125 with reception), and Sinatra's Rat Pack bus tour $100. Frey House II tickets also work as museum day passes for the Palm Springs Art Museum and the Architecture and Design Center during the festival. Several tours were already sold out in early October, so book now if you're going. The official site doesn't publish shuttle or parking guidance, so plan on rideshare and check each event listing.
+2026 fall prices (from event listings): the double-decker bus tour was $130, the Twin Palms home tour $40, the Frey House II tour $75 ($125 with reception), and Sinatra's Rat Pack bus tour $100. Frey House II tickets also worked as museum day passes for the Palm Springs Art Museum and the Architecture and Design Center during the festival. Several tours had sold out by early October, so expect the same when 2027 fall tickets open August 1. The official site doesn't publish shuttle or parking guidance, so plan on rideshare and check each event listing.
 
 Staying in the city makes a four-day festival easier. [The Sundune](/the-sundune/) is about ten minutes from the downtown core, and our [3-day Palm Springs itinerary](/blog/palm-springs-3-day-itinerary/) pairs well with a festival weekend.
 
@@ -56,11 +56,11 @@ Palm Springs is the right backdrop for this because the city has the density. Th
 
 **Lectures and Screenings.** Many of these are free or low-cost. The <a href="https://www.psmuseum.org/" target="_blank" rel="noopener noreferrer"><strong>Palm Springs Art Museum</strong></a> runs programming throughout the festival, and there are usually architect-led walking tours of specific neighborhoods. These don't sell out the way bus tours do, so they're good to leave open for planning closer to arrival.
 
-**Opening Night Party.** The opening event draws a crowd and typically sells out. In 2026 the theme was Modernist Motown. The 2027 lineup appears in the schedule preview on October 25, 2026. Buy early regardless.
+**Opening Night Party.** The opening event draws a crowd and typically sells out. In 2026 the theme was Modernist Motown. The 2027 lineup went up with the schedule preview on October 25, 2026. Buy early regardless.
 
 ## Tickets and When They Go On Sale
 
-Tickets for Modernism Week go live November 1 at noon Pacific Time. That's when the high-demand events disappear. The double-decker bus tours and popular home tours can sell out within hours. Set a calendar reminder.
+February tickets go live each November 1 at noon Pacific Time, and the 2027 sale opened November 1, 2026, which is when the high-demand events disappear. The double-decker bus tours and popular home tours can sell out within hours, so check what's left now rather than assuming.
 
 Tickets are available at <a href="https://modernismweek.com" target="_blank" rel="noopener noreferrer"><strong>modernismweek.com</strong></a>. There's no official discount for buying multiple events, but purchasing a pass bundle sometimes makes sense if you're planning to attend five or more ticketed events.
 
@@ -84,7 +84,7 @@ Part of what makes Modernism Week different from a typical festival is that you 
 
 ## The Fall Edition
 
-The October festival runs four days and is a smaller version of the February event. The 2026 fall edition is October 15 to 18, and the 2027 fall edition is October 14 to 17, with tickets on sale August 1, 2027 at noon Pacific and a schedule preview July 25. Fewer home tours and bus tour dates, but also smaller crowds and cooler temperatures. If you missed February or want a lower-key version, October is worth a look.
+The October festival runs four days and is a smaller version of the February event. The 2026 fall edition ran October 15 to 18, and the 2027 fall edition is October 14 to 17, with tickets on sale August 1, 2027 at noon Pacific and a schedule preview July 25. Fewer home tours and bus tour dates, but also smaller crowds and cooler temperatures. If you missed February or want a lower-key version, October is worth a look.
 
 ## Practical Notes
 
@@ -99,13 +99,13 @@ The full schedule for all 450+ events is live at <a href="https://modernismweek.
 ## Frequently Asked Questions
 
 <h3>When is Modernism Week in Palm Springs?</h3>
-<p>The main event runs eleven days in February, typically the second and third weeks of the month. The 2027 dates are February 11 through 21 (the 2026 dates were February 12 through 22). A shorter four-day fall edition runs October 15 through 18, 2026. February is the main event with the most tours, events, and ticket demand.</p>
+<p>The main event runs eleven days in February, typically the second and third weeks of the month. The 2027 dates are February 11 through 21 (the 2026 dates were February 12 through 22). A shorter four-day fall edition runs October 14 through 17, 2027. February is the main event with the most tours, events, and ticket demand.</p>
 
 <h3>How do you get tickets to Modernism Week?</h3>
-<p>Tickets go on sale November 1 at noon Pacific Time at modernismweek.com. The double-decker bus tours and popular home tours can sell out within hours of going live. Set a calendar reminder. There's no ticket resale marketplace, so if you miss the sale, your options are limited.</p>
+<p>February tickets go on sale each November 1 at noon Pacific Time at modernismweek.com, and 2027 tickets have been on sale since November 1, 2026. The double-decker bus tours and popular home tours can sell out within hours of going live. There's no ticket resale marketplace, so if you miss the sale, your options are limited.</p>
 
 <h3>What sells out first at Modernism Week?</h3>
-<p>The Premier Double Decker Bus Tour and the Twilight Bus Tour sell fastest. Popular individual home tours are close behind, especially anything with a reception included. The Opening Night Party on February 12 also sells out early. Lectures and walking tours have more availability and can often be booked closer to the event.</p>
+<p>The Premier Double Decker Bus Tour and the Twilight Bus Tour sell fastest. Popular individual home tours are close behind, especially anything with a reception included. The Opening Night Party also sells out early. Lectures and walking tours have more availability and can often be booked closer to the event.</p>
 
 <h3>Is it worth staying in Palm Springs for Modernism Week?</h3>
 <p>It's the right way to experience it. Many of the home tours are in residential neighborhoods that require driving, and the best of the festival spans multiple days. Staying in a mid-century property like [The Sundune](/the-sundune/) puts you inside the architectural era you're celebrating. The [3-day Palm Springs itinerary](/blog/palm-springs-3-day-itinerary/) is a useful planning framework for structuring your visit around festival events.</p>
@@ -134,7 +134,7 @@ For the broader Palm Springs architecture context outside of festival week, the 
       "name": "When is Modernism Week in Palm Springs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The main event runs eleven days in February, typically the second and third weeks of the month. The 2027 dates are February 11 through 21 (the 2026 dates were February 12 through 22). A shorter four-day fall edition runs October 15 through 18, 2026. February is the main event with the most tours, events, and ticket demand."
+        "text": "The main event runs eleven days in February, typically the second and third weeks of the month. The 2027 dates are February 11 through 21 (the 2026 dates were February 12 through 22). A shorter four-day fall edition runs October 14 through 17, 2027. February is the main event with the most tours, events, and ticket demand."
       }
     },
     {
@@ -142,7 +142,7 @@ For the broader Palm Springs architecture context outside of festival week, the 
       "name": "How do you get tickets to Modernism Week?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tickets go on sale November 1 at noon Pacific Time at modernismweek.com. The double-decker bus tours and popular home tours can sell out within hours of going live. Set a calendar reminder. There's no ticket resale marketplace, so if you miss the sale, your options are limited."
+        "text": "February tickets go on sale each November 1 at noon Pacific Time at modernismweek.com, and 2027 tickets have been on sale since November 1, 2026. The double-decker bus tours and popular home tours can sell out within hours of going live. There's no ticket resale marketplace, so if you miss the sale, your options are limited."
       }
     },
     {

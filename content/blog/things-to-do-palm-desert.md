@@ -1,7 +1,8 @@
 ---
-title: "6 Best Things to Do in Palm Desert: The Real Local List"
+title: "Things to Do in Palm Desert, CA: 8 Local Favorites"
 date: 2026-03-19
-metaDescription: "6 best things to do in Palm Desert: Living Desert Zoo, El Paseo, McCallum Theatre, Shields Date Garden, Indian Wells tennis, and where to eat."
+dateModified: 2026-12-25
+metaDescription: "Things to do in Palm Desert from a local host: the Living Desert, El Paseo, Firebirds hockey at Acrisure Arena, monument trails, McCallum Theatre and food."
 ogImage: /blog/images/palm-desert-el-paseo.webp
 heroImage: /blog/images/palm-desert-el-paseo.webp
 heroAlt: "El Paseo outdoor shopping district in Palm Desert California"
@@ -16,9 +17,11 @@ keywords:
   - Palm Desert day trip
   - Coachella Valley things to do
   - Indian Wells activities
+  - Acrisure Arena Palm Desert
+  - Coachella Valley Firebirds
 articleSection: "Local Guide"
 property: all
-readTime: "6 min read"
+readTime: "8 min read"
 excerpt: "Palm Desert sits halfway between Palm Springs and Indio. El Paseo, the Living Desert, McCallum Theatre, and some of the best restaurants in the valley. Here's what's worth your time."
 layout: blog-post.njk
 ---
@@ -33,7 +36,7 @@ layout: blog-post.njk
 
 <p>This is the one thing in Palm Desert that's hard to replicate anywhere else in the valley. <a href="https://www.livingdesert.org/" target="_blank" rel="noopener noreferrer"><strong>The Living Desert Zoo and Gardens</strong></a> is a 1,200-acre zoo and botanical garden focused entirely on desert ecosystems. You'll see African and North American desert animals: cheetahs, meerkats, mountain lions, a giraffe feeding station, desert tortoises, and a walk-through African village area. The botanical sections cover cacti and succulents from around the world.</p>
 
-<p>The scale is intimate enough to do in half a day without feeling rushed. Tickets run about $32 for adults, $22 for children. Worth it, especially in cooler months. In summer, get there when it opens (8am) and leave by noon before the heat spikes.</p>
+<p>The scale is intimate enough to do in half a day without feeling rushed. Daytime tickets are $44.95 for adults and $34.95 for kids 3 to 17, bought in advance, and parking is free. From October through May it runs 8am to 5pm. Summer hours flip to 7am to 1:30pm, which tells you everything about July here. It is closed on Christmas Day.</p>
 
 <h2>El Paseo Shopping District</h2>
 
@@ -41,7 +44,7 @@ layout: blog-post.njk
 
 <p>Look at the median while you walk. Palm Desert has required developers to build artwork into their projects since a 1986 public art ordinance, and the city keeps 18 sculptures down the middle of El Paseo that it swaps out every two years, so what you saw last visit probably isn't there now (<a href="https://www.palmspringslife.com/arts-culture/palm-desert-public-art-where-to-find-sculptures-and-murals-around-the-city/" target="_blank" rel="noopener">Palm Springs Life</a>).</p>
 
-<p>The Desert Art Walk happens on Thursdays from October through May: galleries stay open late, music plays on the street, and the whole area has more energy than usual. If your visit overlaps with a Thursday, it's worth timing dinner around it.</p>
+<p>The El Paseo Art Walk runs the first Friday of each month from November through April, 4 to 7pm, with galleries hosting receptions and artists working in the open. A vintage car cruise kicks it off in the afternoon. If your trip lands on a first Friday, book dinner on El Paseo afterward and make a night of it.</p>
 
 <img src="/blog/images/ps-mcm-neighborhood.webp" alt="Mid-century modern neighborhood street in the Coachella Valley with palm trees and mountain backdrop" width="1400" height="933" loading="lazy">
 
@@ -62,6 +65,18 @@ layout: blog-post.njk
 <h2>Golf</h2>
 
 <p>Palm Desert has over a dozen courses and is part of the broader Coachella Valley golf scene with more than 100 courses total. The Desert Willow Golf Resort is the city's own municipal course, a public option with two well-designed 18-hole layouts. Indian Wells Country Club and Big Horn Golf Club are private but relevant if you have member access. Greens fees at public courses run $50 to $150 depending on season and time of day. The newest thing on the Desert Willow property is a surf lagoon, covered in our <a href="/blog/dsrt-surf-palm-desert/">DSRT Surf Palm Desert guide</a>.</p>
+
+<h2>Pro Hockey (and Now Basketball) at Acrisure Arena</h2>
+
+<p>This is the newest reason to put Palm Desert on the itinerary, and the one most visitors still don't know about. <a href="https://acrisurearena.com/" target="_blank" rel="noopener noreferrer"><strong>Acrisure Arena</strong></a> opened in December 2022 off I-10 between Cook and Washington, technically in unincorporated Thousand Palms but with a Palm Desert mailing address. It's home to the <a href="https://www.cvfirebirds.com/" target="_blank" rel="noopener noreferrer">Coachella Valley Firebirds</a>, the AHL affiliate of the Seattle Kraken, who play 36 home games a season. Watching minor league hockey in a city where it's 75 degrees outside in January is a very specific kind of fun.</p>
+
+<p>Starting this season, the arena also hosts the <a href="https://coachellavalley.gleague.nba.com/" target="_blank" rel="noopener noreferrer">Coachella Valley Lakers</a>, the Lakers' G League team, which moved from the South Bay and opened its first season here in November 2026. Add the concert calendar and there's usually something on most weekends from fall through spring. From Indian Palms it's about a 20-minute drive west on the 10.</p>
+
+<h2>Hiking the Santa Rosa Mountains</h2>
+
+<p>Palm Desert backs right up against the <a href="https://www.blm.gov/programs/national-conservation-lands/california/santa-rosa-and-san-jacinto-mountains-national-monument" target="_blank" rel="noopener noreferrer">Santa Rosa and San Jacinto Mountains National Monument</a>, about 280,000 acres run jointly by the BLM and the Forest Service. Start at the visitor center on Highway 74, four miles up from Highway 111. Per the BLM, it's open Friday through Sunday, 8:30am to 4pm, with restrooms, water, and air conditioning, which matters more than it sounds. The Randall Henderson Trail loops out of its south lot for about 2.5 miles and is the easiest way to get into the hills without committing your whole day. Fitter hikers can take the Art Smith Trail, which starts just past the center and climbs over 1,400 feet.</p>
+
+<p>The locals' workout is the Bump and Grind, a roughly 3-mile loop with around 750 feet of climbing that starts off Painter's Path behind the shopping center. No shade, no dogs, and the upper section closes February 1 through April 30 to protect bighorn sheep (<a href="https://www.trailspotting.com/2026/01/bump-grind-trail-palm-desert-ca.html" target="_blank" rel="noopener noreferrer">Trailspotting</a>). Go at sunrise. Our <a href="/blog/best-hiking-palm-springs/">Coachella Valley hiking guide</a> covers more trails across the valley.</p>
 
 <h2>Where to Eat</h2>
 
@@ -88,7 +103,7 @@ layout: blog-post.njk
 <p>The Living Desert Zoo and Gardens. It's the one attraction in Palm Desert with no equivalent elsewhere in the valley: 1,200 acres of desert zoo and botanical garden, with African and North American desert animals in an intimate format. Half a day is enough, and it earns the admission price in cooler months.</p>
 
 <h3>Is El Paseo in Palm Desert worth visiting?</h3>
-<p>Yes, particularly if your visit overlaps with a Thursday from October through May. The Desert Art Walk keeps galleries open late and puts music on the street, which makes El Paseo lively rather than just a shopping district. Even outside of Art Walk evenings, it's a pleasant mile-long stretch to walk with good dining options built in.</p>
+<p>Yes, especially if your visit lands on the first Friday of a month between November and April, when the El Paseo Art Walk opens galleries from 4 to 7pm and brings out artists and a vintage car cruise. Even outside of Art Walk evenings, it's a pleasant mile-long stretch to walk with good dining options built in.</p>
 
 <h3>How far is Palm Desert from Palm Springs?</h3>
 <p>About 15 miles, or 20 minutes on Highway 111. From Indio, Palm Desert is roughly 20 minutes west. Most Coachella Valley visitors end up driving this corridor at some point, and Palm Desert makes a natural midday stop between the two ends of the valley.</p>
@@ -97,13 +112,13 @@ layout: blog-post.njk
 <p>November through April is the reliable window. March brings the BNP Paribas Open at nearby Indian Wells, which fills hotels but keeps the valley energized. January and February are quieter and cooler, with the occasional cold morning offset by clear skies and uncrowded courses and trails.</p>
 
 <h3>Is Palm Desert worth a day trip from Palm Springs?</h3>
-<p>Yes, especially if your visit overlaps with a Thursday between October and May, when the El Paseo Desert Art Walk runs. The two cities are 15 miles apart, about 20 minutes by car. A half-day loop covering the Living Desert Zoo in the morning and El Paseo in the afternoon is doable.</p>
+<p>Yes, especially if your visit lands on the first Friday of a month between November and April, when the El Paseo Art Walk runs. The two cities are 15 miles apart, about 20 minutes by car. A half-day loop covering the Living Desert Zoo in the morning and El Paseo in the afternoon is doable.</p>
 
 <h3>What's the best base for covering Palm Desert, Palm Springs, and Coachella?</h3>
 <p>Indio sits 20 minutes east of Palm Desert, 35 minutes from Palm Springs, and 5 to 10 minutes from the Coachella and Stagecoach festival grounds. <a href="https://indigopalm.co/">Indigo Palm Collective</a> has two 3-bedroom homes in Indio's Indian Palms neighborhood that work well as a valley base.</p>
 
 <h3>How long do you need at the Living Desert Zoo?</h3>
-<p>Three to four hours covers the main circuit at an unhurried pace. Half a day is the typical visit. In summer months, temperatures spike past 110 by midday, so arriving at opening (8am) is the only practical strategy from June through September.</p>
+<p>Three to four hours covers the main circuit at an unhurried pace. Half a day is the typical visit. In summer months, temperatures spike past 110 by midday, which is why summer hours run 7am to 1:30pm. Arrive at opening from June through September.</p>
 
 
 <script type="application/ld+json">
@@ -124,7 +139,7 @@ layout: blog-post.njk
       "name": "Is El Paseo in Palm Desert worth visiting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, particularly if your visit overlaps with a Thursday from October through May. The Desert Art Walk keeps galleries open late and puts music on the street, making El Paseo lively. Even outside of Art Walk evenings, it's a pleasant mile-long stretch to walk with good dining options built in."
+        "text": "Yes, especially if your visit lands on the first Friday of a month between November and April, when the El Paseo Art Walk opens galleries from 4 to 7pm and brings out artists and a vintage car cruise. Even outside of Art Walk evenings, it's a pleasant mile-long stretch to walk with good dining options built in."
       }
     },
     {
@@ -148,7 +163,7 @@ layout: blog-post.njk
       "name": "Is Palm Desert worth a day trip from Palm Springs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, especially if your visit overlaps with a Thursday between October and May, when the El Paseo Desert Art Walk runs. The two cities are 15 miles apart, about 20 minutes by car. A half-day loop covering the Living Desert Zoo in the morning and El Paseo in the afternoon is doable."
+        "text": "Yes, especially if your visit lands on the first Friday of a month between November and April, when the El Paseo Art Walk runs. The two cities are 15 miles apart, about 20 minutes by car. A half-day loop covering the Living Desert Zoo in the morning and El Paseo in the afternoon is doable."
       }
     },
     {
@@ -164,7 +179,7 @@ layout: blog-post.njk
       "name": "How long do you need at the Living Desert Zoo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three to four hours covers the main circuit at an unhurried pace. Half a day is the typical visit. In summer months, temperatures spike past 110 by midday, so arriving at opening (8am) is the only practical strategy from June through September."
+        "text": "Three to four hours covers the main circuit at an unhurried pace. Half a day is the typical visit. In summer months, temperatures spike past 110 by midday, which is why summer hours run 7am to 1:30pm. Arrive at opening from June through September."
       }
     }
   ]
