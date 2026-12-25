@@ -37,10 +37,11 @@ HOMES = {
 def build(k, h):
     u = utm(h['slug'])
     cards = ''.join(
-        f'<tr><td style="padding: 0 0 26px;"><a href="{S}/blog/{s}/{u}" style="text-decoration: none;"><img src="{img("guide-pick-" + s + ".jpg")}" alt="{t}" width="508" '
-        f'style="display: block; width: 100%; max-width: 508px; height: auto; border-radius: 16px;"></a>'
-        f'<p style="margin: 12px 0 4px; font-family: {SERIF}; font-size: 21px; line-height: 1.3; color: {INK};">{a(f"{S}/blog/{s}/{u}", t)}</p>'
-        f'<p style="margin: 0; font-family: {SANS}; font-size: 14px; line-height: 1.6; color: {GREY};">{d}</p></td></tr>'
+        f'<tr><td style="padding: 0 0 18px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>'
+        f'<td width="42%" valign="middle" style="width: 42%; padding-right: 14px;"><a href="{S}/blog/{s}/{u}" style="text-decoration: none;"><img src="{img("guide-pick-" + s + ".jpg")}" alt="{t}" width="200" '
+        f'style="display: block; width: 100%; height: auto; border-radius: 12px;"></a></td>'
+        f'<td valign="middle" style="text-align: left;"><p style="margin: 0 0 4px; font-family: {SERIF}; font-size: 18px; line-height: 1.3; color: {INK};">{a(f"{S}/blog/{s}/{u}", t)}</p>'
+        f'<p style="margin: 0; font-family: {SANS}; font-size: 13px; line-height: 1.55; color: {GREY};">{d}</p></td></tr></table></td></tr>'
         for t, d, s in h['picks'])
     cta = (f'<a href="{S}/{h["page"]}/{u}" style="display: inline-block; padding: 14px 40px; background-color: {TERRA}; color: #ffffff; text-decoration: none; border-radius: 999px; '
            f'font-family: {SANS}; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;">See {h["name"]} dates &rarr;</a>')
