@@ -1,7 +1,7 @@
 import sys, os
 out = sys.argv[1]; base = sys.argv[2] if len(sys.argv) > 2 else ''
 os.makedirs(out, exist_ok=True)
-img = lambda f: (base.rstrip('/') + '/' + f) if base else f
+img = lambda f: (base.rstrip('/') + '/' + f + '?v=2') if base else f
 TERRA, INK, GREY = '#B67550', '#2C2C2C', '#555555'
 SERIF = "Georgia, 'Times New Roman', serif"
 SANS = "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
