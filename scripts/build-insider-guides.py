@@ -13,21 +13,21 @@ def p(t, mb=16): return f'<p class="body-text" style="margin: 0 0 {mb}px; font-f
 HOMES = {
  'terra-luz': dict(name='Terra Luz', page='terra-luz', slug='spring-insider-terra-luz', alt='Saltwater pool with a blue and white striped umbrella and two white lounge chairs at dusk',
    subject='Three spring day trips from Terra Luz', pre='Dates, Joshua Tree and a few Indio favorites.',
-   head='Spring in the valley, from Terra Luz',
+   head=('Spring in the valley,', 'from Terra Luz'),
    intro="Spring is my favorite stretch in the valley. The mornings are cool, the days are long, and a weekend goes a long way. Thank you again for staying at Terra Luz. Here are three of my favorite ways to spend a day when you come back.",
    picks=[('Joshua Tree Day Trip from Indio', 'Entry, tips and a full itinerary for a day in the park.', 'joshua-tree-day-trip-from-indio'),
           ('Date Farms Near Indio', "Shield's, Hadley's and more.", 'date-farms-indio-coachella-valley'),
           ('10 Indio Hidden Gems', 'Food, drinks and local spots most visitors miss.', 'indio-local-gems')]),
  'cozy-cactus': dict(name='The Cozy Cactus', page='cozy-cactus', slug='spring-insider-cozy-cactus', alt='Backyard putting green with colorful walls and a covered patio',
    subject='Three easy family days near The Cozy Cactus', pre='Kid-friendly ideas, dates and ice cream.',
-   head='Spring in the valley, from The Cozy Cactus',
+   head=('Spring in the valley,', 'from The Cozy Cactus'),
    intro="Spring is when the valley feels easiest with a family. Thank you again for staying at The Cozy Cactus. Here are three guides for the next time you come back, with the putting green and the hot tub waiting.",
    picks=[('Coachella Valley with Kids', 'Rentals, activities and tips that work for a family.', 'coachella-valley-with-kids'),
           ('Date Farms Near Indio', "Shield's, Hadley's and more.", 'date-farms-indio-coachella-valley'),
           ('Best Ice Cream in the Valley', 'Where to go when everyone needs a cold treat.', 'best-ice-cream-coachella-valley')]),
  'sundune': dict(name='The Sundune', page='the-sundune', slug='spring-insider-sundune', alt='Bedroom at The Sundune with a surfboard on the wall and a patterned rug',
    subject='Spring in Palm Springs, from The Sundune', pre='Modernism Week, Indian Canyons and the Tram.',
-   head='Spring in Palm Springs, from The Sundune',
+   head=('Spring in Palm Springs,', 'from The Sundune'),
    intro="Palm Springs is at its best from February through April. Thank you again for staying at The Sundune. Here are three guides for planning your next trip, including Modernism Week, which fills the city each February.",
    picks=[('Where to Stay for Modernism Week 2027', 'Eleven days each February, with 450+ events.', 'modernism-week-palm-springs'),
           ('Indian Canyons', 'Trails, fees and timing.', 'indian-canyons-palm-springs'),
@@ -56,7 +56,7 @@ def build(k, h):
 <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 580px; margin: 0 auto; background-color: #ffffff; border: 1px solid #EBEBEB; border-radius: 28px; overflow: hidden;">
 <tr><td class="pad" style="padding: 24px 36px; text-align: center;"><img src="{S}/images/logo-full.png" alt="Indigo Palm Collective" width="120" style="display: inline-block; width: 120px; height: auto;"></td></tr>
 <tr><td class="pad" style="padding: 8px 36px 18px; text-align: center;"><p style="margin: 0 0 12px; font-family: {SANS}; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: {TERRA};">An insider guide</p>
-<h1 class="big" style="margin: 0; font-family: {SERIF}; font-size: 30px; font-weight: 400; line-height: 1.2; color: {INK};"><singleline label="Headline">{h["head"]}</singleline></h1></td></tr>
+<h1 class="big" style="margin: 0; font-family: {SERIF}; font-size: 30px; font-weight: 400; line-height: 1.2; color: {INK};"><singleline label="Headline line 1">{h["head"][0]}</singleline><br><singleline label="Headline line 2">{h["head"][1]}</singleline></h1></td></tr>
 <tr><td class="pad" style="padding: 0 36px;"><img src="{img("guide-" + k + ".jpg")}" alt="{h["alt"]}" width="508" style="display: block; width: 100%; max-width: 508px; height: auto; border-radius: 20px;"></td></tr>
 <tr><td class="pad" style="padding: 28px 36px 0;"><multiline label="Intro">{p("Hi [firstname,fallback=],", 10)}{p(h["intro"], 0)}</multiline></td></tr>
 <tr><td class="pad" style="padding: 26px 36px 0;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">{cards}</table></td></tr>
