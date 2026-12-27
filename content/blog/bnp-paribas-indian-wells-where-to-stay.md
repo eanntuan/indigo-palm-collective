@@ -32,7 +32,7 @@ relatedPosts:
   - title: "BNP Paribas Open Palm Springs: Where to Stay in 2027"
     url: /blog/bnp-paribas-open-palm-springs/
   - title: "BNP Paribas Open: Best Restaurants Near Indian Wells"
-    url: /blog/bnp-paribas-open-restaurants/
+    url: /blog/bnp-paribas-open-[restaurants](/blog/best-restaurants-palm-springs/)/
 ---
 
 <p>The <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>BNP Paribas Open</strong></a> is one of the largest tennis events in the world outside the Grand Slams, a combined Masters 1000 and WTA 1000 tournament held every March at the <a href="https://www.iwtg.net/" target="_blank" rel="noopener noreferrer"><strong>Indian Wells Tennis Garden</strong></a>. It draws 450,000-plus attendees over two weeks. The venue sits in Indian Wells, California, a small city that sits almost exactly between Palm Springs and Indio.</p>
@@ -69,7 +69,7 @@ relatedPosts:
 
 <p>Palm Springs sits about 20 minutes west of the Indian Wells Tennis Garden on Highway 111. It's the most well-known Coachella Valley city, with a walkable downtown on Palm Canyon Drive, a strong restaurant and bar scene, and more hotel and boutique rental inventory than anywhere else in the valley.</p>
 
-<p>The advantages for a tennis trip: after a full day at the tournament, you can walk to dinner. If you're staying for multiple days and want to mix in some city activities, Palm Springs rewards that. The midcentury architecture, Indian Canyons, and the aerial tramway are all accessible from a Palm Springs base. For a couple staying a week, the city earns its keep.</p>
+<p>The advantages for a tennis trip: after a full day at the tournament, you can walk to dinner. If you're staying for multiple days and want to mix in some city activities, Palm Springs rewards that. The midcentury architecture, [Indian Canyons](/blog/indian-canyons-palm-springs/), and the aerial tramway are all accessible from a Palm Springs base. For a couple staying a week, the city earns its keep.</p>
 
 <img src="/blog/images/ps-boulevard-palms-mountains.webp" alt="Palm Springs boulevard lined with tall palm trees and mountain backdrop at sunset" width="1800" height="1800" loading="lazy">
 <p class="image-caption">Palm Springs in March. The weather is close to perfect: mid-70s to low-80s during the day, cool evenings, minimal wind. One of the best months in the desert.</p>
@@ -102,7 +102,7 @@ relatedPosts:
 
 <p><strong>Private pool access, heated.</strong> March desert nights drop to the low 50s. An unheated pool in March is mostly decorative. Confirm the pool is heated and what the process is for adjusting the temperature. A heated pool at the end of a long match day is a specific kind of good.</p>
 
-<p><strong>Kitchen with real cooking capacity.</strong> Full-size refrigerator, counter space visible in photos, a described coffee setup. The kitchens that matter for a tournament trip are the ones where you can make breakfast for four people efficiently and come back to a real dinner without needing to go back out.</p>
+<p><strong>Kitchen with real cooking capacity.</strong> Full-size refrigerator, counter space visible in photos, a described [coffee setup](/blog/palm-springs-coffee-guide/). The kitchens that matter for a tournament trip are the ones where you can make breakfast for four people efficiently and come back to a real dinner without needing to go back out.</p>
 
 <p><strong>Fast WiFi.</strong> If you're working remotely between morning and evening sessions, bandwidth matters. Ask the host for a speed test result or look for specific mentions in reviews. "Good WiFi" means nothing specific. 100+ Mbps down is useful information.</p>
 

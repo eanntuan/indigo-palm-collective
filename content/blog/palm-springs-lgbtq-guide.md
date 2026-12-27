@@ -88,7 +88,7 @@ layout: blog-post.njk
 
 <p>Palm Springs is LGBTQ+-affirming at a municipal level: the city has had LGBTQ+ mayors and council majorities for years. You're not going to encounter the kind of ambient discomfort that can exist in less established destinations. Public displays of affection on Arenas Road are completely normal. In the broader city, the scene is mixed enough that it's similarly unremarkable.</p>
 
-<p>The city is small. Everything in this guide is within a 10 to 15 minute drive of each other. You don't need a rental car to cover Arenas Road and the downtown core, but you'll want one if you're planning to get to Indian Canyons, the aerial tram, or restaurants outside the core.</p>
+<p>The city is small. Everything in this guide is within a 10 to 15 minute drive of each other. You don't need a rental car to cover Arenas Road and the downtown core, but you'll want one if you're planning to get to [Indian Canyons](/blog/indian-canyons-palm-springs/), the aerial tram, or restaurants outside the core.</p>
 
 <p>For the restaurant side, the <a href="/blog/best-restaurants-palm-springs/">best restaurants in Palm Springs guide</a> covers the broader dining scene. Arenas Road itself has a few restaurant options (Draughtsman is a solid pub option if you want food while you're in the district), but most people eat elsewhere and come to Arenas for drinks and nightlife.</p>
 

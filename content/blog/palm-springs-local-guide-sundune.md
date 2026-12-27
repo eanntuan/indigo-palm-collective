@@ -120,7 +120,7 @@ relatedPosts:
 <p>I-10 East to the Gene Autry Trail exit drops you directly into Palm Springs in about 2 hours from downtown LA. The better approach: exit at Date Palm Drive in Cathedral City and come in on Highway 111, which puts you on the main strip with the San Jacinto Mountains rising directly in front of you. That's the one you want for a first visit.</p>
 
 <h3>What is the best time of year to visit Palm Springs for this kind of trip?</h3>
-<p>March and November for everything in this guide: coffee without lines, outdoor dining without dying, hiking Indian Canyons in the morning and Boozehounds at night. October holds up nearly as well and often has better availability. Summer is fine if you're heat-adjusted and build your days around pool time and evenings, but the outdoor wandering energy changes a lot above 100 degrees.</p>
+<p>March and November for everything in this guide: coffee without lines, outdoor dining without dying, hiking [Indian Canyons](/blog/indian-canyons-palm-springs/) in the morning and Boozehounds at night. October holds up nearly as well and often has better availability. Summer is fine if you're heat-adjusted and build your days around pool time and evenings, but the outdoor wandering energy changes a lot above 100 degrees.</p>
 
 <h3>How many days do you need in Palm Springs to experience it?</h3>
 <p>Four nights, which is the HOA's minimum at Palm Canyon Villas: one morning at Moorten and a slow coffee day, one full Surf Club day, one evening at Boozehounds with dinner at Rooster and the Pig, and a day left loose for the pool or whatever you stumble into. If Thursday falls in your window, VillageFest is a real reason to arrive early.</p>

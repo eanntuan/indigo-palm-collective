@@ -57,7 +57,7 @@ layout: blog-post.njk
 
 <h2><a href="https://indianwellstennisgarden.com/" target="_blank" rel="noopener noreferrer">Indian Wells Tennis Garden</a></h2>
 
-<p>The Indian Wells Tennis Garden, just east of Palm Desert, hosts the <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>BNP Paribas Open</strong></a> every March, one of the largest tennis tournaments in the world. Outside of tournament weeks, the facility is open for public play on its courts. The grounds are well-maintained and the views of the mountains make it one of the more scenic places to play tennis in California.</p>
+<p>The Indian Wells Tennis Garden, just east of Palm Desert, hosts the <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>[BNP Paribas Open](/blog/bnp-paribas-open-palm-springs/)</strong></a> every March, one of the largest tennis tournaments in the world. Outside of tournament weeks, the facility is open for public play on its courts. The grounds are well-maintained and the views of the mountains make it one of the more scenic places to play tennis in California.</p>
 
 <h2>Golf</h2>
 

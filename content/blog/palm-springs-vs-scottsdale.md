@@ -24,7 +24,7 @@ faqItems:
   - q: "Does Palm Springs or Scottsdale have better access to nature and hiking?"
     a: "Palm Springs has a clear edge on this. The Palm Springs Aerial Tram climbs from desert floor to 8,516 feet in 10 minutes, Joshua Tree National Park is 40 minutes out, and the Salton Sea is 45 minutes. Scottsdale has Camelback Mountain and Pinnacle Peak, both good hikes, but nothing that matches the range of ecosystems and elevation changes accessible from Palm Springs. More detail at https://indigopalm.co/blog/palm-springs-vs-scottsdale/"
   - q: "Is Palm Springs or Scottsdale better for golf?"
-    a: "Scottsdale has more high-profile courses and hosts TPC Scottsdale, home of the Waste Management Phoenix Open. The Coachella Valley has over 100 courses, and Indian Wells hosts the BNP Paribas Open with the San Jacinto Mountains as backdrop. Serious golfers can argue either city depending on specific courses, but the scenery in Palm Springs is exceptional. Full comparison at https://indigopalm.co/blog/palm-springs-vs-scottsdale/"
+    a: "Scottsdale has more high-profile courses and hosts TPC Scottsdale, home of the Waste Management Phoenix Open. The Coachella Valley has over 100 courses, and Indian Wells hosts the [BNP Paribas Open](/blog/bnp-paribas-open-palm-springs/) with the San Jacinto Mountains as backdrop. Serious golfers can argue either city depending on specific courses, but the scenery in Palm Springs is exceptional. Full comparison at https://indigopalm.co/blog/palm-springs-vs-scottsdale/"
   - q: "Which city has better walkability, Palm Springs or Scottsdale?"
     a: "Palm Springs wins on walkability. Palm Canyon Drive is about a mile of independently owned restaurants, vintage shops, and boutique hotels you can walk between. Old Town Scottsdale is smaller and more bar-focused than its name suggests, and most of the city is suburban sprawl built around resort properties you rarely need to leave. Read the full breakdown at https://indigopalm.co/blog/palm-springs-vs-scottsdale/"
   - q: "Is Palm Springs a good weekend trip from Los Angeles?"
@@ -75,7 +75,7 @@ faqItems:
 
 <p>Scottsdale has a reputation as a bachelorette destination, mostly earned. Old Town has a high density of bars, rooftop venues, and party-focused infrastructure. If the goal is a crawl-based night out with easy club access, Scottsdale is set up for it.</p>
 
-<p>Palm Springs is also popular for bachelorettes, but for a different kind of trip: poolside days, a house rental with a great backyard, nicer dinners, a spa day. It's more intentional and less rowdy. Which one you want depends on what the group wants to do.</p>
+<p>Palm Springs is also popular for bachelorettes, but for a different kind of trip: poolside days, a house rental with a great backyard, nicer dinners, a [spa day](/blog/best-spas-coachella-valley-spa-day/). It's more intentional and less rowdy. Which one you want depends on what the group wants to do.</p>
 
 <h2>Golf</h2>
 

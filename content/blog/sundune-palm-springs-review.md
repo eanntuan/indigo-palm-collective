@@ -49,7 +49,7 @@ relatedPosts:
 <img src="/blog/images/ps-mcm-neighborhood.webp" alt="Palm Springs midcentury modern neighborhood street with low profile homes and San Jacinto Mountains backdrop" width="1400" height="933" loading="lazy">
 <p class="image-caption">The neighborhood around The Sundune. Quiet and residential, with the Uptown shops a short drive away and downtown about ten minutes out.</p>
 
-<p>If you're here for the BNP Paribas Open at Indian Wells, The Sundune is about 20 minutes to the venue. That puts it on par with most options in the valley. If you want to mix city access with tournament attendance, Palm Springs is the right base.</p>
+<p>If you're here for the [BNP Paribas Open](/blog/bnp-paribas-open-palm-springs/) at Indian Wells, The Sundune is about 20 minutes to the venue. That puts it on par with most options in the valley. If you want to mix city access with tournament attendance, Palm Springs is the right base.</p>
 
 <p>If you're here for Coachella or Stagecoach, the festival grounds are about 25 miles east. That's 30-45 minutes on normal days, and considerably longer on festival traffic days. For festival-goers, our <a href="/cozy-cactus/">Cozy Cactus</a> and <a href="/terra-luz/">Terra Luz</a> in Indio are walking distance to the polo grounds and a different proposition entirely.</p>
 

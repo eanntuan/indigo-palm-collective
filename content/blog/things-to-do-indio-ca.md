@@ -19,7 +19,7 @@ keywords:
 articleSection: "Local Guide"
 property: all
 readTime: "7 min read"
-excerpt: "Skip the recycled lists. Here are 15 things worth doing in Indio, CA: from date farms and desert hikes to a listening lounge that opened in a city nobody expected."
+excerpt: "Skip the recycled lists. Here are 15 things worth doing in Indio, CA: from [date farms](/blog/date-farms-indio-coachella-valley/) and desert hikes to a listening lounge that opened in a city nobody expected."
 layout: blog-post.njk
 ---
 

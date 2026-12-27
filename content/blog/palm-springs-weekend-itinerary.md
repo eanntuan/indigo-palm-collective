@@ -91,7 +91,7 @@ layout: blog-post.njk
 
 <h2>Practical Notes</h2>
 
-<p><strong>Parking:</strong> Use the public structure on Amado Road. Park once and walk the downtown and Uptown Design District zone. You need your car for Indian Canyons and anything outside downtown.</p>
+<p><strong>Parking:</strong> Use the public structure on Amado Road. Park once and walk the downtown and Uptown Design District zone. You need your car for [Indian Canyons](/blog/indian-canyons-palm-springs/) and anything outside downtown.</p>
 
 <p><strong>Uber/rideshare:</strong> Surge pricing is real on Friday and Saturday nights. Factor that in if you're planning to drink at dinner.</p>
 

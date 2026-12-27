@@ -25,7 +25,7 @@ faqItems:
   - q: "Which Indigo Palm properties are dog-friendly?"
     a: "Terra Luz in Indio, and The Sundune and The Well in Palm Springs, all accept dogs with prior approval. Terra Luz takes up to two dogs and has a private saltwater pool with a fully fenced backyard. The Sundune accepts one dog, sits a short drive from the Uptown Design District with the downtown strip about ten minutes by car, and has a shared HOA pool. The Well accepts one dog too, though it's a long-term rental with a 28-night minimum. The Cozy Cactus is not pet-friendly, no exceptions. Details at https://indigopalm.co/blog/pet-friendly-palm-springs/"
   - q: "Is it safe to hike with a dog in Palm Springs?"
-    a: "October through April, yes. Palm Canyon Trail inside Indian Canyons allows leashed dogs and is one of the best options, though there's a $12 entry fee. From May through September, pavement temperatures can hit 150 degrees, which causes serious paw burns in under 60 seconds, so keep outdoor time to before 8am or after 6pm. More on timing and preparation at https://indigopalm.co/blog/pet-friendly-palm-springs/"
+    a: "October through April, yes. Palm Canyon Trail inside [Indian Canyons](/blog/indian-canyons-palm-springs/) allows leashed dogs and is one of the best options, though there's a $12 entry fee. From May through September, pavement temperatures can hit 150 degrees, which causes serious paw burns in under 60 seconds, so keep outdoor time to before 8am or after 6pm. More on timing and preparation at https://indigopalm.co/blog/pet-friendly-palm-springs/"
   - q: "Can I bring two dogs to a Palm Springs vacation rental?"
     a: "Most pet-friendly rentals cap at one small dog. Terra Luz in Indio is one of the few options that accepts up to two dogs, with a $150 per pet, per stay fee, a fully fenced private backyard, and a saltwater pool. Prior email confirmation is required before booking. See the full breakdown at https://indigopalm.co/blog/pet-friendly-palm-springs/"
   - q: "What dog-friendly bars and restaurants are near Palm Springs?"
@@ -84,7 +84,7 @@ faqItems:
 <ul>
     <li><a href="https://www.cheekysf10.com/" target="_blank" rel="noopener noreferrer"><strong>Cheeky's:</strong></a> Famous brunch spot on Palm Canyon Drive. Dog-friendly patio, worth the wait. Order the bacon flight.</li>
     <li><a href="https://www.thetropicale.com/" target="_blank" rel="noopener noreferrer"><strong>The Tropicale:</strong></a> Mid-century setting, great cocktails, patio seating where dogs are welcome on leash.</li>
-    <li><a href="https://www.ernestcoffee.com/" target="_blank" rel="noopener noreferrer"><strong>Ernest Coffee:</strong></a> The best coffee in Palm Springs. Outdoor seating, dogs welcome, you'll see several others while you're there.</li>
+    <li><a href="https://www.ernestcoffee.com/" target="_blank" rel="noopener noreferrer"><strong>Ernest Coffee:</strong></a> The [best coffee](/blog/palm-springs-coffee-guide/) in Palm Springs. Outdoor seating, dogs welcome, you'll see several others while you're there.</li>
     <li><a href="https://www.boozehoundsps.com/" target="_blank" rel="noopener noreferrer"><strong>Boozehounds:</strong></a> The name is the promise. Sprawling atrium and patio, craft cocktails and food, and actual dog treats on hand for your dog. Probably the most dog-forward spot in the city.</li>
 </ul>
 
