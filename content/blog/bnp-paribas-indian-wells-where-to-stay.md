@@ -1,8 +1,8 @@
 ---
-title: "BNP Paribas Open 2027: Hotels & Rentals Near Indian Wells"
+title: "Where to Stay for BNP Paribas Open 2027 in Indian Wells"
 date: 2025-12-10
 dateModified: 2026-12-14
-metaDescription: "BNP Paribas Open 2027 runs Feb 28 to Mar 14 in Indian Wells. Hotels near the Tennis Garden, plus Indio and Palm Springs rentals with private pools."
+metaDescription: "Hotels near Indian Wells Tennis Garden vs rentals in Indio and Palm Springs, 20 minutes away. Dates, drive times and what groups should book."
 ogImage: /blog/images/bnp-paribas-stadium-packed.webp
 heroImage: /blog/images/bnp-paribas-stadium-packed.webp
 heroAlt: "Packed Stadium 1 at the BNP Paribas Open in Indian Wells California during a match with full crowd"
