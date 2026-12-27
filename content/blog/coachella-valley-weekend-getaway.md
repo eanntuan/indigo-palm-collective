@@ -1,8 +1,8 @@
 ---
-title: "Coachella Valley Weekend Getaway: When to Go, Where to Base"
+title: "Coachella Valley Weekend Getaway: 2 to 3 Day Itinerary"
 date: 2026-05-03
 dateModified: 2026-07-30
-metaDescription: "Best October through April, brutal in summer. The honest weekend breakdown: timing, which side of the valley to base yourself, and how to handle the heat."
+metaDescription: "Plan a Coachella Valley weekend: best months, Indio vs Palm Springs base, what to do each day and how to handle afternoon heat with a pool."
 ogImage: /blog/images/palm-springs-mcm-neighborhood.webp
 heroImage: /blog/images/palm-springs-mcm-neighborhood.webp
 heroPosition: center
