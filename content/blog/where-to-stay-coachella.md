@@ -1,8 +1,8 @@
 ---
-title: "Where to Stay for Coachella: Walk to the Gates or Drive?"
+title: "Coachella Hotels vs Rentals: Where to Stay Near the Gates"
 date: 2025-11-10
 dateModified: 2026-07-30
-metaDescription: "Hotels, camping, glamping or a rental near Empire Polo Club: how far each sits from the gates, and why groups of 4 or more end up in Indian Palms."
+metaDescription: "Compare Coachella hotels, camping and walkable Indian Palms rentals by distance and group cost. Palm Springs is 45 to 75 minutes in traffic."
 ogImage: /blog/images/coachella-festival-crowd.webp
 heroImage: /blog/images/coachella-festival-crowd.webp
 heroAlt: "Crowd at Coachella Valley Music and Arts Festival at Empire Polo Club in Indio California"
