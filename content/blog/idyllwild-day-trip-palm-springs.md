@@ -1,8 +1,8 @@
 ---
-title: "Idyllwild Day Trip from Palm Springs: 1 Hour, 47 Miles"
+title: "Palm Springs to Idyllwild: 47 Miles, 1 Hour Drive Guide"
 date: 2026-07-11
 dateModified: 2026-07-30
-metaDescription: "Idyllwild is 47 miles up Highway 74, about an hour from Palm Springs and 30 degrees cooler. Four trails by skill level, permits, and where to eat."
+metaDescription: "How far is Idyllwild from Palm Springs? 47 miles, about an hour up Highway 74. Trails, permits, where to eat and why it is 30 degrees cooler."
 ogImage: /blog/images/idyllwild-tahquitz-rock-pine-forest.webp
 heroImage: /blog/images/idyllwild-tahquitz-rock-pine-forest.webp
 heroAlt: "Lily Rock, also called Tahquitz Rock, rising above the pine forest town of Idyllwild, California"
