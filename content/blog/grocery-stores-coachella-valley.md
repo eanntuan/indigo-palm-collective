@@ -1,8 +1,8 @@
 ---
-title: "Trader Joe's, Whole Foods, or Stater Bros in Indio?"
+title: "Grocery Stores in Coachella Valley: Where to Shop by City"
 date: 2026-04-06
 dateModified: 2026-09-16
-metaDescription: "Trader Joe's, Whole Foods, Jensen's, or Stater Bros? Here's which grocery store to hit first, based on where your rental is in the Coachella Valley."
+metaDescription: "Which grocery store in Indio, Palm Springs or Palm Desert? Trader Joe's, Whole Foods, Stater Bros and Costco, picked by where you are staying."
 ogImage: /blog/images/cozy-cactus-kitchen-strawberries-counter.webp
 heroImage: /blog/images/cozy-cactus-kitchen-strawberries-counter.webp
 heroAlt: "Fresh strawberries on a cutting board beside a rattan tray and glass pitcher on a speckled stone kitchen counter"
