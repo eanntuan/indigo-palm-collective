@@ -1,9 +1,9 @@
 ---
-title: "Palm Springs vs Indio: 25 Miles Apart, Two Different Trips"
+title: "How Far Is Indio From Palm Springs? 25 Miles, 30 Min"
 date: 2026-02-05
 dateModified: 2026-10-01
-metaDescription: "Indio is about 25 miles and 30 to 40 minutes from Palm Springs on the I-10. We own rentals in both, so here is which one fits your trip, and why."
-ogImage: /blog/images/mexican-<a href="/blog/best-restaurants-palm-springs/">restaurants</a>-palm-springs-2.webp
+metaDescription: "Indio is 25 miles from Palm Springs, 30 to 40 minutes by car. Compare cost, walkability and festival distance to pick the right base."
+ogImage: /blog/images/mexican-restaurants-palm-springs-2.webp
 heroImage: /blog/images/mexican-restaurants-palm-springs-2.webp
 heroPosition: "center 60%"
 heroAlt: "Downtown Palm Springs street corner with terracotta and yellow Spanish-style buildings, tall palms and a blue sky above"
