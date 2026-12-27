@@ -167,7 +167,7 @@ relatedPosts:
 
 <h2>The Getting-Home Factor</h2>
 
-<p>If you're staying at <a href="/the-sundune/">The Sundune</a>, Downtown, Arenas Road and Uptown are all a car or rideshare from E Waverly Dr, so plan on one for the bar night itself. Uptown is a short drive, which is fine for a daytime [coffee](/blog/palm-springs-coffee-guide/) or a late-afternoon drink but isn't where the nightlife lives.</p>
+<p>If you're staying at <a href="/the-sundune/">The Sundune</a>, Downtown, Arenas Road and Uptown are all a car or rideshare from E Waverly Dr, so plan on one for the bar night itself. Uptown is a short drive, which is fine for a daytime <a href="/blog/palm-springs-coffee-guide/">coffee</a> or a late-afternoon drink but isn't where the nightlife lives.</p>
 
 <p><strong>Short rideshare (5-10 min):</strong> Las Palmas Brewing, Village Pub, Sherman's Deli, Hunters and the rest of the Arenas Road bars, plus Bootlegger Tiki, Rooftop 262, Eight4Nine, La Perlita, Seymour's, and Toucans. Budget $10-16 one way depending on surge pricing.</p>
 

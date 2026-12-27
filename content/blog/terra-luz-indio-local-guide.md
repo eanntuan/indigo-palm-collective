@@ -85,7 +85,7 @@ layout: blog-post.njk
 
 <p>Thirty minutes southeast. The Salton Sea is a strange, specific piece of California that most people have seen exactly one documentary about and never visited. It's worth one visit: the bird population is legitimate, the Bombay Beach murals are interesting, and the whole thing has an end-of-the-world quality that makes for a good afternoon conversation topic. Not everyone's thing, but the people who like it, really like it.</p>
 
-<h3>[Indian Canyons](/blog/indian-canyons-palm-springs/) and Palm Springs (30 Minutes West)</h3>
+<h3><a href="/blog/indian-canyons-palm-springs/">Indian Canyons</a> and Palm Springs (30 Minutes West)</h3>
 
 <p>Palm Springs is 30 minutes on the I-10. <a href="/blog/palm-springs-3-day-itinerary/">If you want a full day there</a>, the Palm Springs Aerial Tram, Palm Canyon Drive for lunch and shopping, and Indian Canyons for a shaded hike are the reliable moves. Indian Canyons specifically is underrated for Coachella Valley visitors who want to hike without baking: the canyon walls hold shade longer than open desert trails.</p>
 
