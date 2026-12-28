@@ -78,7 +78,7 @@ export function consentText({ firstCharge, balanceCharge, dueDate, fmtDate, depo
     (deposit > 0 ? `, plus the ${usd(deposit)} refundable security deposit, which has no card fee` : '') + `), and to save this card ` +
     `and automatically charge it ${usd(balanceCharge)} on ${when} (the remaining 50% plus a 3% card ` +
     `processing fee), which is ${BALANCE_DAYS} days before check-in. I can ask to stop the automatic ` +
-    `charge by emailing indigopalmco@gmail.com before that date. Cancellations made ${BALANCE_DAYS} or more ` +
+    `charge by emailing eann@indigopalm.co before that date. Cancellations made ${BALANCE_DAYS} or more ` +
     `days before check-in receive a full refund of payments received, except the 3% card processing fee, which is not refundable.`
   );
 }

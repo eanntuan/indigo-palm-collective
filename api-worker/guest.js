@@ -13,7 +13,8 @@ import { newPayToken, payLink, bookingLink } from './autopay.js';
 import { BALANCE_DAYS } from './autopay-core.js';
 
 const SITE = 'https://indigopalm.co';
-export const CONTACT_EMAIL = 'indigopalmco@gmail.com';
+export const CONTACT_EMAIL = 'eann@indigopalm.co';
+const HOST_CC_EMAIL = 'indigopalmco@gmail.com'; // host copy routing, not guest-facing
 const FROM = 'Bookings @ Indigo Palm Co <bookings@indigopalm.co>';
 const TZ = 'America/Los_Angeles';
 
@@ -362,7 +363,7 @@ export async function sendDuePreArrivalEmails(env, deps, nowMs = Date.now()) {
 
     try {
       await deps.sendEmail(env.RESEND_API_KEY, {
-        from: FROM, to: booking.email, cc: CONTACT_EMAIL,
+        from: FROM, to: booking.email, cc: HOST_CC_EMAIL,
         subject: `Your welcome guide: ${info.name} (check-in ${deps.fmtDate(booking.checkIn)})`,
         html: buildPreArrivalEmail({ deps, booking, info }),
       });

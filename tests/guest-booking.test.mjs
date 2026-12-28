@@ -135,7 +135,7 @@ describe('GET /api/guest/booking', () => {
     assert.equal(j.payment.paid[0].amount, 3014);
     assert.equal(j.payment.balance, null);
     assert.equal(j.links.updateCard, null);
-    assert.equal(j.links.contactEmail, 'indigopalmco@gmail.com');
+    assert.equal(j.links.contactEmail, 'eann@indigopalm.co');
     assert.equal(j.policy.cancellation, CANCELLATION_POLICY);
     assert.match(j.policy.cancellation, /60 or more days before check-in for a full refund/);
     assert.match(j.policy.cancellation, /3% card processing fee, which is not refundable/);

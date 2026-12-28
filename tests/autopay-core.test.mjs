@@ -108,7 +108,7 @@ describe('consent text', () => {
     assert.match(t, /automatically charge it \$1397\.71 on 2026-12-30/);
     assert.match(t, /60 days before check-in/);
     assert.match(t, /3% card processing fee/);
-    assert.match(t, /indigopalmco@gmail\.com/);
+    assert.match(t, /eann@indigopalm\.co/);
   });
 });
 

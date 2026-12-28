@@ -62,7 +62,7 @@ export async function handleSendPayLink(request, env, deps) {
         <p style="margin:0 0 20px;font-size:15px;color:#555;line-height:1.7;">${intro}</p>
         <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:24px;">${rows}</table>
         <p style="margin:0 0 28px;"><a href="${esc(link)}" style="display:inline-block;padding:14px 32px;background:#647C69;color:#ffffff;text-decoration:none;border-radius:999px;font-size:15px;font-weight:600;">${split ? `Pay ${usd(split.firstCharge)} now` : 'Pay by card'}</a></p>
-        <p style="margin:0;font-size:13px;color:#888;line-height:1.6;">You can ask us to stop the automatic charge by emailing indigopalmco@gmail.com before ${split ? esc(deps.fmtDate(dueDate)) : 'the due date'}. Prefer Zelle? Reply to this email and we'll send those details.</p>
+        <p style="margin:0;font-size:13px;color:#888;line-height:1.6;">You can ask us to stop the automatic charge by emailing eann@indigopalm.co before ${split ? esc(deps.fmtDate(dueDate)) : 'the due date'}. Prefer Zelle? Reply to this email and we'll send those details.</p>
       `),
     });
     emailed = true;

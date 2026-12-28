@@ -867,7 +867,7 @@ function emailWrapper(content) {
         </tr>
         <tr>
           <td style="padding:20px 36px;text-align:center;">
-            <p style="margin:0;font-size:12px;color:#999;">indigopalm.co &nbsp;&middot;&nbsp; indigopalmco@gmail.com</p>
+            <p style="margin:0;font-size:12px;color:#999;">indigopalm.co &nbsp;&middot;&nbsp; eann@indigopalm.co</p>
           </td>
         </tr>
       </table>
@@ -1023,7 +1023,7 @@ async function handleBooking(request, env) {
       ${poolHeat ? detailRow('Pool Heat', `$${(poolHeatCost || 0).toFixed(2)}`) : ''}
       ${detailRow('Est. Total', priceTotal)}
     </table>
-    <p style="margin:20px 0 0;font-size:14px;color:#888;">Questions? Reply here or email us at <a href="mailto:indigopalmco@gmail.com" style="color:#B67550;">indigopalmco@gmail.com</a></p>
+    <p style="margin:20px 0 0;font-size:14px;color:#888;">Questions? Reply here or email us at <a href="mailto:eann@indigopalm.co" style="color:#B67550;">eann@indigopalm.co</a></p>
   `);
 
   // The booking record above is already durably saved in KV before either
@@ -1260,7 +1260,7 @@ async function handleApprove(request, env) {
       <a href="${payLink(id, payToken)}" style="display:inline-block;padding:14px 32px;background:#607c67;color:#ffffff;text-decoration:none;font-size:15px;font-weight:600;border-radius:999px;letter-spacing:0.02em;">Split payment by card &rarr;</a>
     </div>` : ''}
     ${notesToGuest ? `<div style="margin-bottom:20px;"><p style="margin:0;font-size:14px;color:#555;line-height:1.6;">${notesToGuest}</p></div>` : ''}
-    <p style="margin:0;font-size:14px;color:#888;">Questions? Reply here or email <a href="mailto:indigopalmco@gmail.com" style="color:#B67550;">indigopalmco@gmail.com</a></p>
+    <p style="margin:0;font-size:14px;color:#888;">Questions? Reply here or email <a href="mailto:eann@indigopalm.co" style="color:#B67550;">eann@indigopalm.co</a></p>
   `);
 
   try {
@@ -1835,7 +1835,7 @@ function buildConfirmationEmail({ info, propertyId, name, checkIn, checkOut, nig
 
     <p style="margin:0 0 8px;font-size:15px;color:#555;line-height:1.7;">Check-in details and your welcome guide arrive by email 48 hours before check-in. We'll make sure you're taken care of.</p>
     <p style="margin:0 0 20px;font-size:15px;color:#555;line-height:1.7;">See you in the desert.</p>
-    <p style="margin:0;font-size:14px;color:#888;">Questions? Reply here or reach us at <a href="mailto:indigopalmco@gmail.com" style="color:#B67550;">indigopalmco@gmail.com</a></p>
+    <p style="margin:0;font-size:14px;color:#888;">Questions? Reply here or reach us at <a href="mailto:eann@indigopalm.co" style="color:#B67550;">eann@indigopalm.co</a></p>
   `);
 }
 
@@ -1901,7 +1901,7 @@ async function handleCreateLease(request, env) {
         <div style="text-align:center;margin-bottom:28px;">
           <a href="${leaseUrl}" style="display:inline-block;padding:14px 32px;background:#607c67;color:white;text-decoration:none;border-radius:999px;font-weight:600;font-size:15px;">Review and Sign Agreement &rarr;</a>
         </div>
-        <p style="margin:0;font-size:13px;color:#aaa;text-align:center;">Questions? Reply here or email <a href="mailto:indigopalmco@gmail.com" style="color:#B67550;">indigopalmco@gmail.com</a></p>
+        <p style="margin:0;font-size:13px;color:#aaa;text-align:center;">Questions? Reply here or email <a href="mailto:eann@indigopalm.co" style="color:#B67550;">eann@indigopalm.co</a></p>
       `),
     });
 
@@ -1966,7 +1966,7 @@ async function handleSignLease(request, env) {
       <p style="margin:0 0 12px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:#888;">What you agreed to</p>
       <p style="margin:0;font-size:13px;color:#555;line-height:1.7;">No parties, no events, no subletting. No unauthorized pets. Outdoor noise curfew at 10pm. No smoking. Pool and amenities at your own risk. Security deposit returnable within 72 hours of checkout if no issues. Payment: pay the full total by card (3% processing fee added), or send 50% by Zelle to secure the booking with the remaining 50% due 60 days before check-in (bookings within 60 days of check-in are paid in full). Cancel 60 or more days before check-in for a full refund of payments received (except the 3% card processing fee); non-refundable after that. Governed by California law, Riverside County.</p>
     </div>
-    <p style="margin:0;font-size:13px;color:#aaa;">Questions? <a href="mailto:indigopalmco@gmail.com" style="color:#B67550;">indigopalmco@gmail.com</a></p>
+    <p style="margin:0;font-size:13px;color:#aaa;">Questions? <a href="mailto:eann@indigopalm.co" style="color:#B67550;">eann@indigopalm.co</a></p>
   `);
 
   try {
