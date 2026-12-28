@@ -57,6 +57,7 @@
         .popup-success p { color: #5a7a50; font-size: 0.95rem; margin: 0; }
         @media (max-width: 600px) { header { padding: 20px; } .guide-container { padding: 20px 16px; } .popup { padding: 40px 24px; } }
     </style>
+    <script src="/attribution.js"></script>
 </head>
 <body>
     <header>
@@ -76,10 +77,11 @@
             <button class="popup-close" id="popupClose">&times;</button>
             <h2>COME BACK SOON</h2>
             <p>Get early access to availability, last-minute deals, and 10% off your next direct booking.</p>
-            <div class="popup-success" id="popupSuccess"><p>You're in. See you next time.</p></div>
+            <div class="popup-success" id="popupSuccess"><p>Almost there. Check your inbox and tap Confirm.</p></div>
             <form class="popup-form" id="popupForm">
                 <input type="text" name="firstName" placeholder="First name" required>
                 <input type="email" name="email" placeholder="Email address" required>
+                <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                 <button type="submit" id="popupBtn">SAVE MY SPOT</button>
             </form>
             <p class="popup-skip" id="popupSkip">No thanks</p>
@@ -93,9 +95,10 @@
             e.preventDefault();
             const btn = document.getElementById('popupBtn');
             btn.disabled = true; btn.textContent = 'SAVING...';
-            const email = e.target.querySelector('input[name="email"]').value;
             try {
-                await fetch('https://newsletter.indigopalm.co/signup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) });
+                const res = await fetch('https://newsletter.indigopalm.co/signup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(ipSignupPayload(e.target, 'welcome-guide-terra-luz')) });
+                const result = await res.json().catch(() => ({}));
+                if (!res.ok || !result.success) throw new Error(result.error || 'Signup failed');
                 gtag('event', 'email_signup', { property: 'terra-luz', source: 'welcome_guide_popup' });
                 document.getElementById('popupForm').style.display = 'none';
                 document.getElementById('popupSkip').style.display = 'none';
