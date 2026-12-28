@@ -27,7 +27,7 @@
     // Back to top + floating contact
     var top = el('button', { class: 'ip-fab ip-top', type: 'button', 'aria-label': 'Back to top' }, '&uarr;');
     top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-    var contact = el('a', { class: 'ip-fab ip-contact', href: 'mailto:indigopalmco@gmail.com?subject=Question%20about%20a%20stay', 'aria-label': 'Email us' }, 'Questions? Email us');
+    var contact = el('a', { class: 'ip-fab ip-contact', href: 'mailto:eann@indigopalm.co?subject=Question%20about%20a%20stay', 'aria-label': 'Email us' }, 'Questions? Email us');
     contact.addEventListener('click', function () { window.gtag && gtag('event', 'floating_contact_click', { page: path }); });
     if (!NOFAB) { d.body.appendChild(top); d.body.appendChild(contact); }
     if (d.querySelector('.mobile-cta, .mobile-cta-bar, [class*="sticky-cta"]')) de.classList.add('ip-has-sticky');

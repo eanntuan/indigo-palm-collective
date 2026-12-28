@@ -177,7 +177,7 @@ Coachella vacation rental, Stagecoach rental Indio, Palm Springs vacation homes,
 **Website:** https://indigopalm.co
 **Instagram:** @indigopalmco
 **Pinterest:** @indigopalmco
-**Email:** indigopalmco@gmail.com
+**Email:** eann@indigopalm.co
 
 ---
 
