@@ -54,7 +54,7 @@ faqItems:
 
 <p>The midcentury modern architecture here lives up to the reputation. The residential streets off Palm Canyon Drive are lined with flat-roofed homes in terracotta, teal, and deep ochre, most of them unchanged since the 1950s and 60s. <a href="https://pshistoricalsociety.org/collections/tours" target="_blank" rel="noopener noreferrer"><strong>The Palm Springs Historical Society</strong></a> runs guided walking tours if you want context for what you're seeing. Our <a href="/blog/palm-springs-midcentury-architecture/">self-guided architecture walk</a> covers the same territory on foot.</p>
 
-<p>Downtown Palm Springs has density: restaurants, galleries, a weekend street market, vintage shops, and <a href="/blog/palm-springs-bars/">a handful of bars that go reasonably late</a>. If your trip is about wandering and discovery, Palm Springs rewards that kind of itinerary.</p>
+<p>Downtown Palm Springs has density: <a href="/blog/best-restaurants-palm-springs/">restaurants</a>, galleries, a weekend street market, vintage shops, and <a href="/blog/palm-springs-bars/">a handful of bars that go reasonably late</a>. If your trip is about wandering and discovery, Palm Springs rewards that kind of itinerary.</p>
 
 <img src="/blog/images/ps-orange-door-mcm.webp" alt="Vibrant orange front door of a midcentury modern home in Palm Springs with desert garden and blue sky" loading="lazy" width="1800" height="1800">
 <p class="image-caption">Every block in Palm Springs has a moment like this, and nobody staged it.</p>

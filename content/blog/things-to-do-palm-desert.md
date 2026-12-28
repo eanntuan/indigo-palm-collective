@@ -57,7 +57,7 @@ layout: blog-post.njk
 
 <h2><a href="https://indianwellstennisgarden.com/" target="_blank" rel="noopener noreferrer">Indian Wells Tennis Garden</a></h2>
 
-<p>The Indian Wells Tennis Garden, just east of Palm Desert, hosts the <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong><a href="/blog/bnp-paribas-open-palm-springs/">BNP Paribas Open</a></strong></a> every March, one of the largest tennis tournaments in the world. Outside of tournament weeks, the facility is open for public play on its courts. The grounds are well-maintained and the views of the mountains make it one of the more scenic places to play tennis in California.</p>
+<p>The Indian Wells Tennis Garden, just east of Palm Desert, hosts the <a href="https://bnpparibasopen.com/" target="_blank" rel="noopener noreferrer"><strong>BNP Paribas Open</strong></a> every March, one of the largest tennis tournaments in the world. Outside of tournament weeks, the facility is open for public play on its courts. The grounds are well-maintained and the views of the mountains make it one of the more scenic places to play tennis in California.</p>
 
 <h2>Golf</h2>
 
@@ -72,7 +72,7 @@ layout: blog-post.njk
 <h2>Day Trips from Palm Desert</h2>
 
 <img src="/blog/images/indian-wells-tennis-garden-aerial.webp" alt="Aerial view of Indian Wells Tennis Garden with multiple courts and mountain backdrop in the Coachella Valley" width="1024" height="768" loading="lazy" decoding="async">
-<p class="image-caption">Indian Wells Tennis Garden from above. 29 courts, including a 16,000-seat stadium that hosts the BNP Paribas Open every March.</p>
+<p class="image-caption">Indian Wells Tennis Garden from above. 29 courts, including a 16,000-seat stadium that hosts the <a href="/blog/bnp-paribas-open-palm-springs/">BNP Paribas Open</a> every March.</p>
 
 <p>Palm Desert is a good base for the valley. From here, Palm Springs is 15 minutes west, which gets you the aerial tram, downtown, and the mid-century architecture. Going the other direction, the Coachella and Stagecoach festival grounds are 25 minutes east, Joshua Tree's south entrance about 50 minutes, and the Salton Sea an hour southeast. Read our <a href="/blog/things-to-do-indio-ca/">Indio guide</a> for what's on the eastern side of the valley.</p>
 

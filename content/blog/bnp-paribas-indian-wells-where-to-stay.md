@@ -137,7 +137,7 @@ relatedPosts:
 <h2>Frequently Asked Questions</h2>
 
 <h3>How far is Palm Springs from the BNP Paribas Open?</h3>
-<p>About 20 minutes west on Highway 111. Indian Wells Tennis Garden is roughly between Palm Springs and Indio, making both about equal in drive time to the venue. Palm Springs gives you walkable access to restaurants and a city atmosphere. Indio gives you more space per dollar and private pools at most vacation rental price points during tournament week.</p>
+<p>About 20 minutes west on Highway 111. Indian Wells Tennis Garden is roughly between Palm Springs and Indio, making both about equal in drive time to the venue. Palm Springs gives you walkable access to <a href="/blog/best-restaurants-palm-springs/">restaurants</a> and a city atmosphere. Indio gives you more space per dollar and private pools at most vacation rental price points during tournament week.</p>
 
 <h3>When should I book accommodation for the BNP Paribas Open?</h3>
 <p>By November of the preceding year for the best properties. The valley's top vacation rentals in both Palm Springs and Indio fill for tournament weeks before the calendar turns. If you're reading this in January for the current-year tournament, check Palm Desert and Rancho Mirage for remaining availability. Both are 15 to 20 minutes from the venue and often have properties that haven't been claimed yet.</p>
