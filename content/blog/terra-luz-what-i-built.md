@@ -119,7 +119,7 @@ relatedPosts:
 
 <p><strong>Parking:</strong> room for four cars, two in the driveway and two in the garage, since the HOA doesn't allow overnight street parking.</p>
 
-<p><strong>Dogs:</strong> Terra Luz is dog-friendly. Up to 2 dogs with a $150 per pet, per stay fee. Confirm before booking by emailing indigopalmco@gmail.com. There's a grassy side yard for early morning walks without leaving the property.</p>
+<p><strong>Dogs:</strong> Terra Luz is dog-friendly. Up to 2 dogs with a $150 per pet, per stay fee. Confirm before booking by emailing eann@indigopalm.co. There's a grassy side yard for early morning walks without leaving the property.</p>
 
 <p><strong>Pool and spa heat:</strong> Spa heating is always complimentary. Pool heating is $75/day (2-day minimum) during November through May when desert nights get cold enough to matter. In summer, the pool stays warm from the sun.</p>
 
@@ -137,7 +137,7 @@ relatedPosts:
 
 <p>Terra Luz books directly at <a href="/terra-luz/">indigopalm.co/terra-luz</a>: no Airbnb fees on top of the nightly rate, and return guests get 10% off on the second stay, no code needed.</p>
 
-<p>If you have questions about whether Terra Luz is the right fit for your group, email indigopalmco@gmail.com before booking. I'll tell you straight, including when the answer is no.</p>
+<p>If you have questions about whether Terra Luz is the right fit for your group, email eann@indigopalm.co before booking. I'll tell you straight, including when the answer is no.</p>
 
 <p>Related reads: <a href="/blog/terra-luz-indio-local-guide/">What to do in Indio near Terra Luz</a> · <a href="/blog/terra-luz-the-reveal/">The full renovation, room by room</a> · <a href="/blog/where-to-stay-coachella/">Where to stay for Coachella 2026</a></p>
 
@@ -150,7 +150,7 @@ relatedPosts:
 <p>Eight guests: three bedrooms (one king primary plus twin daybed & twin trundle, one king Wild Tropics, one Cali Room with king plus trundle), two bathrooms. Two parking spaces in the driveway, two parking spots in the garage.</p>
 
 <h4>Is Terra Luz dog-friendly?</h4>
-<p>Yes, up to two dogs with a $150 per pet, per stay fee. Email indigopalmco@gmail.com to confirm before booking. The property has a grassy side yard for dog walks without leaving the property.</p>
+<p>Yes, up to two dogs with a $150 per pet, per stay fee. Email eann@indigopalm.co to confirm before booking. The property has a grassy side yard for dog walks without leaving the property.</p>
 
 <h4>How far is Terra Luz from Coachella?</h4>
 <p>Walking distance to the Empire Polo Club gates. Golf cart rides also run through the Indian Palms community during festival weekends. More details in the <a href="/blog/terra-luz-indio-local-guide/">Indio local guide</a>.</p>
@@ -195,7 +195,7 @@ relatedPosts:
       "name": "Is Terra Luz dog-friendly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, up to two dogs with a $150 per pet, per stay fee. Email indigopalmco@gmail.com to confirm before booking. The property has a grassy side yard for dog walks without leaving the property."
+        "text": "Yes, up to two dogs with a $150 per pet, per stay fee. Email eann@indigopalm.co to confirm before booking. The property has a grassy side yard for dog walks without leaving the property."
       }
     },
     {

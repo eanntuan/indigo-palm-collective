@@ -52,7 +52,7 @@ relatedPosts:
 
 <h2>The Logistics, No Surprises</h2>
 
-<p>Here's the policy in plain terms. Up to two dogs, a $150 per pet, per stay fee, and I ask that you email me at <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> to confirm before you book so I can make sure the dates and the dog situation line up.</p>
+<p>Here's the policy in plain terms. Up to two dogs, a $150 per pet, per stay fee, and I ask that you email me at <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> to confirm before you book so I can make sure the dates and the dog situation line up.</p>
 
 <p>That's the whole thing. No per-night charge that balloons over a long weekend, no breed list, no surprise line item at checkout. I'd rather have an honest conversation up front than spring a fee on you later. If you've got two big dogs and a question about whether they'll be comfortable, just ask, and I'll tell you straight.</p>
 
@@ -77,7 +77,7 @@ relatedPosts:
 <h2>Frequently Asked Questions</h2>
 
 <h3>Is Terra Luz dog-friendly?</h3>
-<p>Yes. Terra Luz welcomes up to two dogs for a $150 per pet, per stay fee. Email <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> to confirm before booking so we can line up your dates.</p>
+<p>Yes. Terra Luz welcomes up to two dogs for a $150 per pet, per stay fee. Email <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> to confirm before booking so we can line up your dates.</p>
 
 <h3>How much is the pet fee?</h3>
 <p>$150 per pet for the whole stay, not per night, so two dogs is $300. There's no surprise charge at checkout and no per-night fee that grows over a long weekend.</p>
@@ -98,13 +98,13 @@ relatedPosts:
 <p>The Indian Palms Country Club neighborhood has flat, quiet roads that work well for morning and evening walks. Those are your windows, since desert pavement heats to paw-burning temperatures by late morning. Foothill trails on the edge of the valley are dog-friendly on leash, and a handful of area patios welcome well-behaved dogs. The <a href="/blog/terra-luz-indio-local-guide/">guest guide to Indio</a> lists specific spots that work with a dog in tow.</p>
 
 <h3>Does Terra Luz allow large dogs or multiple dogs?</h3>
-<p>Terra Luz accepts up to two dogs, and there's no published breed or weight restriction. If you have two large dogs or a specific situation you want to run by the host, email indigopalmco@gmail.com before booking. That conversation happens upfront so there are no surprises on arrival. Book direct at <a href="https://indigopalm.co/terra-luz/">indigopalm.co/terra-luz</a> to skip Airbnb's service fee.</p>
+<p>Terra Luz accepts up to two dogs, and there's no published breed or weight restriction. If you have two large dogs or a specific situation you want to run by the host, email eann@indigopalm.co before booking. That conversation happens upfront so there are no surprises on arrival. Book direct at <a href="https://indigopalm.co/terra-luz/">indigopalm.co/terra-luz</a> to skip Airbnb's service fee.</p>
 
 <h2>Come Stay With Your Dog</h2>
 
 <p>If you've been hunting for a dog-friendly vacation rental near Coachella and coming up short, this is the part where I tell you Terra Luz has room for you and your dog both. Fenced yard, grassy side yard, a pool that works whether your dog swims or supervises, and a flat fee that doesn't surprise you.</p>
 
-<p>Check dates and book at <a href="/terra-luz/">the Terra Luz booking page</a>, and email me at <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> first so I can confirm the dog details. I'd rather you bring the dog than leave them home.</p>
+<p>Check dates and book at <a href="/terra-luz/">the Terra Luz booking page</a>, and email me at <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> first so I can confirm the dog details. I'd rather you bring the dog than leave them home.</p>
 
 <script type="application/ld+json">
 {
@@ -116,7 +116,7 @@ relatedPosts:
       "name": "Is Terra Luz dog-friendly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Terra Luz welcomes up to two dogs for a $150 per pet, per stay fee. The property has a fenced backyard with a latching gate and a grassy side yard. Email indigopalmco@gmail.com to confirm before booking. Book direct at indigopalm.co/terra-luz/."
+        "text": "Yes. Terra Luz welcomes up to two dogs for a $150 per pet, per stay fee. The property has a fenced backyard with a latching gate and a grassy side yard. Email eann@indigopalm.co to confirm before booking. Book direct at indigopalm.co/terra-luz/."
       }
     },
     {
@@ -172,7 +172,7 @@ relatedPosts:
       "name": "Does Terra Luz allow large dogs or multiple dogs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Terra Luz accepts up to two dogs with no published breed or weight limit. If you have large dogs or a specific situation, email indigopalmco@gmail.com before booking for a direct conversation. Book at indigopalm.co/terra-luz/ to avoid third-party service fees."
+        "text": "Terra Luz accepts up to two dogs with no published breed or weight limit. If you have large dogs or a specific situation, email eann@indigopalm.co before booking for a direct conversation. Book at indigopalm.co/terra-luz/ to avoid third-party service fees."
       }
     }
   ]

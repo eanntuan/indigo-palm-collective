@@ -78,7 +78,7 @@ faqItems:
 
 <p>When you are comparing options for the same home, use the same dates, guest count, and extras on both platforms, and compare the full total, including cleaning fees, service fees, and taxes. We do not promise that either option is lower. It depends on your dates.</p>
 
-<p>If you are looking at one of our homes, the <a href="/book-direct/#compare">compare tool on our Book Direct page</a> lets you enter the Airbnb total and the direct total and see both together. Questions about what a total includes can go to <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a>.</p>
+<p>If you are looking at one of our homes, the <a href="/book-direct/#compare">compare tool on our Book Direct page</a> lets you enter the Airbnb total and the direct total and see both together. Questions about what a total includes can go to <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a>.</p>
 
 <h2>Coming from Coachella?</h2>
 

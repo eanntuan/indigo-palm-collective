@@ -122,7 +122,7 @@ layout: blog-post.njk
 
 <p>Once you book, I send a full guest guide with current recommendations, gate access instructions, and any seasonal notes worth knowing. The list above is a starting point. The things I don't write down (which date vendor to stop at first, which parking lot has shorter lines on Coachella weekend, which restaurant is worth calling ahead for) I put in the guest guide once I know your dates.</p>
 
-<p>If you have questions about the area before booking, email me at indigopalmco@gmail.com. I'm happy to answer, including when the honest answer is "you'd be better off at a different property for what you're planning."</p>
+<p>If you have questions about the area before booking, email me at eann@indigopalm.co. I'm happy to answer, including when the honest answer is "you'd be better off at a different property for what you're planning."</p>
 
 <p>Terra Luz books directly at <a href="/terra-luz/">indigopalm.co/terra-luz</a>. Direct bookings get a 10% return guest discount. No code needed on the second stay.</p>
 
@@ -138,7 +138,7 @@ layout: blog-post.njk
 <p>Yes: date farms, the polo club Sunday matches, Old Town Indio for dinner, day trips to Joshua Tree (40 minutes) and Palm Springs (30 minutes). The Salton Sea is 30 minutes southeast and worth the oddness of it.</p>
 
 <h4>Is Terra Luz dog-friendly?</h4>
-<p>Yes. Up to 2 dogs with a $150 per pet, per stay fee. Email indigopalmco@gmail.com to confirm before booking.</p>
+<p>Yes. Up to 2 dogs with a $150 per pet, per stay fee. Email eann@indigopalm.co to confirm before booking.</p>
 
 <h4>What's included with the pool and spa?</h4>
 <p>Both are complimentary. Pool heating is optional: $75/day (2-day minimum) or $400/week. The hot tub has no extra charge. Give me 24 hours' notice to get pool heat set up before your arrival.</p>
@@ -188,7 +188,7 @@ layout: blog-post.njk
       "name": "Is Terra Luz dog-friendly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Up to 2 dogs with a $150 per pet, per stay fee. Email indigopalmco@gmail.com to confirm before booking."
+        "text": "Yes. Up to 2 dogs with a $150 per pet, per stay fee. Email eann@indigopalm.co to confirm before booking."
       }
     },
     {

@@ -129,7 +129,7 @@ relatedPosts:
 
 <p>That's what 4.97 stars across 146 stays looks like in practice. Not perfection in every sense. A specific kind of care that guests feel when they walk in the door, and that they write about when they leave.</p>
 
-<p>If that's what you're looking for, <a href="/cozy-cactus/">check availability here</a> or email us at <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a>. If you need a private pool instead of a hot tub, <a href="/terra-luz/">Terra Luz</a> is the right fit.</p>
+<p>If that's what you're looking for, <a href="/cozy-cactus/">check availability here</a> or email us at <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a>. If you need a private pool instead of a hot tub, <a href="/terra-luz/">Terra Luz</a> is the right fit.</p>
 
 <script type="application/ld+json">
 {

@@ -43,4 +43,4 @@ layout: blog-post.njk
 <p>A furnished one-bedroom Palm Springs condo for two, with a kitchen, workspace, and laundry. Stays start at 28 nights. Email us about dates and monthly rates.</p>
 <p><a href="/the-well/">See The Well.</a></p>
 <h2>Still deciding?</h2>
-<p>Both Indio homes are inside Indian Palms Country Club, walking distance to Empire Polo Club. Email <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> with your dates, group size, and what matters most to you. We’ll help you choose.</p>
+<p>Both Indio homes are inside Indian Palms Country Club, walking distance to Empire Polo Club. Email <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> with your dates, group size, and what matters most to you. We’ll help you choose.</p>

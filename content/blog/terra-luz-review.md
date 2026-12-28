@@ -98,7 +98,7 @@ relatedPosts:
 
 <p>4.98 stars is a difficult number to maintain across 146 stays. Terra Luz has it because the combination of a private saltwater pool, intentional design, and responsive hosting is hard to find in the Coachella Valley at this price point. Most private-pool rentals in the valley are either newer builds with no design coherence, or older homes with neglected pools. Terra Luz was designed by someone with a specific vision, and it shows in every room and every review.</p>
 
-<p>If that's what you're looking for, <a href="/terra-luz/">book Terra Luz directly</a> or email <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> with questions. For the full design story behind the renovation, the <a href="/blog/terra-luz-renovation-story/">Terra Luz renovation story</a> covers every room from start to finish.</p>
+<p>If that's what you're looking for, <a href="/terra-luz/">book Terra Luz directly</a> or email <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> with questions. For the full design story behind the renovation, the <a href="/blog/terra-luz-renovation-story/">Terra Luz renovation story</a> covers every room from start to finish.</p>
 
 <h2>FAQ: Terra Luz Vacation Rental</h2>
 

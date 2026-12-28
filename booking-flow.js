@@ -628,7 +628,7 @@ async function submitBookingRequest() {
 
     } catch (err) {
         console.error('Booking submission failed:', err);
-        showMessage('Something went wrong. Please try again or email us at indigopalmco@gmail.com.', 'error');
+        showMessage('Something went wrong. Please try again or email us at eann@indigopalm.co.', 'error');
         submitBtn.disabled = false;
         submitBtn.textContent = 'Request to Book';
     }

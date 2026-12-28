@@ -30,7 +30,7 @@ layout: blog-post.njk
 <p>Use the same dates, number of guests, and property. Include cleaning, taxes, and extras such as pet fees or pool heating. Check cancellation and payment terms before choosing.</p>
 
 <h2>Questions before booking?</h2>
-<p>Email <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> if you want to check what’s included or whether a home fits your group. We’re happy to help before you book.</p>
+<p>Email <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> if you want to check what’s included or whether a home fits your group. We’re happy to help before you book.</p>
 
 <h2>Choose your home</h2>
 <p><a href="/cozy-cactus/">The Cozy Cactus</a> is our family-first stay in Indio, with baby gear, toys, a private hot tub, and shared community pools. Sleeps eight.</p>
@@ -49,4 +49,4 @@ layout: blog-post.njk
 <h3>Are the booking terms the same on every platform?</h3>
 <p>Check the cancellation, payment, and fee details shown for the booking option you choose. Email us if you have questions.</p>
 <h3>Where can I ask about a property?</h3>
-<p>Email <a href="mailto:indigopalmco@gmail.com">indigopalmco@gmail.com</a> before booking. Let us know your dates, group size, and what you’d like to check.</p>
+<p>Email <a href="mailto:eann@indigopalm.co">eann@indigopalm.co</a> before booking. Let us know your dates, group size, and what you’d like to check.</p>
